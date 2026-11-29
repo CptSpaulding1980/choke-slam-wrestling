@@ -16,6 +16,7 @@ image: "https://github.com/CptSpaulding1980/choke-slam-wrestling/releases/downlo
 
 <img src="https://github.com/CptSpaulding1980/choke-slam-wrestling/releases/download/images/2026-11-23-s08e04-royal-rumble_variant-b-action_6c9d3fb48cec_poster.png" alt="S08E04 Royal Rumble – freigegebenes Action-Poster" width="300" style="height:auto;border-radius:8px;">
 
+<div class="csw-event-video"><p>🎬 FULL EVENT VIDEO — 2026-11-23</p><video controls preload="none"><source src="https://github.com/CptSpaulding1980/choke-slam-wrestling/releases/download/video/S08E04_97e5321b56e7694bb582_e02d292e8986a9d7_full_event.mp4" type="video/mp4"></video><p>S08E04_Royal Rumble</p></div>
 ## Matches
 
 | Nr. | Type | Match | Finish | Time | Rating | Score |

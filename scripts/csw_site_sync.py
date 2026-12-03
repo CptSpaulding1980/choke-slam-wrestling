@@ -39,8 +39,8 @@ MANAGER_TO_TEAM = {
 }
 TEAM_CONFIG = {
     "Militanter Mummenschanz": {
-        "manager": "Philipp Brunkovic",
-        "manager_slug": "philipp-brunkovic",
+        "manager": "Philipp Brunckovic",
+        "manager_slug": "philipp-brunckovic",
         "manager_image": "Philipp_Brunkovic.png",
         "logo": "/choke-slam-wrestling/img/teams/militanter-mummenschanz-20261112.png",
         "legacy_logo": "ChokeSlam_MM.png",
@@ -67,6 +67,7 @@ TEAM_CONFIG = {
     },
 }
 NAME_ALIASES = {
+    "philipp brunkovic": "Philipp Brunckovic",
     "vader": "Big Van Vader",
     "mankind": "Mick Foley",
     "sanada": "SANADA",

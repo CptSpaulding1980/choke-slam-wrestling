@@ -295,8 +295,7 @@ tags: [index, wrestler]
 | [[Wrestler/Penta\|Penta]] | 4 | 2 | 2 | 0 | 50.0% | 73.00 |
 | [[Wrestler/Penta El Zero Miedo\|Penta El Zero Miedo]] | 4 | 1 | 3 | 0 | 25.0% | 88.00 |
 | [[Wrestler/Pete Dunne\|Pete Dunne]] | 12 | 5 | 6 | 1 | 41.7% | 87.75 |
-| [[Wrestler/Philipp Brunckovic\|Philipp Brunckovic]] | 2 | 1 | 1 | 0 | 50.0% | 81.00 |
-| [[Wrestler/Philipp Brunkovic\|Philipp Brunkovic]] | 7 | 4 | 1 | 2 | 57.1% | 86.71 |
+| [[Wrestler/Philipp Brunckovic\|Philipp Brunckovic]] | 9 | 5 | 2 | 2 | 55.6% | 85.44 |
 | [[Wrestler/Primo Colón\|Primo Colón]] | 5 | 3 | 1 | 1 | 60.0% | 78.00 |
 | [[Wrestler/R-Truth\|R-Truth]] | 1 | 0 | 1 | 0 | 0.0% | 100.00 |
 | [[Wrestler/Randy Orton\|Randy Orton]] | 20 | 9 | 10 | 1 | 45.0% | 90.60 |

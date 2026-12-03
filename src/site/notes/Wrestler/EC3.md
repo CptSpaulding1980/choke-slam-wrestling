@@ -25,7 +25,7 @@ avg_rating: 82.48
 ### Advanced Stats
 | Record | Form | Facts |
 |:---:|---|---|
-| <img src="/img/charts/ec3_stats.png" width="200"> | **✅✅✅❌✅**<br>**Win:** Saint Rebel Radicalz vs. EC3, Killer Kelly, & Kevin Owens in [[Events/2026-06-16 - S07E11_Tanzt!DerKönigHatLaune\|S07E11_Tanzt!DerKönigHatLaune]] (2026-06-16)<br>**Loss:** EC3, Killer Kelly & Kevin Steen vs. Becky Lynch, Chris Hero & Angélico in [[Events/2023-12-15 - S05E11_Tournament Nonstop Action\|S05E11_Tournament Nonstop Action]] (2023-12-15)<br>**Win:** Shawn Michaels & Logan Paul vs. Militanter Mummenschanz in [[Events/2022-11-17 - S04E12_ChokeSlamMania IV - Day 2\|S04E12_ChokeSlamMania IV - Day 2]] (2022-11-17)<br>**Win:** EC3 & Philipp Brunkovic vs. Triple H & Iron Mike Tyson in [[Events/2022-11-17 - S04E12_ChokeSlamMania IV - Day 2\|S04E12_ChokeSlamMania IV - Day 2]] (2022-11-17)<br>**Win:** Tag Team Roulette - Militanter Mummenschanz vs. Honey Money (JBL & Ted DiBiase) in [[Events/2022-11-07 - S04E12_ChokeSlamMania IV - Day 1\|S04E12_ChokeSlamMania IV - Day 1]] (2022-11-07)<br> | **Nemesis:** [[Wrestler/Becky Lynch\|Becky Lynch]]<br>**Partner:** [[Wrestler/Killer Kelly\|Killer Kelly]]<br>**Best Match:** 99% vs. Militanter Mummenschanz vs. Big E, Kofi Kingston, & Xavier Woods |
+| <img src="/img/charts/ec3_stats.png" width="200"> | **✅✅✅❌✅**<br>**Win:** Saint Rebel Radicalz vs. EC3, Killer Kelly, & Kevin Owens in [[Events/2026-06-16 - S07E11_Tanzt!DerKönigHatLaune\|S07E11_Tanzt!DerKönigHatLaune]] (2026-06-16)<br>**Loss:** EC3, Killer Kelly & Kevin Steen vs. Becky Lynch, Chris Hero & Angélico in [[Events/2023-12-15 - S05E11_Tournament Nonstop Action\|S05E11_Tournament Nonstop Action]] (2023-12-15)<br>**Win:** Shawn Michaels & Logan Paul vs. Militanter Mummenschanz in [[Events/2022-11-17 - S04E12_ChokeSlamMania IV - Day 2\|S04E12_ChokeSlamMania IV - Day 2]] (2022-11-17)<br>**Win:** EC3 & Philipp Brunckovic vs. Triple H & Iron Mike Tyson in [[Events/2022-11-17 - S04E12_ChokeSlamMania IV - Day 2\|S04E12_ChokeSlamMania IV - Day 2]] (2022-11-17)<br>**Win:** Tag Team Roulette - Militanter Mummenschanz vs. Honey Money (JBL & Ted DiBiase) in [[Events/2022-11-07 - S04E12_ChokeSlamMania IV - Day 1\|S04E12_ChokeSlamMania IV - Day 1]] (2022-11-07)<br> | **Nemesis:** [[Wrestler/Becky Lynch\|Becky Lynch]]<br>**Partner:** [[Wrestler/Killer Kelly\|Killer Kelly]]<br>**Best Match:** 99% vs. Militanter Mummenschanz vs. Big E, Kofi Kingston, & Xavier Woods |
 
 ## Häufigste Gegner
 - [[Wrestler/Becky Lynch\|Becky Lynch]] (3x)
@@ -39,11 +39,11 @@ avg_rating: 82.48
 - [[Wrestler/Bob Backlund\|Bob Backlund]] (4x)
 - [[Wrestler/Kevin Steen\|Kevin Steen]] (4x)
 - [[Wrestler/Ric Flair\|Ric Flair]] (2x)
-- [[Wrestler/Philipp Brunkovic\|Philipp Brunkovic]] (2x)
+- [[Wrestler/Philipp Brunckovic\|Philipp Brunckovic]] (2x)
 
 ## Top Matches
 - 99%: [[Teams/Militanter Mummenschanz\|Militanter Mummenschanz]] vs. [[Wrestler/Big E\|Big E]], [[Wrestler/Kofi Kingston\|Kofi Kingston]], & [[Wrestler/Xavier Woods\|Xavier Woods]] in [[Events/2022-10-02 - S04E11_Musik\|S04E11_Musik]] (2022-10-02)
-- 94%: [[Wrestler/EC3\|EC3]] & [[Wrestler/Philipp Brunkovic\|Philipp Brunkovic]] vs. [[Wrestler/Triple H\|Triple H]] & [[Wrestler/Iron Mike Tyson\|Iron Mike Tyson]] in [[Events/2022-11-17 - S04E12_ChokeSlamMania IV - Day 2\|S04E12_ChokeSlamMania IV - Day 2]] (2022-11-17)
+- 94%: [[Wrestler/EC3\|EC3]] & [[Wrestler/Philipp Brunckovic\|Philipp Brunckovic]] vs. [[Wrestler/Triple H\|Triple H]] & [[Wrestler/Iron Mike Tyson\|Iron Mike Tyson]] in [[Events/2022-11-17 - S04E12_ChokeSlamMania IV - Day 2\|S04E12_ChokeSlamMania IV - Day 2]] (2022-11-17)
 - 93%: [[Wrestler/EC3\|EC3]] vs. [[Wrestler/Cousin Butch\|Cousin Butch]] in [[Events/2022-01-26 - S04E06_Olympia\|S04E06_Olympia]] (2022-01-26)
 - 93%: [[Teams/Militanter Mummenschanz\|Militanter Mummenschanz]] vs. [[Wrestler/Becky Lynch\|Becky Lynch]], [[Wrestler/Angélico\|Angélico]], [[Wrestler/Chris Hero\|Chris Hero]], & [[Wrestler/Shawn Michaels\|Shawn Michaels]] in [[Events/2022-07-24 - S04E10_Überraschung\|S04E10_Überraschung]] (2022-07-24)
 - 91%: [[Teams/Militanter Mummenschanz\|Militanter Mummenschanz]] vs. [[Wrestler/Becky Lynch\|Becky Lynch]], [[Wrestler/Chris Hero\|Chris Hero]], & [[Wrestler/Angélico\|Angélico]] in [[Events/2022-07-24 - S04E10_Überraschung\|S04E10_Überraschung]] (2022-07-24)

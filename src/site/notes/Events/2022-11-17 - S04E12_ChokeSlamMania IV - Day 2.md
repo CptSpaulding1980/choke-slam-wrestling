@@ -19,9 +19,9 @@ image: "https://github.com/CptSpaulding1980/choke-slam-wrestling/releases/downlo
 | Nr. | Type | Match | Finish | Time | Rating | Score |
 |-----|------|-------|--------|------|--------|-------|
 | 1 | Battle Royal | Andre The Giant Memorial Battle Royal | Triple H won a 30 wrestler Royal Rumble in  88:38 | 88:38 | ★★★★½ | 95 |
-| 2 |  | [[Wrestler/EC3\|EC3]] & [[Wrestler/Philipp Brunkovic\|Philipp Brunkovic]] vs. [[Wrestler/Triple H\|Triple H]] & [[Wrestler/Iron Mike Tyson\|Iron Mike Tyson]] | EC3 beat Triple H in 19 Min 45 Sec with a Full Nelson Face Buster | 19:45 | ★★★★½ | 94 |
+| 2 |  | [[Wrestler/EC3\|EC3]] & [[Wrestler/Philipp Brunckovic\|Philipp Brunckovic]] vs. [[Wrestler/Triple H\|Triple H]] & [[Wrestler/Iron Mike Tyson\|Iron Mike Tyson]] | EC3 beat Triple H in 19 Min 45 Sec with a Full Nelson Face Buster | 19:45 | ★★★★½ | 94 |
 | 3 |  | [[Wrestler/Triple H\|Triple H]] & [[Wrestler/Iron Mike Tyson\|Iron Mike Tyson]] vs. [[Wrestler/Shawn Michaels\|Shawn Michaels]] & [[Wrestler/Logan Paul\|Logan Paul]] | Iron Mike Tyson beat Shawn Michaels in 23 Min 14 Sec with a RING OUT | 23:14 | ★★★★¼ | 89 |
-| 4 |  | [[Wrestler/Shawn Michaels\|Shawn Michaels]] & [[Wrestler/Logan Paul\|Logan Paul]] vs. [[Teams/Militanter Mummenschanz\|Militanter Mummenschanz]] | Philipp Brunkovic beat Logan Paul in 25 Min 34 Sec with a Latch Lock | 25:34 | ★★★★¼ | 91 |
+| 4 |  | [[Wrestler/Shawn Michaels\|Shawn Michaels]] & [[Wrestler/Logan Paul\|Logan Paul]] vs. [[Teams/Militanter Mummenschanz\|Militanter Mummenschanz]] | Philipp Brunckovic beat Logan Paul in 25 Min 34 Sec with a Latch Lock | 25:34 | ★★★★¼ | 91 |
 | 5 | Hardcore | [[Hardcore Title]] Tournament: WALTER vs. [[Wrestler/Sting\|Sting]] | WALTER beat Sting in 20 Min 9 Sec with a Powerbomb | 20:09 | ★★★★½ | 95 |
 | 6 | Hardcore | [[Hardcore Title]] Tournament: [[Wrestler/Eddie Edwards\|Eddie Edwards]] vs. [[Wrestler/Lance Storm\|Lance Storm]] | Lance Storm beat Eddie Edwards in 18 Min 52 Sec with a Diving Body Press | 18:52 | ★★★½ | 79 |
 | 7 | Hardcore | [[Hardcore Title Tournament Finals - Hardcore Championship]]: WALTER vs. [[Wrestler/Lance Storm\|Lance Storm]] (c) | WALTER beat Lance Storm in 18 Min 47 Sec with a Powerbomb | 18:47 | ★★★★★ | 100 |

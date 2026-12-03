@@ -23,7 +23,7 @@ permalink: /statistiken/worst-25-matches/
 | 2023-07-30 | [[Events/2023-07-30 - S05E07_What if... Japan\|Thunder Queen Battle: Bret Hart vs. Jonathan Gresham]] | 56 | ★½ |
 | 2021-02-25 | [[Events/2021-02-25 - S03E06_Swiss Bliss\|Austin Aries vs. Tetsuya Naito]] | 56 | ★½ |
 | 2024-09-09 | [[Events/2024-09-09 - S06E06_G1 Climax - Best of the Rest from the Past\|D: Will Ospreay vs. Roman Reigns]] | 57 | ★½ |
-| 2022-07-24 | [[Events/2022-07-24 - S04E10_Überraschung\|Choke Slam World Championship: Philipp Brunkovic vs. Bob Backlund (c)]] | 57 | ★½ |
+| 2022-07-24 | [[Events/2022-07-24 - S04E10_Überraschung\|Choke Slam World Championship: Philipp Brunckovic vs. Bob Backlund (c)]] | 57 | ★½ |
 | 2022-01-26 | [[Events/2022-01-26 - S04E06_Olympia\|Skateboard I: Rey Mysterio Jr. vs. Cora Jade]] | 57 | ★½ |
 | 2021-05-10 | [[Events/2021-05-10 - S03E09_USA - Day 2 - Don't stop the Count\|War Games: Militanter Mummenschanz vs. Sweet 'n Sour Elite]] | 57 | ★½ |
 | 2022-11-07 | [[Events/2022-11-07 - S04E12_ChokeSlamMania IV - Day 1\|Me, Myself and I - Tre (Philipp)]] | 57 | ★½ |

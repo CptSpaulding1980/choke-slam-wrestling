@@ -7,9 +7,9 @@ title: Militanter Mummenschanz
 # Militanter Mummenschanz
 
 <div class="team-profile">
-  <a class="team-manager" href="/choke-slam-wrestling/manager/philipp-brunkovic/">
-    <img src="https://github.com/CptSpaulding1980/choke-slam-wrestling/releases/download/images/Philipp_Brunkovic.png" alt="Philipp Brunkovic">
-    <span><small>Manager</small>Philipp Brunkovic</span>
+  <a class="team-manager" href="/choke-slam-wrestling/manager/philipp-brunckovic/">
+    <img src="https://github.com/CptSpaulding1980/choke-slam-wrestling/releases/download/images/Philipp_Brunkovic.png" alt="Philipp Brunckovic">
+    <span><small>Manager</small>Philipp Brunckovic</span>
   </a>
   <img class="team-logo" src="/choke-slam-wrestling/img/teams/militanter-mummenschanz-20261112.png" alt="Militanter Mummenschanz Logo">
 </div>

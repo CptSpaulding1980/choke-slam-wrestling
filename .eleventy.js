@@ -48,6 +48,12 @@ function getAnchorAttributes(filePath, linkTitle) {
     [fileName, header] = filePath.split("#");
     headerLinkPath = `#${headerToId(header)}`;
   }
+  // Retained archive notes can still use the old wiki target. Do not publish
+  // a second note (and therefore a second statistics profile) to resolve it.
+  if (/^Wrestler\/Philipp Brunkovic(?:\.md)?$/.test(fileName)) {
+    fileName = "Wrestler/Philipp Brunckovic";
+    if (!linkTitle || linkTitle === "Philipp Brunkovic") linkTitle = "Philipp Brunckovic";
+  }
 
   let noteIcon = process.env.NOTE_ICON_DEFAULT;
   const title = linkTitle ? linkTitle : fileName;

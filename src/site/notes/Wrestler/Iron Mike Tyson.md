@@ -25,11 +25,11 @@ avg_rating: 91.5
 ### Advanced Stats
 | Record | Form | Facts |
 |:---:|---|---|
-| <img src="/img/charts/iron-mike-tyson_stats.png" width="200"> | **❌✅**<br>**Win:** Triple H & Iron Mike Tyson vs. Shawn Michaels & Logan Paul in [[Events/2022-11-17 - S04E12_ChokeSlamMania IV - Day 2\|S04E12_ChokeSlamMania IV - Day 2]] (2022-11-17)<br>**Loss:** EC3 & Philipp Brunkovic vs. Triple H & Iron Mike Tyson in [[Events/2022-11-17 - S04E12_ChokeSlamMania IV - Day 2\|S04E12_ChokeSlamMania IV - Day 2]] (2022-11-17)<br> | **Nemesis:** [[Wrestler/EC3\|EC3]]<br>**Partner:** [[Wrestler/Triple H\|Triple H]]<br>**Best Match:** 94% vs. EC3 & Philipp Brunkovic vs. Triple H & Iron Mike Tyson |
+| <img src="/img/charts/iron-mike-tyson_stats.png" width="200"> | **❌✅**<br>**Win:** Triple H & Iron Mike Tyson vs. Shawn Michaels & Logan Paul in [[Events/2022-11-17 - S04E12_ChokeSlamMania IV - Day 2\|S04E12_ChokeSlamMania IV - Day 2]] (2022-11-17)<br>**Loss:** EC3 & Philipp Brunckovic vs. Triple H & Iron Mike Tyson in [[Events/2022-11-17 - S04E12_ChokeSlamMania IV - Day 2\|S04E12_ChokeSlamMania IV - Day 2]] (2022-11-17)<br> | **Nemesis:** [[Wrestler/EC3\|EC3]]<br>**Partner:** [[Wrestler/Triple H\|Triple H]]<br>**Best Match:** 94% vs. EC3 & Philipp Brunckovic vs. Triple H & Iron Mike Tyson |
 
 ## Häufigste Gegner
 - [[Wrestler/EC3\|EC3]] (1x)
-- [[Wrestler/Philipp Brunkovic\|Philipp Brunkovic]] (1x)
+- [[Wrestler/Philipp Brunckovic\|Philipp Brunckovic]] (1x)
 - [[Wrestler/Shawn Michaels\|Shawn Michaels]] (1x)
 - [[Wrestler/Logan Paul\|Logan Paul]] (1x)
 
@@ -37,5 +37,5 @@ avg_rating: 91.5
 - [[Wrestler/Triple H\|Triple H]] (2x)
 
 ## Top Matches
-- 94%: [[Wrestler/EC3\|EC3]] & [[Wrestler/Philipp Brunkovic\|Philipp Brunkovic]] vs. [[Wrestler/Triple H\|Triple H]] & [[Wrestler/Iron Mike Tyson\|Iron Mike Tyson]] in [[Events/2022-11-17 - S04E12_ChokeSlamMania IV - Day 2\|S04E12_ChokeSlamMania IV - Day 2]] (2022-11-17)
+- 94%: [[Wrestler/EC3\|EC3]] & [[Wrestler/Philipp Brunckovic\|Philipp Brunckovic]] vs. [[Wrestler/Triple H\|Triple H]] & [[Wrestler/Iron Mike Tyson\|Iron Mike Tyson]] in [[Events/2022-11-17 - S04E12_ChokeSlamMania IV - Day 2\|S04E12_ChokeSlamMania IV - Day 2]] (2022-11-17)
 - 89%: [[Wrestler/Triple H\|Triple H]] & [[Wrestler/Iron Mike Tyson\|Iron Mike Tyson]] vs. [[Wrestler/Shawn Michaels\|Shawn Michaels]] & [[Wrestler/Logan Paul\|Logan Paul]] in [[Events/2022-11-17 - S04E12_ChokeSlamMania IV - Day 2\|S04E12_ChokeSlamMania IV - Day 2]] (2022-11-17)

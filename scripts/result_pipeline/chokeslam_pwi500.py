@@ -40,6 +40,17 @@ def normalize(name):
         return None
     return str(name).strip()
 
+def result_names(value):
+    if pd.isna(value):
+        return []
+    names = []
+    for raw in str(value).split(','):
+        name = {'Vader': 'Big Van Vader', 'Philipp Brunkovic': 'Philipp Brunckovic'}.get(raw.strip(), raw.strip())
+        if name and (name != 'Philipp Brunckovic' or name not in names):
+            names.append(name)
+    return names
+
+
 def compute_stats(df):
     stats = defaultdict(lambda: {
         'wins': 0, 'losses': 0, 'draws': 0, 
@@ -61,11 +72,11 @@ def compute_stats(df):
         championship = normalize(row['Championship'])
         is_title = row.get('IsChampionship', False)
         
-        winners = [w.strip() for w in str(row['Winner']).split(',') if w.strip()] if pd.notna(row['Winner']) and row['Winner'] != '' else []
-        losers = [l.strip() for l in str(row['Loser']).split(',') if l.strip()] if pd.notna(row['Loser']) and row['Loser'] != '' else []
+        winners = result_names(row['Winner'])
+        losers = result_names(row['Loser'])
         
         if draw_val and not winners:
-            draw_parts = [d.strip() for d in draw_val.split(',') if d.strip()]
+            draw_parts = result_names(draw_val)
             for p in draw_parts:
                 stats[p]['draws'] += 1
                 stats[p]['match_count'] += 1
@@ -308,10 +319,7 @@ def main():
     for column in ('Teilnehmer', 'Winner', 'Loser', 'Draw'):
         if column in df:
             df[column] = df[column].map(
-                lambda value: ', '.join(
-                    'Big Van Vader' if name.strip() == 'Vader' else name.strip()
-                    for name in str(value).split(',')
-                ) if pd.notna(value) else value
+                lambda value: ', '.join(result_names(value)) if pd.notna(value) else value
             )
     df['Datum'] = pd.to_datetime(df['Datum'], errors='coerce')
     

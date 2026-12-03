@@ -29,7 +29,7 @@ avg_rating: 73.0
 
 ## Häufigste Gegner
 - [[Wrestler/Killer Kelly\|Killer Kelly]] (1x)
-- [[Wrestler/Philipp Brunkovic\|Philipp Brunkovic]] (1x)
+- [[Wrestler/Philipp Brunckovic\|Philipp Brunckovic]] (1x)
 
 ## Häufigste Partner
 - [[Wrestler/El Torito\|El Torito]] (1x)

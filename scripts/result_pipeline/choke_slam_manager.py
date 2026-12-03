@@ -55,6 +55,7 @@ PATHS = {
 
 WRESTLER_ALIASES = {
     "Vader": "Big Van Vader",
+    "Philipp Brunkovic": "Philipp Brunckovic",
     "Brother Nero": "Jeff Hardy",
     "Bryan Danielson": "Daniel Bryan",
     "WALTER": "Gunther",
@@ -73,6 +74,18 @@ for _alias, _canonical in WRESTLER_ALIASES.items():
 def get_canonical_name(name):
     """Map alias to canonical name; return name unchanged if not an alias."""
     return WRESTLER_ALIASES.get(name, name)
+
+def unique_philipp(names):
+    """The two MotW IDs may occupy more than one historical slot."""
+    seen = False
+    result = []
+    for name in names:
+        if name == "Philipp Brunckovic":
+            if seen:
+                continue
+            seen = True
+        result.append(name)
+    return result
 
 # =============================================================================
 # HILFSFUNKTIONEN
@@ -182,6 +195,8 @@ def enhanced_smart_link(text, participants):
         entity = entity.strip()
         if entity:
             all_entities.append(entity)
+            if entity == "Philipp Brunckovic":
+                all_entities.append("Philipp Brunkovic")
             if entity.endswith("Jr") or entity.endswith("Jr."):
                 base_name = re.sub(r"\s*Jr\.?$", "", entity)
                 all_entities.append(base_name)
@@ -198,7 +213,8 @@ def enhanced_smart_link(text, participants):
 
     for entity in sorted(set(all_entities), key=len, reverse=True):
         if not any(x in entity for x in ["[[", "]]", "Championship"]):
-            text = re.sub(rf"(?<!\[)\b{re.escape(entity)}\b(?!\])", f"[[Wrestler/{entity}\|{entity}]]", text)
+            target = "Philipp Brunckovic" if entity == "Philipp Brunkovic" else entity
+            text = re.sub(rf"(?<!\[)\b{re.escape(entity)}\b(?!\])", f"[[Wrestler/{target}\|{target}]]", text)
 
     text = re.sub(r"\(TEMP_SECOND:([^)]+)\)", lambda m: f"({m.group(1)[0]}/[[Wrestler/{m.group(1)[1:].strip()}\|{m.group(1)[1:].strip()}]])", text)
     
@@ -348,7 +364,7 @@ def part1_xml_to_excel():
                 if slot and name and name.lower() != "none" and str(second).lower() != "true":
                     slot_map[int(slot)] = get_canonical_name(name.strip())
             
-            participants = ", ".join(slot_map.values())
+            participants = ", ".join(unique_philipp(slot_map.values()))
             winner_slots = [int(x.text) for x in match.findall(".//Winners/int") if x.text]
             loser_slots = [int(x.text) for x in match.findall(".//Losers/int") if x.text]
             winners = [slot_map[s] for s in winner_slots if s in slot_map]
@@ -373,9 +389,9 @@ def part1_xml_to_excel():
                 "Show": show, "Datum": date, "Venue": venue, "Location": location_city,
                 "Match": match_name, "Stipulation": extract_stipulation(match_name),
                 "Championship": championship, "Teilnehmer": participants,
-                "Winner": ", ".join(winners) if not is_draw else "",
-                "Loser": ", ".join(losers) if not is_draw else "",
-                "Draw": ", ".join(slot_map.values()) if is_draw else "",
+                "Winner": ", ".join(unique_philipp(winners)) if not is_draw else "",
+                "Loser": ", ".join(unique_philipp(losers)) if not is_draw else "",
+                "Draw": ", ".join(unique_philipp(slot_map.values())) if is_draw else "",
                 "Finish": finish.strip(". "), "Dauer": duration,
                 "Bewertung (Numerisch)": rating_num,
                 "Bewertung (Sterne)": get_star_text(rating_num),
@@ -400,7 +416,9 @@ def part1_xml_to_excel():
     wb.save(PFAD_EXCEL_OUTPUT)
     print(f"✅ Export abgeschlossen: {PFAD_EXCEL_OUTPUT}")
     # Also copy to Nextcloud for sharing
-    NC_PATH = "/Volumes/SSD_4TB/nextcloud/app/data/hendrik/files/Fire Prowrestling World/Choke_Slam_export.xlsx"
+    NC_PATH = os.environ.get("CHOKE_SLAM_NEXTCLOUD_EXPORT", "/Volumes/SSD_4TB/nextcloud/app/data/hendrik/files/Fire Prowrestling World/Choke_Slam_export.xlsx")
+    if not NC_PATH:
+        return True
     try:
         import shutil
         shutil.copy2(PFAD_EXCEL_OUTPUT, NC_PATH)
@@ -581,9 +599,9 @@ def part3_wrestlers():
     # Iterate matches for stats
     for _, row in df.iterrows():
         match_idx += 1
-        parts = [get_canonical_name(p.strip()) for p in str(row.get('Teilnehmer','')).split(',') if p.strip()]
-        winners = [get_canonical_name(x) for x in parse_list(row, 'Winner')]
-        losers = [get_canonical_name(x) for x in parse_list(row, 'Loser')]
+        parts = unique_philipp(get_canonical_name(p.strip()) for p in str(row.get('Teilnehmer','')).split(',') if p.strip())
+        winners = unique_philipp(get_canonical_name(x) for x in parse_list(row, 'Winner'))
+        losers = unique_philipp(get_canonical_name(x) for x in parse_list(row, 'Loser'))
         match_date = row['Datum']
         
         for name in parts:
@@ -632,7 +650,8 @@ def part3_wrestlers():
         last_5 = sorted(stats['matches'], key=lambda x: (x['date'], x['pos']), reverse=True)[:5]
         top_5 = sorted(stats['matches'], key=lambda x: x['rating'], reverse=True)[:5]
 
-        img_url = f"https://github.com/CptSpaulding1980/choke-slam-wrestling/releases/download/images/{name.replace(' ', '_')}.png"
+        image_name = "Philipp_Brunkovic" if name == "Philipp Brunckovic" else name.replace(' ', '_')
+        img_url = f"https://github.com/CptSpaulding1980/choke-slam-wrestling/releases/download/images/{image_name}.png"
         
         # Form Icons
         form_icons = "".join(["✅" if m['result']=='win' else "❌" if m['result']=='loss' else "⚪️" for m in reversed(last_5)])

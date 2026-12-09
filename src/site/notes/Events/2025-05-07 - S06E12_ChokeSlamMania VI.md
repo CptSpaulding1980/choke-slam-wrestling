@@ -14,6 +14,7 @@ image: "https://github.com/CptSpaulding1980/choke-slam-wrestling/releases/downlo
 **Date:** 2025-05-07
 **Venue:** Westchester County Civic Center - White Plains, New York, USA
 
+<div class="csw-event-video"><p>🎬 FULL EVENT VIDEO — 2025-05-07</p><video controls preload="none"><source src="https://github.com/CptSpaulding1980/choke-slam-wrestling/releases/download/video/S06E12_f61dbef48df50dcee1ac_c729132ff3fcaca5_full_event.mp4" type="video/mp4"></video><p>S06E12_ChokeSlamMania VI</p></div>
 ## Matches
 
 | Nr. | Type | Match | Finish | Time | Rating | Score |

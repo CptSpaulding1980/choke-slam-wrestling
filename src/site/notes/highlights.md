@@ -130,24 +130,15 @@ title: "Video Highlights"
   <div class="hl-grid">
     <div class="hl-card" data-type="full" data-season="s06">
       <video controls poster="https://github.com/CptSpaulding1980/choke-slam-wrestling/releases/download/images/ChokeSlam.png" preload="metadata">
-        <source src="https://github.com/CptSpaulding1980/choke-slam-wrestling/releases/download/video/S06E12_2500204906_2025-06-30_full_event.mp4" type="video/mp4">
+        <source src="https://github.com/CptSpaulding1980/choke-slam-wrestling/releases/download/video/S06E12_f61dbef48df50dcee1ac_c729132ff3fcaca5_full_event.mp4" type="video/mp4">
       </video>
       <div class="info">
-        <div class="title">S06E12 — ChokeSlamMania VI</div>
+        <div class="title">S06E12_ChokeSlamMania VI</div>
         <div class="meta">2025-05-07</div>
         <a href="/choke-slam-wrestling/events/2025-05-07-s06e12-chokeslammania-vi/">→ Event Page</a>
       </div>
     </div>
-    <div class="hl-card" data-type="full" data-season="s06">
-      <video controls poster="https://github.com/CptSpaulding1980/choke-slam-wrestling/releases/download/images/ChokeSlam.png" preload="metadata">
-        <source src="https://github.com/CptSpaulding1980/choke-slam-wrestling/releases/download/video/S06E06_2500193182_2025-06-30_full_event.mp4" type="video/mp4">
-      </video>
-      <div class="info">
-        <div class="title">S06E06 — G1 Climax</div>
-        <div class="meta">2024-09-09</div>
-        <a href="/choke-slam-wrestling/events/2024-09-09-s06e06-g1-climax---best-of-the-rest-from-the-pa/">→ Event Page</a>
-      </div>
-    </div>
+    
   </div>
 </div>
 

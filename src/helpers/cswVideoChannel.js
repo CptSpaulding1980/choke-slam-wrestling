@@ -3,7 +3,24 @@
 // nightly refresh (which only rewrites cards) always gets the same layout.
 // Contract kept for the pipeline and tests: every .hl-card keeps its <video>
 // (direct child, controls, one per source), its event link and ISO date text.
+const fs = require('node:fs');
+const path = require('node:path');
 const { parse } = require('node-html-parser');
+
+// Measured by scripts/csw_video_durations.py; missing entries fall back to
+// the legacy meta text ("2h 14m") or the Full Event / Clip label.
+function loadDurations() {
+  try { return JSON.parse(fs.readFileSync(path.join(__dirname, '../../data/video_durations.json'), 'utf8')); } catch { return {}; }
+}
+const clock = seconds => {
+  const total = Math.round(seconds);
+  const h = Math.floor(total / 3600), m = Math.floor(total % 3600 / 60), s = total % 60;
+  return h ? `${h}:${String(m).padStart(2, '0')}:${String(s).padStart(2, '0')}` : `${m}:${String(s).padStart(2, '0')}`;
+};
+const spoken = seconds => {
+  const h = Math.floor(seconds / 3600), m = Math.round(seconds % 3600 / 60);
+  return h ? `${h} Std. ${m} Min.` : `${Math.max(1, m)} Min.`;
+};
 
 const base = '/choke-slam-wrestling';
 const LOGO = `${base}/img/csw-official-logo.png?v=d6a1cfb45566`;
@@ -20,15 +37,16 @@ const sourceOf = card => {
   return video?.getAttribute('src') || video?.querySelector('source')?.getAttribute('src') || '';
 };
 
-function cardData(card) {
+function cardData(card, durations = {}) {
   const meta = card.querySelector('.meta')?.text.trim() || '';
   const title = prettyTitle(card.querySelector('.title')?.text.trim() || 'Video');
   const date = (meta.match(/\d{4}-\d{2}-\d{2}/) || sourceOf(card).match(/\d{4}-\d{2}-\d{2}/) || [])[0] || '';
-  const duration = (meta.match(/\b(\d+h(?:\s*\d+m)?|\d+m)\b/) || [])[1] || '';
+  const seconds = durations[sourceOf(card)] || 0;
+  const duration = seconds ? clock(seconds) : (meta.match(/\b(\d+h(?:\s*\d+m)?|\d+m)\b/) || [])[1] || '';
   const type = card.getAttribute('data-type') === 'full' ? 'Full Event' : 'Clip';
   const part = (title.match(/Teil\s*(\d+)/i) || [])[1] || '';
   return {
-    card, title, date, duration, type, part,
+    card, title, date, duration, seconds, type, part,
     season: card.getAttribute('data-season') || '',
     label: card.querySelector('.hl-season-label')?.text.trim() || '',
     href: card.querySelector('a[href]')?.getAttribute('href') || '',
@@ -43,13 +61,14 @@ function styleCard(item, index) {
   card.classList.add('yt-card');
   card.setAttribute('data-index', String(index));
   if (item.date) card.setAttribute('data-date', item.date);
+  if (item.duration) card.setAttribute('data-duration', item.duration);
   const badge = item.duration || (item.type === 'Full Event' ? 'FULL EVENT' : 'CLIP');
   const video = card.querySelector('video');
   // Overlay shares the thumbnail grid cell with the video (CSS), so the
   // video stays a direct child of the card.
   video.insertAdjacentHTML('afterend', `<button class="yt-thumb-overlay" type="button" aria-label="${escape(item.title)} abspielen" hidden>`
     + `<span class="yt-play" aria-hidden="true"></span>${item.part ? `<span class="yt-part">Teil ${escape(item.part)}</span>` : ''}`
-    + `<span class="yt-badge${item.duration ? '' : ' yt-badge--type'}">${escape(badge)}</span></button>`);
+    + `<span class="yt-badge${item.duration ? '' : ' yt-badge--type'}"${item.seconds ? ` aria-label="Laufzeit ${spoken(item.seconds)}"` : ''}>${escape(badge)}</span></button>`);
   const info = card.querySelector('.info');
   if (!info) return;
   const meta = info.querySelector('.meta');
@@ -60,9 +79,9 @@ function styleCard(item, index) {
   const title = info.querySelector('.title');
   if (title) title.set_content(escape(item.title));
   // Keep accessible names in step with the cleaned-up visible title.
-  const spoken = `${item.title} — ${item.label || item.type}`;
-  card.setAttribute('aria-label', spoken);
-  video.setAttribute('aria-label', spoken);
+  const accessibleName = `${item.title} — ${item.label || item.type}`;
+  card.setAttribute('aria-label', accessibleName);
+  video.setAttribute('aria-label', accessibleName);
   const label = info.querySelector('.hl-season-label');
   const when = item.date ? `<time datetime="${item.date}" data-relative>${germanDate(item.date)}</time>` : '';
   const line = `<div class="yt-meta"><span class="yt-channel-name">${CHANNEL}<span class="yt-verified" aria-label="verifiziert"></span></span>`
@@ -96,7 +115,8 @@ function buildVideoChannel(root, events = []) {
   if (root.querySelector('.yt-channel') || !root.querySelector('.hl-filter')) return;
   const cards = root.querySelectorAll('.hl-card');
   if (!cards.length) return;
-  const items = cards.map(cardData);
+  const durations = loadDurations();
+  const items = cards.map(card => cardData(card, durations));
   items.forEach(styleCard);
 
   // Shelf headings: "Season 8" + video count, like a channel playlist row.
@@ -111,12 +131,13 @@ function buildVideoChannel(root, events = []) {
   }
 
   const full = items.filter(item => item.type === 'Full Event').length;
+  const runtime = items.reduce((sum, item) => sum + (item.seconds || 0), 0);
   const seasons = new Set(items.map(item => item.season).filter(key => /^s\d+$/.test(key))).size;
   const newest = [...items].filter(item => item.date).sort((a, b) => b.date.localeCompare(a.date))[0] || items[0];
   const header = `<section class="yt-channel" aria-label="Kanal">`
     + `<img class="yt-channel-avatar" src="${LOGO}" alt="${CHANNEL}" width="128" height="128">`
     + `<div class="yt-channel-body"><p class="yt-channel-title">${CHANNEL}<span class="yt-verified" aria-label="verifiziert"></span></p>`
-    + `<p class="yt-channel-stats"><span>@ChokeSlamWrestling</span><span>${items.length} Videos</span><span>${full} Full Events</span><span>${items.length - full} Clips</span><span>${seasons} Seasons</span></p>`
+    + `<p class="yt-channel-stats"><span>@ChokeSlamWrestling</span><span>${items.length} Videos</span><span>${full} Full Events</span><span>${items.length - full} Clips</span><span>${seasons} Seasons</span>${runtime >= 3600 ? `<span>${Math.round(runtime / 3600)} Std. Videomaterial</span>` : ''}</p>`
     + `<p class="yt-channel-about">Alle Full Events, Match-Clips und legendären Momente der privaten Fantasy-Liga seit 2018 – von ChokeSlamMania bis zum Royal Rumble.</p>`
     + `<div class="yt-channel-actions"><button class="yt-btn yt-btn--primary" type="button" data-play-index="${newest.card.getAttribute('data-index')}" hidden>▶ Neuestes Video</button>`
     + `<a class="yt-btn" href="${base}/events/">Alle Events</a></div></div></section>`;
@@ -146,4 +167,4 @@ function buildVideoChannel(root, events = []) {
   if (hero) hero.remove();
 }
 
-module.exports = { buildVideoChannel, prettyTitle };
+module.exports = { buildVideoChannel, prettyTitle, clock };

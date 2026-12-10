@@ -134,6 +134,7 @@
     sub: card.querySelector('.yt-sub')?.textContent.replace(/\s+/g, ' ').trim() || '',
     subParts: [...(card.querySelector('.yt-sub')?.children || [])].map(node => node.textContent.trim()).filter(Boolean),
     href: card.querySelector('.yt-event-link')?.getAttribute('href') || '',
+    duration: card.dataset.duration || '',
   });
 
   const dialog = document.createElement('dialog');
@@ -170,8 +171,10 @@
       const button = document.createElement('button');
       button.type = 'button';
       button.className = 'yt-next-item';
-      button.innerHTML = '<img alt="" loading="lazy"><span><strong></strong><small></small></span>';
+      button.innerHTML = '<span class="yt-next-thumb"><img alt="" loading="lazy"><em></em></span><span><strong></strong><small></small></span>';
       button.querySelector('img').src = item.poster;
+      const length = button.querySelector('em');
+      if (item.duration) length.textContent = item.duration; else length.remove();
       button.querySelector('strong').textContent = item.title;
       button.querySelector('small').textContent = item.subParts.join(' · ');
       button.addEventListener('click', () => open(other));

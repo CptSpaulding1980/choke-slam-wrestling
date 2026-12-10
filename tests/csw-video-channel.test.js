@@ -39,3 +39,16 @@ test('Highlights page becomes a channel page without duplicating any video sourc
   assert.match(root.querySelector('.yt-count').text, /^\d+ Videos$/);
   assert.equal(enhanceContent(output, '/highlights/'), output);
 });
+
+test('measured video lengths render like YouTube timestamps on the thumbnail', () => {
+  const { clock } = require('../src/helpers/cswVideoChannel');
+  assert.equal(clock(28.9), '0:29');
+  assert.equal(clock(605), '10:05');
+  assert.equal(clock(20297.97), '5:38:18');
+  const durations = require('../data/video_durations.json');
+  const [source, seconds] = Object.entries(durations).find(([url]) => /full_event/.test(url));
+  const root = parse(enhanceContent(page.replace('S08E04_x_full_event.mp4', source), '/highlights/'));
+  const card = root.querySelector(`source[src="${source}"]`).closest('.hl-card');
+  assert.equal(card.querySelector('.yt-badge').text, clock(seconds));
+  assert.equal(card.getAttribute('data-duration'), clock(seconds));
+});

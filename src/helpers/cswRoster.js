@@ -4,7 +4,7 @@
 const fs = require('node:fs');
 const path = require('node:path');
 const matter = require('gray-matter');
-const { holdings } = require('./cswTitleCollectors');
+const { holdings, holdersOf, TITLES } = require('./cswTitleCollectors');
 
 const notesDir = path.join(__dirname, '../site/notes');
 const teamNames = { 'Saint Rebel Radicalz': 'Special Response Rangers' };
@@ -57,11 +57,33 @@ function currentSeason(dir = notesDir) {
   return { season, start };
 }
 
+// Current champions: the line under "## 👑 Aktuelle Champions" on each title page.
+// Belt icons (text-free crops of the title art) live in src/site/img/belts/.
+const beltIcon = { 'choke-slam-world-championship': 'world', 'choke-slam-womens-championship': 'womens',
+  'choke-slam-international-championship': 'international', 'choke-slam-tag-team-championship': 'tag-team',
+  'choke-slam-trios-championship': 'trios' };
+function currentChampions(dir = notesDir) {
+  const map = new Map();
+  for (const title of TITLES) {
+    let text;
+    try { text = fs.readFileSync(path.join(dir, 'Championships', `${title.slug}.md`), 'utf8'); } catch { continue; }
+    const { data, content } = matter(text);
+    const line = (content.match(/^##\s+👑\s+Aktuelle Champions[^\n]*\n([^\n]+)/m) || [])[1] || '';
+    const name = String(data.title || '').replace(/Championship$/, 'Champion');
+    for (const holder of holdersOf(line)) {
+      const slug = wrestlerSlug(holder);
+      if (!map.has(slug)) map.set(slug, []);
+      map.get(slug).push({ name, icon: beltIcon[title.slug], href: `/choke-slam-wrestling/championships/${title.slug}/` });
+    }
+  }
+  return map;
+}
+
 const wrestlerSlug = name => name.toLowerCase().replace(/[\s_]+/g, '-').replace(/[^a-z0-9-]/g, '');
 
 function rosterData(dir = notesDir) {
   const titles = new Map([...holdings(dir)].map(([name, held]) => [wrestlerSlug(name), held.size]));
-  return { teams: teams(dir), last: lastMatches(dir), titles, season: currentSeason(dir) };
+  return { teams: teams(dir), last: lastMatches(dir), titles, season: currentSeason(dir), champions: currentChampions(dir) };
 }
 
 const columns = [
@@ -117,6 +139,10 @@ function enhanceRosterIndex(root, data = rosterData()) {
     return `<th scope="col" class="col-${key}" data-sort="${key}" data-type="${type}"${sort}><button type="button">${label}<span class="sort-icon" aria-hidden="true"></span></button></th>`;
   }).join('');
 
+  const belts = slug => {
+    const held = (data.champions && data.champions.get(slug)) || [];
+    return held.length ? `<span class="roster-belts">${held.filter(t => t.icon).map(t => `<a class="roster-belt" href="${t.href}" title="${escape(t.name)}" aria-label="${escape(t.name)}" data-tip="${escape(t.name)}"><img src="/choke-slam-wrestling/img/belts/${t.icon}.png" alt="" width="34" height="18" loading="lazy"></a>`).join('')}</span>` : '';
+  };
   const body = rows.map(row => {
     const team = row.team
       ? `<a class="roster-team team-${row.team.slug}" href="/choke-slam-wrestling/teams/${row.team.slug}/">${escape(row.team.name)}</a>` : '<span class="roster-none">–</span>';
@@ -124,7 +150,7 @@ function enhanceRosterIndex(root, data = rosterData()) {
     const rate = Math.max(0, Math.min(100, row.winrate));
     const filters = ['all', active(row) && 'active', row.titles && 'champions', row.matches >= 25 && 'veterans', row.team && `team:${row.team.slug}`].filter(Boolean).join(' ');
     return `<tr data-filters="${filters}" data-search="${escape(row.name.toLowerCase())}">`
-      + `<th scope="row" class="col-name" data-v="${escape(row.name)}"><a href="${escape(row.href)}">${escape(row.name)}</a>${active(row) ? '<span class="roster-live" title="Aktiv in der laufenden Season">Aktiv</span>' : ''}</th>`
+      + `<th scope="row" class="col-name" data-v="${escape(row.name)}"><a href="${escape(row.href)}">${escape(row.name)}</a>${belts(row.slug)}${active(row) ? '<span class="roster-live" title="Aktiv in der laufenden Season">Aktiv</span>' : ''}</th>`
       + `<td class="col-team" data-v="${escape(row.team?.name || '')}">${team}</td>`
       + `<td class="col-titles" data-v="${row.titles}">${crowns}</td>`
       + `<td class="col-matches" data-v="${row.matches}">${row.matches}</td>`
@@ -146,4 +172,4 @@ function enhanceRosterIndex(root, data = rosterData()) {
     + `<p class="roster-empty" hidden data-roster-empty>Kein Wrestler passt zu Suche und Filter.</p></section>`);
 }
 
-module.exports = { enhanceRosterIndex, rosterData, currentSeason };
+module.exports = { enhanceRosterIndex, rosterData, currentSeason, currentChampions };

@@ -16,6 +16,8 @@ function loadEvents(directory = path.join(__dirname, '../site/notes/Events')) {
     const videos = root.querySelectorAll('video').map(video => ({
       source: video.getAttribute('src') || video.querySelector('source')?.getAttribute('src'),
       poster: isPoster(video.getAttribute('poster')) ? video.getAttribute('poster') : poster,
+      role: video.getAttribute('data-csw-video-role'),
+      title: video.getAttribute('data-csw-video-title'),
     }));
     // Facts for the Videos page spotlight; the last match row is the main event.
     const rows = content.split(/^## Matches\s*$/m)[1]?.split(/^## /m)[0].split('\n').filter(line => /^\|\s*\d+\s*\|/.test(line)) || [];
@@ -71,8 +73,10 @@ function reconcileHighlights(root, events) {
       root.insertAdjacentHTML('beforeend', `<section class="hl-season" data-season="${key}"><h2>Season ${Number(season)} — Videos</h2><div class="hl-grid"></div></section>`);
       grid = root.querySelector(`.hl-season[data-season="${key}"] .hl-grid`);
     }
-    const type = /full_event/i.test(source) ? 'full' : 'clip';
-    grid.insertAdjacentHTML('beforeend', `<article class="hl-card" data-type="${type}" data-season="${key}"><video controls preload="none" poster="${escape(resolvePoster(event.href, source, events))}"><source src="${escape(source)}" type="video/mp4"></video><div class="info"><div class="title">${escape(event.title.replace('_', ' — '))}</div><div class="meta">${escape(event.date)}</div><a href="/choke-slam-wrestling${escape(event.href)}">→ Event Page</a></div></article>`);
+    const video = event.videos.find(item => item.source === source);
+    const type = ['full', 'clip'].includes(video?.role) ? video.role : /full_event/i.test(source) ? 'full' : 'clip';
+    const title = video?.title || event.title.replace('_', ' — ');
+    grid.insertAdjacentHTML('beforeend', `<article class="hl-card" data-type="${type}" data-season="${key}"><video controls preload="none" poster="${escape(resolvePoster(event.href, source, events))}"><source src="${escape(source)}" type="video/mp4"></video><div class="info"><div class="title">${escape(title)}</div><div class="meta">${escape(event.date)}</div><a href="/choke-slam-wrestling${escape(event.href)}">→ Event Page</a></div></article>`);
     present.add(source);
   }
 }

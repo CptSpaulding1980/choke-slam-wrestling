@@ -15,6 +15,7 @@ import re
 import sys
 import xml.etree.ElementTree as ET
 from dataclasses import dataclass
+from html.parser import HTMLParser
 from io import BytesIO
 from pathlib import Path
 from typing import Dict, Iterable, List, Mapping, Sequence, Set, Tuple
@@ -402,6 +403,27 @@ def update_champion_panels(repo: Path) -> int:
     return relation_count
 
 
+class _ExplicitVideoMetadata(HTMLParser):
+    """Associate maintained video roles with the exact source URL."""
+
+    def __init__(self) -> None:
+        super().__init__()
+        self.video: dict = {}
+        self.by_source: Dict[str, dict] = {}
+
+    def handle_starttag(self, tag, attrs):
+        if tag == 'video':
+            self.video = dict(attrs)
+        if tag in ('video', 'source') and self.video.get('data-csw-video-role'):
+            src = dict(attrs).get('src')
+            if src:
+                self.by_source[src] = self.video
+
+    def handle_endtag(self, tag):
+        if tag == 'video':
+            self.video = {}
+
+
 def _season_eight_videos(repo: Path) -> List[dict]:
     videos: List[dict] = []
     for path in sorted((repo / "src/site/notes/Events").glob("*.md")):
@@ -411,8 +433,23 @@ def _season_eight_videos(repo: Path) -> List[dict]:
         season_match = re.search(r"S08E\d+", title, flags=re.IGNORECASE)
         if not season_match:
             continue
+        # Keep legacy unannotated source discovery; a maintained role wins over
+        # filename conventions. Number full-event parts, never ancillary clips.
+        metadata = _ExplicitVideoMetadata()
+        metadata.feed(body.split('\n## Matches', 1)[0])
         urls = re.findall(r'<source\s+[^>]*src="([^"]+\.mp4)"', body, flags=re.IGNORECASE)
-        for index, url in enumerate(dict.fromkeys(urls), 1):
+        media = []
+        for url in dict.fromkeys(map(html.unescape, urls)):
+            explicit = metadata.by_source.get(url, {})
+            kind = explicit.get('data-csw-video-role') or ('full' if 'full_event' in url.casefold() else 'clip')
+            if kind not in ('full', 'clip'):
+                raise ValueError(f'Unsupported video role in {path.name}: {kind!r}')
+            media.append((url, kind, explicit.get('data-csw-video-title')))
+        full_count = sum(kind == 'full' for _, kind, _ in media)
+        full_part = 0
+        for url, kind, caption in media:
+            if kind == 'full':
+                full_part += 1
             videos.append(
                 {
                     "title": title,
@@ -420,8 +457,9 @@ def _season_eight_videos(repo: Path) -> List[dict]:
                     "permalink": str(frontmatter.get("permalink") or ""),
                     "poster": str(frontmatter.get("image") or ""),
                     "url": url,
-                    "type": "full" if "full_event" in url.casefold() else "clip",
-                    "part": index if len(urls) > 1 else None,
+                    "type": kind,
+                    "part": full_part if kind == 'full' and full_count > 1 else None,
+                    **({"media_title": caption} if caption else {}),
                 }
             )
     # Stable numeric episode ordering keeps each event's existing source/part
@@ -439,7 +477,7 @@ def update_season_eight_highlights(repo: Path) -> int:
         raise ValueError("No Season 8 event videos found; refusing to erase the highlights section")
     cards = []
     for video in videos:
-        title = video["title"].replace("_", " — ", 1)
+        title = video.get("media_title") or video["title"].replace("_", " — ", 1)
         if video["part"]:
             title += f" · Teil {video['part']}"
         poster = video["poster"] or "https://github.com/CptSpaulding1980/choke-slam-wrestling/releases/download/images/ChokeSlam.png"

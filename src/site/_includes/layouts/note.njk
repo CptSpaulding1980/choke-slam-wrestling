@@ -10,7 +10,8 @@ permalink: "notes/{{ page.fileSlug | slugify }}/"
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="theme-color" content="#101113">
-  <title>{% if isHome %}Choke Slam Wrestling – Die Liga{% else %}{{ displayTitle }} – Choke Slam Wrestling{% endif %}</title>
+  <title>{% if isHome %}Choke Slam Wrestling – Die Liga{% elif page.url == '/highlights/' %}{{ displayTitle }}{% else %}{{ displayTitle }} – Choke Slam Wrestling{% endif %}</title>{% if page.url == '/highlights/' %}
+  <link rel="canonical" href="{{ section.href }}">{% endif %}
   <link href="{{ 'styles/custom-style.css' | cswAsset }}" rel="stylesheet">
   {% for imp in dynamics.common.head %}{% include imp %}{% endfor %}
   {% for imp in dynamics.notes.head %}{% include imp %}{% endfor %}
@@ -22,7 +23,6 @@ permalink: "notes/{{ page.fileSlug | slugify }}/"
       {% include "components/landing.njk" %}
     {% else %}
       <nav class="breadcrumbs" aria-label="Brotkrumennavigation"><a href="/choke-slam-wrestling/">Start</a><span aria-hidden="true">/</span><a href="{{ section.href }}">{{ section.label }}</a></nav>
-      <p class="eyebrow">CSW / {{ section.label }}</p>
       <article class="note-content">
         {% if '<h1' not in content %}<h1>{{ displayTitle }}</h1>{% endif %}
         {{ content | hideDataview | taggify | link | cswContent(page.url) | safe }}

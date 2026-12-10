@@ -331,6 +331,24 @@ class GeneratedContentTests(unittest.TestCase):
         site_sync.update_season_eight_highlights(self.repo)
         self.assertEqual(highlights.read_text(encoding="utf-8"), first)
 
+    def test_explicit_clip_title_and_role_do_not_turn_one_full_event_into_two_parts(self):
+        highlights = self.repo / "src/site/notes/highlights.md"
+        highlights.write_text(site_sync.HIGHLIGHTS_START + '\n' + site_sync.HIGHLIGHTS_END
+                              + '\n<button onclick="filter(\'s08\')">Season 8</button>')
+        (self.repo / "src/site/notes/Events/fixture.md").write_text(
+            '---\ntitle: S08E01_Example\npermalink: /events/example/\n---\n'
+            '<video data-csw-video-role="clip" data-csw-video-title="Moment &amp; Finale">'
+            '<source src="https://example.test/clip_full_event.mp4"></video>\n'
+            '<video data-csw-video-role="full">'
+            '<source src="https://example.test/complete.mp4"></video>\n')
+        self.assertEqual(site_sync.update_season_eight_highlights(self.repo), 2)
+        text = highlights.read_text()
+        self.assertIn('data-type="clip"', text)
+        self.assertIn('>Moment &amp; Finale</div>', text)
+        self.assertIn('data-type="full"', text)
+        self.assertIn('>S08E01 — Example</div>', text)
+        self.assertNotIn('Teil ', text)
+
     def test_event_link_validator_handles_escaped_pipes_and_special_names(self):
         event = self.repo / "src/site/notes/Events/2024-01-01 - Show: Don't_Stop!.md"
         event.write_text(

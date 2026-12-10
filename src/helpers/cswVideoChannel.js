@@ -40,7 +40,9 @@ const sourceOf = card => {
 function cardData(card, durations = {}) {
   const meta = card.querySelector('.meta')?.text.trim() || '';
   const title = prettyTitle(card.querySelector('.title')?.text.trim() || 'Video');
-  const date = (meta.match(/\d{4}-\d{2}-\d{2}/) || sourceOf(card).match(/\d{4}-\d{2}-\d{2}/) || [])[0] || '';
+  const iso = meta.match(/\b\d{4}-\d{2}-\d{2}\b/)?.[0] || '';
+  const parsed = new Date(`${iso}T00:00:00Z`);
+  const date = Number.isFinite(parsed.getTime()) && parsed.toISOString().slice(0, 10) === iso ? iso : '';
   const seconds = durations[sourceOf(card)] || 0;
   const duration = seconds ? clock(seconds) : (meta.match(/\b(\d+h(?:\s*\d+m)?|\d+m)\b/) || [])[1] || '';
   const type = card.getAttribute('data-type') === 'full' ? 'Full Event' : 'Clip';

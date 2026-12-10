@@ -22,7 +22,6 @@ function sectionFor(url = '/') {
 
 // Presentation-only enhancement: generated notes and historical results stay intact.
 function displayTitle(title, url = '') {
-  if (/^\/highlights\/$/.test(url)) return 'Videos und Highlights';
   return url.includes('/teams/') && title === 'Saint Rebel Radicalz' ? 'Special Response Rangers' : title;
 }
 

@@ -30,11 +30,42 @@
   });
   const filters = document.querySelector('.hl-filter');
   if (filters) {
+    const newestFirst = cards => [...cards].sort((a, b) => (b.dataset.date || '').localeCompare(a.dataset.date || ''));
+    // Keep season shelves and all full-event slots in place; only sort clips
+    // within each shelf. Equal and unknown dates keep their original order.
+    for (const grid of document.querySelectorAll('.hl-season .hl-grid')) {
+      const clips = [...grid.querySelectorAll('.hl-card[data-type="clip"]')];
+      const slots = clips.map(card => {
+        const slot = document.createComment('clip slot');
+        card.before(slot);
+        return slot;
+      });
+      newestFirst(clips).forEach((card, i) => slots[i].replaceWith(card));
+    }
+    // The global clip filter is one chronological shelf, not season groups.
+    // Move the existing cards, never clone media players or duplicate sources.
+    const clips = [...document.querySelectorAll('.hl-season .hl-card[data-type="clip"]')];
+    const origins = clips.map(card => {
+      const anchor = document.createComment('clip origin');
+      card.before(anchor);
+      return anchor;
+    });
+    const clipShelf = document.createElement('section');
+    clipShelf.className = 'hl-season';
+    clipShelf.setAttribute('aria-label', 'Clips');
+    clipShelf.hidden = true;
+    clipShelf.innerHTML = '<h2 class="yt-shelf-title">Clips</h2><div class="hl-grid"></div>';
+    filters.after(clipShelf);
     filters.hidden = false;
     filters.addEventListener('click', event => {
       const button = event.target.closest('button[data-filter]');
       if (!button) return;
       const type = button.dataset.filter;
+      if (type === 'clip') {
+        clipShelf.querySelector('.hl-grid').append(...newestFirst(clips));
+      } else {
+        clips.forEach((card, i) => origins[i].after(card));
+      }
       for (const item of filters.querySelectorAll('button')) {
         const selected = item === button;
         item.classList.toggle('active', selected);
@@ -161,9 +192,9 @@
     event.hidden = !data.href;
     event.href = data.href || '#';
     dialog.querySelector('.yt-modal-download').href = data.source;
-    const visible = cards.filter(other => !other.hidden && other !== card);
-    const start = visible.findIndex(other => cards.indexOf(other) > cards.indexOf(card));
-    const next = [...visible.slice(start < 0 ? 0 : start), ...visible.slice(0, start < 0 ? 0 : start)].slice(0, 8);
+    const visible = [...document.querySelectorAll('.yt-card:not([hidden])')];
+    const start = visible.indexOf(card) + 1;
+    const next = [...visible.slice(start), ...visible.slice(0, start)].filter(other => other !== card).slice(0, 8);
     list.innerHTML = '';
     for (const other of next) {
       const item = info(other);

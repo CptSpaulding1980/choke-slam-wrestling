@@ -5,12 +5,12 @@ title: Sasha Banks
 tags:
 - wrestler
 img: https://github.com/CptSpaulding1980/choke-slam-wrestling/releases/download/images/Sasha_Banks.png
-matches: 22
+matches: 23
 wins: 14
-losses: 6
+losses: 7
 draws: 2
-win_percent: 63.6
-avg_rating: 87.55
+win_percent: 60.9
+avg_rating: 87.57
 ---
 
 # Sasha Banks
@@ -27,7 +27,7 @@ avg_rating: 87.55
 ## Karriere-Statistiken
 | Matches | Siege | Niederlagen | Draws | Win % | Ø Rating |
 |---|---|---|---|---|---|
-| 22 | 14 | 6 | 2 | 63.6% | 87.55 |
+| 23 | 14 | 7 | 2 | 60.9% | 87.57 |
 
 ### Advanced Stats
 | Record | Form | Facts |
@@ -43,10 +43,10 @@ avg_rating: 87.55
 
 ## Häufigste Partner
 - [[Wrestler/Jon Moxley\|Jon Moxley]] (4x)
-- [[Wrestler/Chris Jericho\|Chris Jericho]] (1x)
-- [[Wrestler/Chris Benoit\|Chris Benoit]] (1x)
-- [[Wrestler/Wardlow\|Wardlow]] (1x)
-- [[Wrestler/Edge\|Edge]] (1x)
+- [[Wrestler/Akira Hokuto\|Akira Hokuto]] (1x)
+- [[Wrestler/Alundra Blayze\|Alundra Blayze]] (1x)
+- [[Wrestler/Aoife Valkyrie\|Aoife Valkyrie]] (1x)
+- [[Wrestler/Athena\|Athena]] (1x)
 
 ## Top Matches
 - 100%: [[Wrestler/Chris Jericho\|Chris Jericho]] vs. [[Wrestler/Daniel Bryan\|Daniel Bryan]] vs. [[Wrestler/Sasha Banks\|Sasha Banks]] in [[Events/2025-10-27 - S07E05_Threeway Fiasko\|S07E05_Threeway Fiasko]] (2025-10-27)

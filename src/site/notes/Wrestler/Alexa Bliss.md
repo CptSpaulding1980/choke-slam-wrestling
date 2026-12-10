@@ -5,12 +5,12 @@ title: Alexa Bliss
 tags:
 - wrestler
 img: https://github.com/CptSpaulding1980/choke-slam-wrestling/releases/download/images/Alexa_Bliss.png
-matches: 22
+matches: 26
 wins: 9
-losses: 13
+losses: 17
 draws: 0
-win_percent: 40.9
-avg_rating: 85.91
+win_percent: 34.6
+avg_rating: 87.38
 ---
 
 # Alexa Bliss
@@ -20,7 +20,7 @@ avg_rating: 85.91
 ## Karriere-Statistiken
 | Matches | Siege | Niederlagen | Draws | Win % | Ø Rating |
 |---|---|---|---|---|---|
-| 22 | 9 | 13 | 0 | 40.9% | 85.91 |
+| 26 | 9 | 17 | 0 | 34.6% | 87.38 |
 
 ### Advanced Stats
 | Record | Form | Facts |
@@ -31,19 +31,19 @@ avg_rating: 85.91
 - [[Wrestler/Jonathan Gresham\|Jonathan Gresham]] (3x)
 - [[Wrestler/Bull Nakano\|Bull Nakano]] (3x)
 - [[Wrestler/Randy Savage\|Randy Savage]] (2x)
-- [[Wrestler/Ikemen Jiro\|Ikemen Jiro]] (2x)
-- [[Wrestler/Ludwig Kaiser\|Ludwig Kaiser]] (2x)
+- [[Wrestler/Shayna Baszler\|Shayna Baszler]] (2x)
+- [[Wrestler/Bret Hart\|Bret Hart]] (2x)
 
 ## Häufigste Partner
-- [[Wrestler/Hulk Hogan\|Hulk Hogan]] (5x)
-- [[Wrestler/Brandon\|Brandon]] (4x)
-- [[Wrestler/Grayson Waller\|Grayson Waller]] (4x)
-- [[Wrestler/Seth Rollins\|Seth Rollins]] (3x)
-- [[Wrestler/Bret Hart\|Bret Hart]] (2x)
+- [[Wrestler/Hulk Hogan\|Hulk Hogan]] (7x)
+- [[Wrestler/Brandon\|Brandon]] (6x)
+- [[Wrestler/Grayson Waller\|Grayson Waller]] (6x)
+- [[Wrestler/Gigi Dolin\|Gigi Dolin]] (4x)
+- [[Wrestler/Randy Savage\|Randy Savage]] (4x)
 
 ## Top Matches
 - 103%: [[Teams/Militanter Mummenschanz\|Militanter Mummenschanz]] vs. [[Teams/Saint Rebel Radicalz\|Saint Rebel Radicalz]] in [[Events/2023-10-09 - S05E09_Survivor Series - War Games\|S05E09_Survivor Series - War Games]] (2023-10-09)
+- 100%: Aztec Warfare in [[Events/2023-04-19 - S05E04_Lucha Underground\|S05E04_Lucha Underground]] (2023-04-19)
 - 100%: [[Hardcore Title]] Tournament Semi Finals in [[Events/2023-06-26 - S05E06_ECSW\|S05E06_ECSW]] (2023-06-26)
+- 100%: Cibernetico in [[Events/2023-08-22 - S05E08_Dia de los Muertos\|S05E08_Dia de los Muertos]] (2023-08-22)
 - 99%: [[Choke Slam Hardcore Championship]]: [[Wrestler/Alexa Bliss\|Alexa Bliss]] vs. [[Wrestler/Bret Hart\|Bret Hart]] vs. [[Wrestler/Hulk Hogan\|Hulk Hogan]] in [[Events/2023-06-26 - S05E06_ECSW\|S05E06_ECSW]] (2023-06-26)
-- 99%: [[Teams/Saint Rebel Radicalz\|Saint Rebel Radicalz]] vs. [[Teams/Sweet 'n Sour Elite\|Sweet 'n Sour Elite]] in [[Events/2023-10-09 - S05E09_Survivor Series - War Games\|S05E09_Survivor Series - War Games]] (2023-10-09)
-- 98%: [[Wrestler/Randy Savage\|Randy Savage]] vs. [[Wrestler/Alexa Bliss\|Alexa Bliss]] in [[Events/2022-12-16 - S05E01_King of the Ring\|S05E01_King of the Ring]] (2022-12-16)

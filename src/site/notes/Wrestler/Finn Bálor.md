@@ -6,12 +6,12 @@ tags:
 - wrestler
 img: "https://github.com/CptSpaulding1980/choke-slam-wrestling/releases/download/images/Finn_B\xE1\
   lor.png"
-matches: 20
+matches: 21
 wins: 10
-losses: 8
+losses: 9
 draws: 2
-win_percent: 50.0
-avg_rating: 86.4
+win_percent: 47.6
+avg_rating: 86.52
 ---
 
 # Finn Bálor
@@ -21,7 +21,7 @@ avg_rating: 86.4
 ## Karriere-Statistiken
 | Matches | Siege | Niederlagen | Draws | Win % | Ø Rating |
 |---|---|---|---|---|---|
-| 20 | 10 | 8 | 2 | 50.0% | 86.40 |
+| 21 | 10 | 9 | 2 | 47.6% | 86.52 |
 
 ### Advanced Stats
 | Record | Form | Facts |
@@ -36,11 +36,11 @@ avg_rating: 86.4
 - [[Wrestler/Joe Hendry\|Joe Hendry]] (2x)
 
 ## Häufigste Partner
-- [[Wrestler/Fallon Henley\|Fallon Henley]] (7x)
-- [[Wrestler/KUSHIDA\|KUSHIDA]] (5x)
-- [[Wrestler/Randy Savage\|Randy Savage]] (4x)
-- [[Wrestler/Hiroshi Tanahashi\|Hiroshi Tanahashi]] (3x)
-- [[Wrestler/Dominik Mysterio\|Dominik Mysterio]] (3x)
+- [[Wrestler/Fallon Henley\|Fallon Henley]] (8x)
+- [[Wrestler/KUSHIDA\|KUSHIDA]] (6x)
+- [[Wrestler/Randy Savage\|Randy Savage]] (5x)
+- [[Wrestler/Hiroshi Tanahashi\|Hiroshi Tanahashi]] (4x)
+- [[Wrestler/The Undertaker\|The Undertaker]] (3x)
 
 ## Top Matches
 - 102%: [[Wrestler/Megumi Kudo\|Megumi Kudo]] vs. [[Wrestler/Kazuchika Okada\|Kazuchika Okada]] vs. [[Wrestler/Madusa\|Madusa]] vs. [[Wrestler/Finn Bálor\|Finn Bálor]] in [[Events/2026-10-26 - S08E03_Tribute to the Bastard\|S08E03_Tribute to the Bastard]] (2026-10-26)

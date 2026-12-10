@@ -5,12 +5,12 @@ title: Brody King
 tags:
 - wrestler
 img: https://github.com/CptSpaulding1980/choke-slam-wrestling/releases/download/images/Brody_King.png
-matches: 8
+matches: 9
 wins: 1
-losses: 6
+losses: 7
 draws: 1
-win_percent: 12.5
-avg_rating: 82.88
+win_percent: 11.1
+avg_rating: 84.78
 ---
 
 # Brody King
@@ -20,12 +20,12 @@ avg_rating: 82.88
 ## Karriere-Statistiken
 | Matches | Siege | Niederlagen | Draws | Win % | Ø Rating |
 |---|---|---|---|---|---|
-| 8 | 1 | 6 | 1 | 12.5% | 82.88 |
+| 9 | 1 | 7 | 1 | 11.1% | 84.78 |
 
 ### Advanced Stats
 | Record | Form | Facts |
 |:---:|---|---|
-| <img src="/img/charts/brody-king_stats.png" width="200"> | **✅❌❌❌❌**<br>**Loss:** Barb Wire: Terry Funk vs. Brody King in [[Events/2023-06-26 - S05E06_ECSW\|S05E06_ECSW]] (2023-06-26)<br>**Loss:** Hardcore Title Tournament Semi Finals in [[Events/2023-06-26 - S05E06_ECSW\|S05E06_ECSW]] (2023-06-26)<br>**Loss:** Sweet 'n Sour Elite vs. Bobby Eaton & Dusty Rhodes in [[Events/2023-05-30 - S05E05_WCSW\|S05E05_WCSW]] (2023-05-30)<br>**Loss:** Choke Slam Hardcore Championship: Randy Savage vs. Brody King vs. WALTER (c) in [[Events/2022-12-16 - S05E01_King of the Ring\|S05E01_King of the Ring]] (2022-12-16)<br>**Win:** Sami Zayn vs. Davey Boy Smith vs. Brody King vs. Ridge Holland vs. Hawk vs. Hulk Hogan in [[Events/2022-12-16 - S05E01_King of the Ring\|S05E01_King of the Ring]] (2022-12-16)<br> | **Nemesis:** [[Wrestler/Davey Boy Smith\|Davey Boy Smith]]<br>**Partner:** [[Wrestler/Ridge Holland\|Ridge Holland]]<br>**Best Match:** 102% vs. Hardcore Title Tournament Semi Finals |
+| <img src="/img/charts/brody-king_stats.png" width="200"> | **❌❌❌❌❌**<br>**Loss:** Barb Wire: Terry Funk vs. Brody King in [[Events/2023-06-26 - S05E06_ECSW\|S05E06_ECSW]] (2023-06-26)<br>**Loss:** Hardcore Title Tournament Semi Finals in [[Events/2023-06-26 - S05E06_ECSW\|S05E06_ECSW]] (2023-06-26)<br>**Loss:** Sweet 'n Sour Elite vs. Bobby Eaton & Dusty Rhodes in [[Events/2023-05-30 - S05E05_WCSW\|S05E05_WCSW]] (2023-05-30)<br>**Loss:** Aztec Warfare in [[Events/2023-04-19 - S05E04_Lucha Underground\|S05E04_Lucha Underground]] (2023-04-19)<br>**Loss:** Choke Slam Hardcore Championship: Randy Savage vs. Brody King vs. WALTER (c) in [[Events/2022-12-16 - S05E01_King of the Ring\|S05E01_King of the Ring]] (2022-12-16)<br> | **Nemesis:** [[Wrestler/Davey Boy Smith\|Davey Boy Smith]]<br>**Partner:** [[Wrestler/Ridge Holland\|Ridge Holland]]<br>**Best Match:** 102% vs. Hardcore Title Tournament Semi Finals |
 
 ## Häufigste Gegner
 - [[Wrestler/Davey Boy Smith\|Davey Boy Smith]] (2x)
@@ -36,14 +36,14 @@ avg_rating: 82.88
 
 ## Häufigste Partner
 - [[Wrestler/Ridge Holland\|Ridge Holland]] (2x)
-- [[Wrestler/Randy Savage\|Randy Savage]] (1x)
-- [[Wrestler/Bull Nakano\|Bull Nakano]] (1x)
-- [[Wrestler/Justin Credible\|Justin Credible]] (1x)
-- [[Wrestler/Mike Awesome\|Mike Awesome]] (1x)
+- [[Wrestler/Randy Savage\|Randy Savage]] (2x)
+- [[Wrestler/Pac\|Pac]] (1x)
+- [[Wrestler/Hulk Hogan\|Hulk Hogan]] (1x)
+- [[Wrestler/Gigi Dolin\|Gigi Dolin]] (1x)
 
 ## Top Matches
 - 102%: [[Hardcore Title]] Tournament Semi Finals in [[Events/2023-06-26 - S05E06_ECSW\|S05E06_ECSW]] (2023-06-26)
+- 100%: Aztec Warfare in [[Events/2023-04-19 - S05E04_Lucha Underground\|S05E04_Lucha Underground]] (2023-04-19)
 - 97%: [[Wrestler/Ridge Holland\|Ridge Holland]] & [[Wrestler/Brody King\|Brody King]] vs. [[Wrestler/Eddie Edwards\|Eddie Edwards]] & [[Wrestler/Kenny Omega\|Kenny Omega]] in [[Events/2022-12-16 - S05E01_King of the Ring\|S05E01_King of the Ring]] (2022-12-16)
 - 82%: Barb Wire: [[Wrestler/Terry Funk\|Terry Funk]] vs. [[Wrestler/Brody King\|Brody King]] in [[Events/2023-06-26 - S05E06_ECSW\|S05E06_ECSW]] (2023-06-26)
 - 79%: [[Wrestler/Davey Boy Smith\|Davey Boy Smith]] & [[Wrestler/Sami Zayn\|Sami Zayn]] vs. [[Wrestler/Ridge Holland\|Ridge Holland]] & [[Wrestler/Brody King\|Brody King]] in [[Events/2022-12-16 - S05E01_King of the Ring\|S05E01_King of the Ring]] (2022-12-16)
-- 79%: [[Choke Slam Hardcore Championship]]: [[Wrestler/Randy Savage\|Randy Savage]] vs. [[Wrestler/Brody King\|Brody King]] vs. WALTER (c) in [[Events/2022-12-16 - S05E01_King of the Ring\|S05E01_King of the Ring]] (2022-12-16)

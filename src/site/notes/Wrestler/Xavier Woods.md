@@ -5,12 +5,12 @@ title: Xavier Woods
 tags:
 - wrestler
 img: https://github.com/CptSpaulding1980/choke-slam-wrestling/releases/download/images/Xavier_Woods.png
-matches: 16
+matches: 17
 wins: 7
-losses: 8
+losses: 9
 draws: 1
-win_percent: 43.8
-avg_rating: 84.31
+win_percent: 41.2
+avg_rating: 84.71
 ---
 
 # Xavier Woods
@@ -22,12 +22,12 @@ avg_rating: 84.31
 ## Karriere-Statistiken
 | Matches | Siege | Niederlagen | Draws | Win % | Ø Rating |
 |---|---|---|---|---|---|
-| 16 | 7 | 8 | 1 | 43.8% | 84.31 |
+| 17 | 7 | 9 | 1 | 41.2% | 84.71 |
 
 ### Advanced Stats
 | Record | Form | Facts |
 |:---:|---|---|
-| <img src="/img/charts/xavier-woods_stats.png" width="200"> | **❌✅✅❌❌**<br>**Loss:** Saint Rebel Radicalz vs. Big E, Kofi Kingston, & Xavier Woods in [[Events/2022-10-02 - S04E11_Musik\|S04E11_Musik]] (2022-10-02)<br>**Loss:** Sweet 'n Sour Elite vs. Big E, Kofi Kingston, & Xavier Woods in [[Events/2022-10-02 - S04E11_Musik\|S04E11_Musik]] (2022-10-02)<br>**Win:** Militanter Mummenschanz vs. Big E, Kofi Kingston, & Xavier Woods in [[Events/2022-10-02 - S04E11_Musik\|S04E11_Musik]] (2022-10-02)<br>**Win:** Consequences Creed vs. Chris Hero vs. Ilja Dragunov vs. Bryan Danielson vs. Tyler Bate in [[Events/2021-11-01 - S04E04_Admiral Lordevan Rules! - Part II\|S04E04_Admiral Lordevan Rules! - Part II]] (2021-11-01)<br>**Loss:** <95 kg: Christian Cage vs. Consequences Creed in [[Events/2021-10-17 - S04E04_Admiral Lordevans Rules!\|S04E04_Admiral Lordevans Rules!]] (2021-10-17)<br> | **Nemesis:** [[Wrestler/Aoife Valkyrie\|Aoife Valkyrie]]<br>**Partner:** [[Wrestler/Big E\|Big E]]<br>**Best Match:** 99% vs. Saint Rebel Radicalz vs. Militanter Mummenschanz |
+| <img src="/img/charts/xavier-woods_stats.png" width="200"> | **❌✅✅❌❌**<br>**Loss:** Saint Rebel Radicalz vs. Big E, Kofi Kingston, & Xavier Woods in [[Events/2022-10-02 - S04E11_Musik\|S04E11_Musik]] (2022-10-02)<br>**Loss:** Sweet 'n Sour Elite vs. Big E, Kofi Kingston, & Xavier Woods in [[Events/2022-10-02 - S04E11_Musik\|S04E11_Musik]] (2022-10-02)<br>**Win:** Militanter Mummenschanz vs. Big E, Kofi Kingston, & Xavier Woods in [[Events/2022-10-02 - S04E11_Musik\|S04E11_Musik]] (2022-10-02)<br>**Win:** Consequences Creed vs. Chris Hero vs. Ilja Dragunov vs. Bryan Danielson vs. Tyler Bate in [[Events/2021-11-01 - S04E04_Admiral Lordevan Rules! - Part II\|S04E04_Admiral Lordevan Rules! - Part II]] (2021-11-01)<br>**Loss:** <95 kg: Christian Cage vs. Consequences Creed in [[Events/2021-10-17 - S04E04_Admiral Lordevans Rules!\|S04E04_Admiral Lordevans Rules!]] (2021-10-17)<br> | **Nemesis:** [[Wrestler/Aoife Valkyrie\|Aoife Valkyrie]]<br>**Partner:** [[Wrestler/Claudio Castagnoli\|Claudio Castagnoli]]<br>**Best Match:** 99% vs. Saint Rebel Radicalz vs. Militanter Mummenschanz |
 
 ## Häufigste Gegner
 - [[Wrestler/Aoife Valkyrie\|Aoife Valkyrie]] (3x)
@@ -37,11 +37,11 @@ avg_rating: 84.31
 - [[Wrestler/Akira Hokuto\|Akira Hokuto]] (1x)
 
 ## Häufigste Partner
+- [[Wrestler/Claudio Castagnoli\|Claudio Castagnoli]] (3x)
 - [[Wrestler/Big E\|Big E]] (3x)
 - [[Wrestler/Kofi Kingston\|Kofi Kingston]] (3x)
-- [[Wrestler/Claudio Castagnoli\|Claudio Castagnoli]] (2x)
-- [[Wrestler/Killer Kelly\|Killer Kelly]] (1x)
-- [[Wrestler/Randy Savage\|Randy Savage]] (1x)
+- [[Wrestler/Killer Kelly\|Killer Kelly]] (2x)
+- [[Wrestler/Randy Savage\|Randy Savage]] (2x)
 
 ## Top Matches
 - 99%: [[Teams/Saint Rebel Radicalz\|Saint Rebel Radicalz]] vs. [[Teams/Militanter Mummenschanz\|Militanter Mummenschanz]] in [[Events/2021-08-23 - S04E01_90's\|S04E01_90's]] (2021-08-23)

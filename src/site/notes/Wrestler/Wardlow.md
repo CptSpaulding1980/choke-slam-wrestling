@@ -5,12 +5,12 @@ title: Wardlow
 tags:
 - wrestler
 img: https://github.com/CptSpaulding1980/choke-slam-wrestling/releases/download/images/Wardlow.png
-matches: 32
+matches: 34
 wins: 14
-losses: 18
+losses: 20
 draws: 0
-win_percent: 43.8
-avg_rating: 87.38
+win_percent: 41.2
+avg_rating: 87.68
 ---
 
 # Wardlow
@@ -20,7 +20,7 @@ avg_rating: 87.38
 ## Karriere-Statistiken
 | Matches | Siege | Niederlagen | Draws | Win % | Ø Rating |
 |---|---|---|---|---|---|
-| 32 | 14 | 18 | 0 | 43.8% | 87.38 |
+| 34 | 14 | 20 | 0 | 41.2% | 87.68 |
 
 ### Advanced Stats
 | Record | Form | Facts |
@@ -35,15 +35,15 @@ avg_rating: 87.38
 - [[Wrestler/Roman Reigns\|Roman Reigns]] (4x)
 
 ## Häufigste Partner
-- [[Wrestler/Daniel Bryan\|Daniel Bryan]] (14x)
-- [[Wrestler/Lex Luger\|Lex Luger]] (6x)
+- [[Wrestler/Daniel Bryan\|Daniel Bryan]] (15x)
+- [[Wrestler/Lex Luger\|Lex Luger]] (7x)
+- [[Wrestler/Edge\|Edge]] (6x)
 - [[Wrestler/Lady Apache\|Lady Apache]] (6x)
-- [[Wrestler/Edge\|Edge]] (4x)
 - [[Wrestler/Jay White\|Jay White]] (4x)
 
 ## Top Matches
 - 104%: [[Wrestler/Lady Apache\|Lady Apache]] vs. [[Wrestler/Wardlow\|Wardlow]] vs. [[Wrestler/Akira Taue\|Akira Taue]] in [[Events/2025-10-27 - S07E05_Threeway Fiasko\|S07E05_Threeway Fiasko]] (2025-10-27)
+- 100%: Reveal Rumble in [[Events/2025-06-03 - S07E01_Brave new World\|S07E01_Brave new World]] (2025-06-03)
 - 100%: [[Wrestler/Bandido\|Bandido]] vs. [[Wrestler/Edge\|Edge]] vs. [[Wrestler/Wardlow\|Wardlow]] in [[Events/2025-06-03 - S07E01_Brave new World\|S07E01_Brave new World]] (2025-06-03)
 - 99%: Elimination: [[Teams/Militanter Mummenschanz\|Militanter Mummenschanz]] vs. [[Teams/Saint Rebel Radicalz\|Saint Rebel Radicalz]] in [[Events/2025-06-03 - S07E01_Brave new World\|S07E01_Brave new World]] (2025-06-03)
 - 99%: [[Wrestler/Dominik Mysterio\|Dominik Mysterio]] & [[Wrestler/Finn Bálor\|Finn Bálor]] vs. [[Teams/Militanter Mummenschanz\|Militanter Mummenschanz]] in [[Events/2025-12-30 - S07E07_Turbo Turnier\|S07E07_Turbo Turnier]] (2025-12-30)
-- 98%: Street Fight: [[Teams/Militanter Mummenschanz\|Militanter Mummenschanz]] vs. [[Teams/Sweet 'n Sour Elite\|Sweet 'n Sour Elite]] in [[Events/2025-06-03 - S07E01_Brave new World\|S07E01_Brave new World]] (2025-06-03)

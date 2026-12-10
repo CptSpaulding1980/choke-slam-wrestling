@@ -5,12 +5,12 @@ title: Tommaso Ciampa
 tags:
 - wrestler
 img: https://github.com/CptSpaulding1980/choke-slam-wrestling/releases/download/images/Tommaso_Ciampa.png
-matches: 8
+matches: 9
 wins: 3
-losses: 5
+losses: 6
 draws: 0
-win_percent: 37.5
-avg_rating: 94.12
+win_percent: 33.3
+avg_rating: 93.67
 ---
 
 # Tommaso Ciampa
@@ -20,7 +20,7 @@ avg_rating: 94.12
 ## Karriere-Statistiken
 | Matches | Siege | Niederlagen | Draws | Win % | Ø Rating |
 |---|---|---|---|---|---|
-| 8 | 3 | 5 | 0 | 37.5% | 94.12 |
+| 9 | 3 | 6 | 0 | 33.3% | 93.67 |
 
 ### Advanced Stats
 | Record | Form | Facts |
@@ -29,16 +29,17 @@ avg_rating: 94.12
 
 ## Häufigste Gegner
 - [[Wrestler/Jay White\|Jay White]] (3x)
+- [[Wrestler/John Cena\|John Cena]] (1x)
 - [[Wrestler/Roman Reigns\|Roman Reigns]] (1x)
 - [[Wrestler/Bret Hart\|Bret Hart]] (1x)
 - [[Wrestler/Awesome Kong\|Awesome Kong]] (1x)
-- [[Wrestler/Edge\|Edge]] (1x)
 
 ## Häufigste Partner
 - [[Wrestler/Johnny Gargano\|Johnny Gargano]] (3x)
-- [[Wrestler/Chris Benoit\|Chris Benoit]] (1x)
-- [[Wrestler/Roman Reigns\|Roman Reigns]] (1x)
-- [[Wrestler/Akira Taue\|Akira Taue]] (1x)
+- [[Wrestler/Abdullah The Butcher\|Abdullah The Butcher]] (2x)
+- [[Wrestler/Jimmy Snuka\|Jimmy Snuka]] (2x)
+- [[Wrestler/Chris Benoit\|Chris Benoit]] (2x)
+- [[Wrestler/Tiger Mask\|Tiger Mask]] (1x)
 
 ## Top Matches
 - 107%: [[Wrestler/Jay White\|Jay White]] vs. [[Wrestler/Tommaso Ciampa\|Tommaso Ciampa]] vs. [[Wrestler/Roman Reigns\|Roman Reigns]] in [[Events/2025-10-27 - S07E05_Threeway Fiasko\|S07E05_Threeway Fiasko]] (2025-10-27)

@@ -5,12 +5,12 @@ title: Mil Muertes
 tags:
 - wrestler
 img: https://github.com/CptSpaulding1980/choke-slam-wrestling/releases/download/images/Mil_Muertes.png
-matches: 2
+matches: 1
 wins: 0
-losses: 0
-draws: 2
+losses: 1
+draws: 0
 win_percent: 0.0
-avg_rating: 94.0
+avg_rating: 100.0
 ---
 
 # Mil Muertes
@@ -20,20 +20,22 @@ avg_rating: 94.0
 ## Karriere-Statistiken
 | Matches | Siege | Niederlagen | Draws | Win % | Ø Rating |
 |---|---|---|---|---|---|
-| 2 | 0 | 0 | 2 | 0.0% | 94.00 |
+| 1 | 0 | 1 | 0 | 0.0% | 100.00 |
 
 ### Advanced Stats
 | Record | Form | Facts |
 |:---:|---|---|
-| <img src="/img/charts/mil-muertes_stats.png" width="200"> | **⚪️⚪️**<br>**Draw:** Aztec Warfare in [[Events/2023-04-19 - S05E04_Lucha Underground\|S05E04_Lucha Underground]] (2023-04-19)<br>**Draw:** Mens Royal Rumble in [[Events/2023-02-22 - S05E02_Royal Rumble\|S05E02_Royal Rumble]] (2023-02-22)<br> | **Nemesis:** [[Wrestler/Brandon\|Brandon]]<br>**Partner:** [[Wrestler/Einzelgänger\|Einzelgänger]]<br>**Best Match:** 100% vs. Aztec Warfare |
+| <img src="/img/charts/mil-muertes_stats.png" width="200"> | **❌**<br>**Loss:** Aztec Warfare in [[Events/2023-04-19 - S05E04_Lucha Underground\|S05E04_Lucha Underground]] (2023-04-19)<br> | **Nemesis:** [[Wrestler/Bret Hart\|Bret Hart]]<br>**Partner:** [[Wrestler/Pac\|Pac]]<br>**Best Match:** 100% vs. Aztec Warfare |
 
 ## Häufigste Gegner
-- [[Wrestler/Brandon\|Brandon]] (2x)
-- [[Wrestler/AJ Styles\|AJ Styles]] (2x)
-- [[Wrestler/Jonathan Gresham\|Jonathan Gresham]] (1x)
-- [[Wrestler/Harry Smith\|Harry Smith]] (1x)
-- [[Wrestler/Donatello\|Donatello]] (1x)
+- [[Wrestler/Bret Hart\|Bret Hart]] (1x)
+
+## Häufigste Partner
+- [[Wrestler/Pac\|Pac]] (1x)
+- [[Wrestler/Hulk Hogan\|Hulk Hogan]] (1x)
+- [[Wrestler/Gigi Dolin\|Gigi Dolin]] (1x)
+- [[Wrestler/Miro\|Miro]] (1x)
+- [[Wrestler/Kenny Omega\|Kenny Omega]] (1x)
 
 ## Top Matches
 - 100%: Aztec Warfare in [[Events/2023-04-19 - S05E04_Lucha Underground\|S05E04_Lucha Underground]] (2023-04-19)
-- 88%: Mens Royal Rumble in [[Events/2023-02-22 - S05E02_Royal Rumble\|S05E02_Royal Rumble]] (2023-02-22)

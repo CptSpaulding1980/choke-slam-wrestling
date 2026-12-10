@@ -5,12 +5,12 @@ title: Joey Janela
 tags:
 - wrestler
 img: https://github.com/CptSpaulding1980/choke-slam-wrestling/releases/download/images/Joey_Janela.png
-matches: 14
+matches: 20
 wins: 6
-losses: 6
+losses: 12
 draws: 2
-win_percent: 42.9
-avg_rating: 89.07
+win_percent: 30.0
+avg_rating: 89.4
 ---
 
 # Joey Janela
@@ -20,26 +20,26 @@ avg_rating: 89.07
 ## Karriere-Statistiken
 | Matches | Siege | Niederlagen | Draws | Win % | Ø Rating |
 |---|---|---|---|---|---|
-| 14 | 6 | 6 | 2 | 42.9% | 89.07 |
+| 20 | 6 | 12 | 2 | 30.0% | 89.40 |
 
 ### Advanced Stats
 | Record | Form | Facts |
 |:---:|---|---|
-| <img src="/img/charts/joey-janela_stats.png" width="200"> | **❌❌❌❌✅**<br>**Win:** Sweet 'n Sour Elite vs. Joey Janela, Madison Rayne, Kane, & Edge in [[Events/2022-07-24 - S04E10_Überraschung\|S04E10_Überraschung]] (2022-07-24)<br>**Loss:** Choke Slam Tag Team Championship: Joey Janela vs. Kane vs. Bob Backlund vs. Kota Ibushi vs. Christian Cage vs. Tetsuya Naito in [[Events/2021-06-30 - S03E12_ChokeSlamMania III - Andre has a posse - Day 1\|S03E12_ChokeSlamMania III - Andre has a posse - Day 1]] (2021-06-30)<br>**Loss:** Dan Koloff HC Tournament: Mickie James vs. Joey Janela vs. Awesome Kong in [[Events/2021-06-30 - S03E12_ChokeSlamMania III - Andre has a posse - Day 1\|S03E12_ChokeSlamMania III - Andre has a posse - Day 1]] (2021-06-30)<br>**Loss:** Joey Janela & The Blade vs. Owen Hart & The Butcher in [[Events/2021-06-15 - S03E11_Sûper Canada!\|S03E11_Sûper Canada!]] (2021-06-15)<br>**Loss:** Bob Backlund & The Butcher vs. Bret Hart & Joey Janela in [[Events/2021-06-15 - S03E11_Sûper Canada!\|S03E11_Sûper Canada!]] (2021-06-15)<br> | **Nemesis:** [[Wrestler/Johnny Mundo\|Johnny Mundo]]<br>**Partner:** [[Wrestler/Kane\|Kane]]<br>**Best Match:** 100% vs. Militanter Mummenschanz vs. Mexicans |
+| <img src="/img/charts/joey-janela_stats.png" width="200"> | **❌❌✅❌❌**<br>**Loss:** EC3 vs. Big Van Vader vs. Brutus Beefcake vs. Tetsuya Naito vs. Ivelisse vs. Tommy End vs. Bob Backlund vs. Sting in [[Events/2023-12-15 - S05E11_Tournament Nonstop Action\|S05E11_Tournament Nonstop Action]] (2023-12-15)<br>**Loss:** Royal Rumble Match in [[Events/2022-07-24 - S04E10_Überraschung\|S04E10_Überraschung]] (2022-07-24)<br>**Win:** Sweet 'n Sour Elite vs. Joey Janela, Madison Rayne, Kane, & Edge in [[Events/2022-07-24 - S04E10_Überraschung\|S04E10_Überraschung]] (2022-07-24)<br>**Loss:** The Greatest Royal Rumble in [[Events/2021-10-17 - S04E03_Saudi Arabia\|S04E03_Saudi Arabia]] (2021-10-17)<br>**Loss:** The Greatest Royal Rumble in [[Events/2021-10-17 - S04E03_Saudi Arabia\|S04E03_Saudi Arabia]] (2021-10-17)<br> | **Nemesis:** [[Wrestler/Johnny Mundo\|Johnny Mundo]]<br>**Partner:** [[Wrestler/Madison Rayne\|Madison Rayne]]<br>**Best Match:** 100% vs. Militanter Mummenschanz vs. Mexicans |
 
 ## Häufigste Gegner
-- [[Wrestler/Johnny Mundo\|Johnny Mundo]] (4x)
-- [[Wrestler/Lex Luger\|Lex Luger]] (2x)
-- [[Wrestler/Awesome Kong\|Awesome Kong]] (2x)
-- [[Wrestler/Kane\|Kane]] (2x)
-- [[Wrestler/Christian Cage\|Christian Cage]] (2x)
+- [[Wrestler/Johnny Mundo\|Johnny Mundo]] (5x)
+- [[Wrestler/Kane\|Kane]] (3x)
+- [[Wrestler/Taya Valkyrie\|Taya Valkyrie]] (2x)
+- [[Wrestler/Texano Jr.\|Texano Jr.]] (2x)
+- [[Wrestler/Rey Escorpión\|Rey Escorpión]] (2x)
 
 ## Häufigste Partner
-- [[Wrestler/Kane\|Kane]] (3x)
-- [[Wrestler/Madison Rayne\|Madison Rayne]] (2x)
-- [[Wrestler/Edge\|Edge]] (2x)
-- [[Wrestler/Kazuchika Okada\|Kazuchika Okada]] (1x)
-- [[Wrestler/KENTA\|KENTA]] (1x)
+- [[Wrestler/Madison Rayne\|Madison Rayne]] (7x)
+- [[Wrestler/Kane\|Kane]] (6x)
+- [[Wrestler/KENTA\|KENTA]] (6x)
+- [[Wrestler/Bob Backlund\|Bob Backlund]] (6x)
+- [[Wrestler/Kurt Angle\|Kurt Angle]] (6x)
 
 ## Top Matches
 - 100%: [[Teams/Militanter Mummenschanz\|Militanter Mummenschanz]] vs. Mexicans in [[Events/2021-04-15 - S03E08_BYOC Fiesta Mexicana\|S03E08_BYOC Fiesta Mexicana]] (2021-04-15)

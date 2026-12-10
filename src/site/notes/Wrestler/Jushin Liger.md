@@ -5,11 +5,11 @@ title: Jushin Liger
 tags:
 - wrestler
 img: https://github.com/CptSpaulding1980/choke-slam-wrestling/releases/download/images/Jushin_Liger.png
-matches: 16
+matches: 17
 wins: 6
-losses: 10
+losses: 11
 draws: 0
-win_percent: 37.5
+win_percent: 35.3
 avg_rating: 89.0
 ---
 
@@ -20,12 +20,12 @@ avg_rating: 89.0
 ## Karriere-Statistiken
 | Matches | Siege | Niederlagen | Draws | Win % | Ø Rating |
 |---|---|---|---|---|---|
-| 16 | 6 | 10 | 0 | 37.5% | 89.00 |
+| 17 | 6 | 11 | 0 | 35.3% | 89.00 |
 
 ### Advanced Stats
 | Record | Form | Facts |
 |:---:|---|---|
-| <img src="/img/charts/jushin-liger_stats.png" width="200"> | **✅❌❌❌✅**<br>**Win:** Jushin Liger vs. Austin Aries in [[Events/2021-03-09 - S03E06_Swiss Bliss - A New Hope\|S03E06_Swiss Bliss - A New Hope]] (2021-03-09)<br>**Loss:** Jushin Liger vs. KENTA in [[Events/2021-03-09 - S03E06_Swiss Bliss - Return of the King\|S03E06_Swiss Bliss - Return of the King]] (2021-03-09)<br>**Loss:** Jushin Liger vs. Gail Kim in [[Events/2021-02-25 - S03E06_Swiss Bliss - Tokyo Drift\|S03E06_Swiss Bliss - Tokyo Drift]] (2021-02-25)<br>**Loss:** Cesaro  vs. Jushin Liger in [[Events/2021-02-25 - S03E06_Swiss Bliss\|S03E06_Swiss Bliss]] (2021-02-25)<br>**Win:** Gail Kim vs. Jushin Liger in [[Events/2021-01-21 - S03E05_Ireland\|S03E05_Ireland]] (2021-01-21)<br> | **Nemesis:** [[Wrestler/Rey Fenix\|Rey Fenix]]<br>**Partner:** [[Wrestler/Kane\|Kane]]<br>**Best Match:** 102% vs. Jushin Liger vs. Dr. Wagner Jr. vs. Rey Fenix |
+| <img src="/img/charts/jushin-liger_stats.png" width="200"> | **❌❌❌✅❌**<br>**Loss:** Andre the Giant Memorial Battle Royal in [[Events/2021-06-30 - S03E12_ChokeSlamMania III - Andre has a posse - Day 1\|S03E12_ChokeSlamMania III - Andre has a posse - Day 1]] (2021-06-30)<br>**Win:** Jushin Liger vs. Austin Aries in [[Events/2021-03-09 - S03E06_Swiss Bliss - A New Hope\|S03E06_Swiss Bliss - A New Hope]] (2021-03-09)<br>**Loss:** Jushin Liger vs. KENTA in [[Events/2021-03-09 - S03E06_Swiss Bliss - Return of the King\|S03E06_Swiss Bliss - Return of the King]] (2021-03-09)<br>**Loss:** Jushin Liger vs. Gail Kim in [[Events/2021-02-25 - S03E06_Swiss Bliss - Tokyo Drift\|S03E06_Swiss Bliss - Tokyo Drift]] (2021-02-25)<br>**Loss:** Cesaro  vs. Jushin Liger in [[Events/2021-02-25 - S03E06_Swiss Bliss\|S03E06_Swiss Bliss]] (2021-02-25)<br> | **Nemesis:** [[Wrestler/Rey Fenix\|Rey Fenix]]<br>**Partner:** [[Wrestler/Kane\|Kane]]<br>**Best Match:** 102% vs. Jushin Liger vs. Dr. Wagner Jr. vs. Rey Fenix |
 
 ## Häufigste Gegner
 - [[Wrestler/Rey Fenix\|Rey Fenix]] (3x)
@@ -38,8 +38,8 @@ avg_rating: 89.0
 - [[Wrestler/Kane\|Kane]] (6x)
 - [[Wrestler/Britt Baker\|Britt Baker]] (3x)
 - [[Wrestler/Swerve Strickland\|Swerve Strickland]] (3x)
+- [[Wrestler/Kurt Angle\|Kurt Angle]] (2x)
 - [[Wrestler/Dr. Wagner Jr.\|Dr. Wagner Jr.]] (1x)
-- [[Wrestler/Kurt Angle\|Kurt Angle]] (1x)
 
 ## Top Matches
 - 102%: [[Wrestler/Jushin Liger\|Jushin Liger]] vs. [[Wrestler/Dr. Wagner\|Dr. Wagner]] Jr. vs. [[Wrestler/Rey Fenix\|Rey Fenix]] in [[Events/2020-10-13 - S03E01_Choke Slam Carat Gold\|S03E01_Choke Slam Carat Gold]] (2020-10-13)

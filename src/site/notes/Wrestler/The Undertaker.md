@@ -5,12 +5,12 @@ title: The Undertaker
 tags:
 - wrestler
 img: https://github.com/CptSpaulding1980/choke-slam-wrestling/releases/download/images/The_Undertaker.png
-matches: 58
+matches: 65
 wins: 34
-losses: 22
+losses: 29
 draws: 2
-win_percent: 58.6
-avg_rating: 84.22
+win_percent: 52.3
+avg_rating: 84.91
 ---
 
 # The Undertaker
@@ -20,7 +20,7 @@ avg_rating: 84.22
 ## Karriere-Statistiken
 | Matches | Siege | Niederlagen | Draws | Win % | Ø Rating |
 |---|---|---|---|---|---|
-| 58 | 34 | 22 | 2 | 58.6% | 84.22 |
+| 65 | 34 | 29 | 2 | 52.3% | 84.91 |
 
 ### Advanced Stats
 | Record | Form | Facts |
@@ -28,18 +28,18 @@ avg_rating: 84.22
 | <img src="/img/charts/the-undertaker_stats.png" width="200"> | **✅❌❌❌✅**<br>**Win:** John Cena vs. Randy Orton vs. The Miz vs. The Undertaker in [[Events/2026-11-23 - S08E04_Royal Rumble\|S08E04_Royal Rumble]] (2026-11-23)<br>**Loss:** The Undertaker vs. Big Van Vader in [[Events/2026-11-23 - S08E04_Royal Rumble\|S08E04_Royal Rumble]] (2026-11-23)<br>**Loss:** John Cena vs. The Undertaker in [[Events/2026-11-23 - S08E04_Royal Rumble\|S08E04_Royal Rumble]] (2026-11-23)<br>**Loss:** Choke Slam Tag Team Championship: Saint Rebel Radicalz vs. Gunther & The Undertaker (c) in [[Events/2025-08-12 - S07E02_King & Queen of the Ring\|S07E02_King & Queen of the Ring]] (2025-08-12)<br>**Win:** Choke Slam Tag Team Championship: Militanter Mummenschanz vs. Gunther & The Undertaker (c) in [[Events/2025-08-12 - S07E02_King & Queen of the Ring\|S07E02_King & Queen of the Ring]] (2025-08-12)<br> | **Nemesis:** [[Wrestler/Triple H\|Triple H]]<br>**Partner:** [[Wrestler/Gunther\|Gunther]]<br>**Best Match:** 105% vs. Hiroshi Tanahashi vs. The Undertaker vs. Roman Reigns |
 
 ## Häufigste Gegner
-- [[Wrestler/Triple H\|Triple H]] (6x)
+- [[Wrestler/Triple H\|Triple H]] (8x)
+- [[Wrestler/John Cena\|John Cena]] (6x)
 - [[Wrestler/Bret Hart\|Bret Hart]] (5x)
 - [[Wrestler/Kiana James\|Kiana James]] (5x)
-- [[Wrestler/Big Van Vader\|Big Van Vader]] (4x)
-- [[Wrestler/John Cena\|John Cena]] (4x)
+- [[Wrestler/Laredo Kid\|Laredo Kid]] (5x)
 
 ## Häufigste Partner
-- [[Wrestler/Gunther\|Gunther]] (16x)
-- [[Wrestler/Diesel\|Diesel]] (4x)
-- [[Wrestler/Randy Savage\|Randy Savage]] (3x)
-- [[Wrestler/Joe Hendry\|Joe Hendry]] (3x)
-- [[Wrestler/Sid Vicious\|Sid Vicious]] (2x)
+- [[Wrestler/Gunther\|Gunther]] (21x)
+- [[Wrestler/Hiroshi Tanahashi\|Hiroshi Tanahashi]] (7x)
+- [[Wrestler/Roman Reigns\|Roman Reigns]] (7x)
+- [[Wrestler/Randy Savage\|Randy Savage]] (6x)
+- [[Wrestler/Joe Hendry\|Joe Hendry]] (6x)
 
 ## Top Matches
 - 105%: [[Wrestler/Hiroshi Tanahashi\|Hiroshi Tanahashi]] vs. [[Wrestler/The Undertaker\|The Undertaker]] vs. [[Wrestler/Roman Reigns\|Roman Reigns]] in [[Events/2024-02-15 - S06E01_Welcome to Ta'if\|S06E01_Welcome to Ta'if]] (2024-02-15)

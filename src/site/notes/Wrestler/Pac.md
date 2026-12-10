@@ -5,12 +5,12 @@ title: Pac
 tags:
 - wrestler
 img: https://github.com/CptSpaulding1980/choke-slam-wrestling/releases/download/images/Pac.png
-matches: 28
+matches: 31
 wins: 14
-losses: 13
+losses: 16
 draws: 1
-win_percent: 50.0
-avg_rating: 85.5
+win_percent: 45.2
+avg_rating: 85.84
 ---
 
 # Pac
@@ -20,7 +20,7 @@ avg_rating: 85.5
 ## Karriere-Statistiken
 | Matches | Siege | Niederlagen | Draws | Win % | Ø Rating |
 |---|---|---|---|---|---|
-| 28 | 14 | 13 | 1 | 50.0% | 85.50 |
+| 31 | 14 | 16 | 1 | 45.2% | 85.84 |
 
 ### Advanced Stats
 | Record | Form | Facts |
@@ -35,15 +35,15 @@ avg_rating: 85.5
 - [[Wrestler/SANADA\|SANADA]] (2x)
 
 ## Häufigste Partner
-- [[Wrestler/Rey Fenix\|Rey Fenix]] (7x)
+- [[Wrestler/Rey Fenix\|Rey Fenix]] (9x)
+- [[Wrestler/Penta El Zero Miedo\|Penta El Zero Miedo]] (5x)
 - [[Wrestler/Claudio Castagnoli\|Claudio Castagnoli]] (4x)
-- [[Wrestler/Penta El Zero Miedo\|Penta El Zero Miedo]] (4x)
 - [[Wrestler/Penta\|Penta]] (4x)
-- [[Wrestler/AJ Styles\|AJ Styles]] (1x)
+- [[Wrestler/Randy Savage\|Randy Savage]] (3x)
 
 ## Top Matches
 - 100%: Carat First Round: [[Wrestler/Pac\|Pac]] vs. [[Wrestler/Eddie Edwards\|Eddie Edwards]] in [[Events/2023-03-29 - S05E03_Europa - Day 1\|S05E03_Europa - Day 1]] (2023-03-29)
+- 100%: Aztec Warfare in [[Events/2023-04-19 - S05E04_Lucha Underground\|S05E04_Lucha Underground]] (2023-04-19)
 - 99%: [[Wrestler/AJ Styles\|AJ Styles]] vs. [[Wrestler/Pac\|Pac]] vs. [[Wrestler/Kenny Omega\|Kenny Omega]] in [[Events/2023-02-22 - S05E02_Royal Rumble\|S05E02_Royal Rumble]] (2023-02-22)
 - 98%: [[Tag Team Title]] Battle Royal in [[Events/2023-02-22 - S05E02_Royal Rumble\|S05E02_Royal Rumble]] (2023-02-22)
 - 97%: [[Wrestler/Steve Austin\|Steve Austin]] vs. [[Wrestler/The Miz\|The Miz]] vs. [[Wrestler/Masahiro Chono\|Masahiro Chono]] vs. [[Wrestler/Pac\|Pac]] in [[Events/2026-10-26 - S08E03_Tribute to the Bastard\|S08E03_Tribute to the Bastard]] (2026-10-26)
-- 94%: [[Wrestler/Madusa\|Madusa]] vs. [[Wrestler/Masahiro Chono\|Masahiro Chono]] vs. [[Wrestler/Yokozuna\|Yokozuna]] vs. [[Wrestler/Pac\|Pac]] in [[Events/2026-10-26 - S08E03_Tribute to the Bastard\|S08E03_Tribute to the Bastard]] (2026-10-26)

@@ -5,12 +5,12 @@ title: Randy Orton
 tags:
 - wrestler
 img: https://github.com/CptSpaulding1980/choke-slam-wrestling/releases/download/images/Randy_Orton.png
-matches: 20
+matches: 23
 wins: 9
-losses: 10
+losses: 13
 draws: 1
-win_percent: 45.0
-avg_rating: 90.6
+win_percent: 39.1
+avg_rating: 91.0
 ---
 
 # Randy Orton
@@ -20,7 +20,7 @@ avg_rating: 90.6
 ## Karriere-Statistiken
 | Matches | Siege | Niederlagen | Draws | Win % | Ø Rating |
 |---|---|---|---|---|---|
-| 20 | 9 | 10 | 1 | 45.0% | 90.60 |
+| 23 | 9 | 13 | 1 | 39.1% | 91.00 |
 
 ### Advanced Stats
 | Record | Form | Facts |
@@ -35,15 +35,15 @@ avg_rating: 90.6
 - [[Wrestler/Luna Vachon\|Luna Vachon]] (1x)
 
 ## Häufigste Partner
-- [[Wrestler/Samoa Joe\|Samoa Joe]] (2x)
-- [[Wrestler/Mansoor\|Mansoor]] (1x)
-- [[Wrestler/Sexy Star\|Sexy Star]] (1x)
-- [[Wrestler/Big Van Vader\|Big Van Vader]] (1x)
-- [[Wrestler/Bam Bam Bigelow\|Bam Bam Bigelow]] (1x)
+- [[Wrestler/Samoa Joe\|Samoa Joe]] (4x)
+- [[Wrestler/Bam Bam Bigelow\|Bam Bam Bigelow]] (4x)
+- [[Wrestler/Joey Janela\|Joey Janela]] (3x)
+- [[Wrestler/Kazuchika Okada\|Kazuchika Okada]] (3x)
+- [[Wrestler/Rey Fenix\|Rey Fenix]] (3x)
 
 ## Top Matches
 - 100%: Threeway Fiasko im Käfig - Cage Match: [[Wrestler/The Undertaker\|The Undertaker]] vs. [[Wrestler/Sid Vicious\|Sid Vicious]] vs. [[Wrestler/Randy Orton\|Randy Orton]] in [[Events/2020-06-08 - S02E10_Dubai\|S02E10_Dubai]] (2020-06-08)
 - 100%: [[Wrestler/Satoshi Kojima\|Satoshi Kojima]] vs. [[Wrestler/Randy Orton\|Randy Orton]] vs. [[Wrestler/The Miz\|The Miz]] in [[Events/2026-07-31 - S08E01_Genesis\|S08E01_Genesis]] (2026-07-31)
+- 100%: [[Choke Slam Tag Team Championship]] - Gauntlet Rumble in [[Events/2026-09-14 - S08E02_All In\|S08E02_All In]] (2026-09-14)
 - 100%: [[Wrestler/John Cena\|John Cena]] vs. [[Wrestler/Randy Orton\|Randy Orton]] vs. [[Wrestler/The Miz\|The Miz]] vs. [[Wrestler/The Undertaker\|The Undertaker]] in [[Events/2026-11-23 - S08E04_Royal Rumble\|S08E04_Royal Rumble]] (2026-11-23)
 - 98%: [[Wrestler/Mr. Perfect\|Mr. Perfect]] vs. [[Wrestler/Randy Orton\|Randy Orton]] in [[Events/2020-06-29 - S02E11_Shortcut to Mania\|S02E11_Shortcut to Mania]] (2020-06-29)
-- 98%: [[Teams/Saint Rebel Radicalz\|Saint Rebel Radicalz]] vs. [[Teams/Militanter Mummenschanz\|Militanter Mummenschanz]] in [[Events/2026-10-26 - S08E03_Tribute to the Bastard\|S08E03_Tribute to the Bastard]] (2026-10-26)

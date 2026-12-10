@@ -24,9 +24,9 @@ title: Militanter Mummenschanz
     <img src="https://github.com/CptSpaulding1980/choke-slam-wrestling/releases/download/images/John_Cena.png" alt="John Cena">
     <span>John Cena</span>
   </a>
-  <a href="/choke-slam-wrestling/wrestler/dean-malenko/" class="team-member-card">
-    <img src="https://github.com/CptSpaulding1980/choke-slam-wrestling/releases/download/images/Dean_Malenko.png" alt="Dean Malenko">
-    <span>Dean Malenko</span>
+  <a href="/choke-slam-wrestling/wrestler/kevin-nash/" class="team-member-card">
+    <img src="https://github.com/CptSpaulding1980/choke-slam-wrestling/releases/download/images/Kevin_Nash.png" alt="Kevin Nash">
+    <span>Kevin Nash</span>
   </a>
   <a href="/choke-slam-wrestling/wrestler/masahiro-chono/" class="team-member-card">
     <img src="https://github.com/CptSpaulding1980/choke-slam-wrestling/releases/download/images/Masahiro_Chono.png" alt="Masahiro Chono">

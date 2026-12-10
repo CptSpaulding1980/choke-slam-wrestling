@@ -5,12 +5,12 @@ title: Masha Slamovich
 tags:
 - wrestler
 img: https://github.com/CptSpaulding1980/choke-slam-wrestling/releases/download/images/Masha_Slamovich.png
-matches: 8
+matches: 9
 wins: 3
-losses: 3
+losses: 4
 draws: 2
-win_percent: 37.5
-avg_rating: 75.75
+win_percent: 33.3
+avg_rating: 77.67
 ---
 
 # Masha Slamovich
@@ -20,7 +20,7 @@ avg_rating: 75.75
 ## Karriere-Statistiken
 | Matches | Siege | Niederlagen | Draws | Win % | Ø Rating |
 |---|---|---|---|---|---|
-| 8 | 3 | 3 | 2 | 37.5% | 75.75 |
+| 9 | 3 | 4 | 2 | 33.3% | 77.67 |
 
 ### Advanced Stats
 | Record | Form | Facts |
@@ -31,19 +31,19 @@ avg_rating: 75.75
 - [[Wrestler/Jordynne Grace\|Jordynne Grace]] (2x)
 - [[Wrestler/Jun Akiyama\|Jun Akiyama]] (2x)
 - [[Wrestler/Kiana James\|Kiana James]] (2x)
+- [[Wrestler/Sean Waltman\|Sean Waltman]] (1x)
 - [[Wrestler/Drew Gulak\|Drew Gulak]] (1x)
-- [[Wrestler/Shingo Takagi\|Shingo Takagi]] (1x)
 
 ## Häufigste Partner
-- [[Wrestler/Drew Gulak\|Drew Gulak]] (4x)
-- [[Wrestler/Dusty Rhodes\|Dusty Rhodes]] (4x)
-- [[Wrestler/AJ Styles\|AJ Styles]] (1x)
-- [[Wrestler/Hiroshi Tanahashi\|Hiroshi Tanahashi]] (1x)
-- [[Wrestler/Jordynne Grace\|Jordynne Grace]] (1x)
+- [[Wrestler/Drew Gulak\|Drew Gulak]] (5x)
+- [[Wrestler/Dusty Rhodes\|Dusty Rhodes]] (5x)
+- [[Wrestler/Hiroshi Tanahashi\|Hiroshi Tanahashi]] (2x)
+- [[Wrestler/AJ Styles\|AJ Styles]] (2x)
+- [[Wrestler/Jordynne Grace\|Jordynne Grace]] (2x)
 
 ## Top Matches
 - 103%: [[Choke Slam Womens Championship]]: [[Wrestler/Kiana James\|Kiana James]] vs. [[Wrestler/Masha Slamovich\|Masha Slamovich]] vs. [[Wrestler/Jordynne Grace\|Jordynne Grace]] vs. [[Wrestler/Jade Cargill\|Jade Cargill]] vs. [[Wrestler/Tiffany Stratton\|Tiffany Stratton]] vs. [[Wrestler/Bianca Belair\|Bianca Belair]] in [[Events/2024-04-10 - S06E03_Digital Domination: Unleash the Choke Slam Fury!\|S06E03_Digital Domination: Unleash the Choke Slam Fury!]] (2024-04-10)
+- 93%: Rumble in [[Events/2024-02-15 - S06E01_Welcome to Ta'if\|S06E01_Welcome to Ta'if]] (2024-02-15)
 - 83%: [[Teams/Path of God\|Path of God]] vs. [[Teams/Sweet 'n Sour Elite\|Sweet 'n Sour Elite]] in [[Events/2024-02-15 - S06E01_Welcome to Ta'if\|S06E01_Welcome to Ta'if]] (2024-02-15)
 - 78%: [[Teams/Path of God\|Path of God]] vs. [[Wrestler/Glacier\|Glacier]] , [[Wrestler/Disco Inferno\|Disco Inferno]], & [[Wrestler/El Gigante\|El Gigante]] in [[Events/2024-03-07 - S06E02_Top of the Flops\|S06E02_Top of the Flops]] (2024-03-07)
 - 73%: [[Teams/Path of God\|Path of God]] vs. [[Teams/Sweet 'n Sour Elite\|Sweet 'n Sour Elite]] in [[Events/2024-02-15 - S06E01_Welcome to Ta'if\|S06E01_Welcome to Ta'if]] (2024-02-15)
-- 72%: [[Teams/Saint Rebel Radicalz\|Saint Rebel Radicalz]] vs. [[Teams/Path of God\|Path of God]] in [[Events/2024-02-15 - S06E01_Welcome to Ta'if\|S06E01_Welcome to Ta'if]] (2024-02-15)

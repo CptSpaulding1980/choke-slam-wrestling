@@ -61,5 +61,20 @@ class RumbleResultsTests(unittest.TestCase):
         self.assertEqual(df.iloc[0]['Loser'], 'Opponent A, Opponent B')
         self.assertEqual(df.iloc[0]['Teilnehmer'], 'John Cena, Opponent A, Opponent B')
 
+class CompleteRumbleRosterTests(unittest.TestCase):
+    def test_slots_matching_the_result_keep_every_entrant(self):
+        # Historical battle royals: 3 saved slots, "2 other wrestlers" -> full roster.
+        xml = '''<Cards><Card><Name>S02E10_Test</Name><Status>Finished</Status><Date>6/8/2020</Date><Matches><Match><Name>Battle Royal</Name><RoyalRumble>true</RoyalRumble><WinnerString>The Undertaker</WinnerString><LoserString>2 other wrestlers</LoserString><FinishString>The Undertaker won.</FinishString><WrestlerInfo><Slot>1</Slot><Name>Cesaro</Name></WrestlerInfo><WrestlerInfo><Slot>2</Slot><Name>The Undertaker</Name></WrestlerInfo><WrestlerInfo><Slot>3</Slot><Name>Diesel</Name></WrestlerInfo><Winners><int>2</int></Winners></Match></Matches></Card></Cards>'''
+        with tempfile.TemporaryDirectory() as tmp:
+            source, output = Path(tmp)/'source.xml', Path(tmp)/'out.xlsx'
+            source.write_text(xml)
+            with patch.object(manager, 'PFAD_XML_SOURCE', str(source)), patch.object(manager, 'PFAD_EXCEL_OUTPUT', str(output)), patch('shutil.copy2'):
+                self.assertTrue(manager.part1_xml_to_excel())
+            row = pd.read_excel(output).fillna('').iloc[0]
+        self.assertEqual(row['Teilnehmer'], 'Cesaro, The Undertaker, Diesel')
+        self.assertEqual(row['Winner'], 'The Undertaker')
+        self.assertEqual(row['Loser'], 'Cesaro, Diesel')
+
+
 if __name__ == '__main__':
     unittest.main()

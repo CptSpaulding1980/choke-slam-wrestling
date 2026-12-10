@@ -5,12 +5,12 @@ title: Kiana James
 tags:
 - wrestler
 img: https://github.com/CptSpaulding1980/choke-slam-wrestling/releases/download/images/Kiana_James.png
-matches: 29
+matches: 32
 wins: 11
-losses: 13
+losses: 16
 draws: 5
-win_percent: 37.9
-avg_rating: 84.72
+win_percent: 34.4
+avg_rating: 85.19
 ---
 
 # Kiana James
@@ -20,7 +20,7 @@ avg_rating: 84.72
 ## Karriere-Statistiken
 | Matches | Siege | Niederlagen | Draws | Win % | Ø Rating |
 |---|---|---|---|---|---|
-| 29 | 11 | 13 | 5 | 37.9% | 84.72 |
+| 32 | 11 | 16 | 5 | 34.4% | 85.19 |
 
 ### Advanced Stats
 | Record | Form | Facts |
@@ -29,17 +29,17 @@ avg_rating: 84.72
 
 ## Häufigste Gegner
 - [[Wrestler/The Undertaker\|The Undertaker]] (5x)
+- [[Wrestler/Triple H\|Triple H]] (4x)
 - [[Wrestler/Gunther\|Gunther]] (4x)
 - [[Wrestler/Fallon Henley\|Fallon Henley]] (4x)
 - [[Wrestler/Jordynne Grace\|Jordynne Grace]] (3x)
-- [[Wrestler/Jun Akiyama\|Jun Akiyama]] (3x)
 
 ## Häufigste Partner
-- [[Wrestler/Laredo Kid\|Laredo Kid]] (7x)
-- [[Wrestler/Roman Reigns\|Roman Reigns]] (4x)
-- [[Wrestler/Sara Del Rey\|Sara Del Rey]] (4x)
-- [[Wrestler/Big Kon\|Big Kon]] (3x)
-- [[Wrestler/Tetsuya Naito\|Tetsuya Naito]] (3x)
+- [[Wrestler/Laredo Kid\|Laredo Kid]] (10x)
+- [[Wrestler/Roman Reigns\|Roman Reigns]] (7x)
+- [[Wrestler/Tetsuya Naito\|Tetsuya Naito]] (5x)
+- [[Wrestler/Big Kon\|Big Kon]] (4x)
+- [[Wrestler/KUSHIDA\|KUSHIDA]] (4x)
 
 ## Top Matches
 - 103%: [[Choke Slam Womens Championship]]: [[Wrestler/Kiana James\|Kiana James]] vs. [[Wrestler/Masha Slamovich\|Masha Slamovich]] vs. [[Wrestler/Jordynne Grace\|Jordynne Grace]] vs. [[Wrestler/Jade Cargill\|Jade Cargill]] vs. [[Wrestler/Tiffany Stratton\|Tiffany Stratton]] vs. [[Wrestler/Bianca Belair\|Bianca Belair]] in [[Events/2024-04-10 - S06E03_Digital Domination: Unleash the Choke Slam Fury!\|S06E03_Digital Domination: Unleash the Choke Slam Fury!]] (2024-04-10)

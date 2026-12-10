@@ -5,12 +5,12 @@ title: Laredo Kid
 tags:
 - wrestler
 img: https://github.com/CptSpaulding1980/choke-slam-wrestling/releases/download/images/Laredo_Kid.png
-matches: 37
-wins: 13
-losses: 19
+matches: 42
+wins: 14
+losses: 23
 draws: 5
-win_percent: 35.1
-avg_rating: 83.19
+win_percent: 33.3
+avg_rating: 84.24
 ---
 
 # Laredo Kid
@@ -20,26 +20,26 @@ avg_rating: 83.19
 ## Karriere-Statistiken
 | Matches | Siege | Niederlagen | Draws | Win % | Ø Rating |
 |---|---|---|---|---|---|
-| 37 | 13 | 19 | 5 | 35.1% | 83.19 |
+| 42 | 14 | 23 | 5 | 33.3% | 84.24 |
 
 ### Advanced Stats
 | Record | Form | Facts |
 |:---:|---|---|
-| <img src="/img/charts/laredo-kid_stats.png" width="200"> | **❌✅❌❌❌**<br>**Loss:** Choke Slam Trios Championship: Sweet 'n Sour Elite vs. Los Jinetes del Aire (c) in [[Events/2025-08-12 - S07E02_King & Queen of the Ring\|S07E02_King & Queen of the Ring]] (2025-08-12)<br>**Loss:** I got 4 on it in [[Events/2025-03-03 - S06E11_Sweet but Psycho\|S06E11_Sweet but Psycho]] (2025-03-03)<br>**Loss:** Saint Rebel Radicalz vs. Jeff Cobb & Ultimate Warrior in [[Events/2025-03-03 - S06E11_Sweet but Psycho\|S06E11_Sweet but Psycho]] (2025-03-03)<br>**Win:** Choke Slam Trios Championship: Militanter Mummenschanz  vs. Los Jinetes del Aire vs. Sweet 'n Sour Elite vs. Saint Rebel Radicalz (c) in [[Events/2025-03-03 - S06E11_Sweet but Psycho\|S06E11_Sweet but Psycho]] (2025-03-03)<br>**Loss:** I got 4 on it in [[Events/2025-03-03 - S06E11_Sweet but Psycho\|S06E11_Sweet but Psycho]] (2025-03-03)<br> | **Nemesis:** [[Wrestler/Roman Reigns\|Roman Reigns]]<br>**Partner:** [[Wrestler/Tetsuya Naito\|Tetsuya Naito]]<br>**Best Match:** 100% vs. Cibernetico |
+| <img src="/img/charts/laredo-kid_stats.png" width="200"> | **✅✅❌❌❌**<br>**Loss:** Choke Slam Trios Championship: Sweet 'n Sour Elite vs. Los Jinetes del Aire (c) in [[Events/2025-08-12 - S07E02_King & Queen of the Ring\|S07E02_King & Queen of the Ring]] (2025-08-12)<br>**Loss:** I got 4 on it in [[Events/2025-03-03 - S06E11_Sweet but Psycho\|S06E11_Sweet but Psycho]] (2025-03-03)<br>**Loss:** Saint Rebel Radicalz vs. Jeff Cobb & Ultimate Warrior in [[Events/2025-03-03 - S06E11_Sweet but Psycho\|S06E11_Sweet but Psycho]] (2025-03-03)<br>**Win:** Choke Slam Trios Championship: Militanter Mummenschanz  vs. Los Jinetes del Aire vs. Sweet 'n Sour Elite vs. Saint Rebel Radicalz (c) in [[Events/2025-03-03 - S06E11_Sweet but Psycho\|S06E11_Sweet but Psycho]] (2025-03-03)<br>**Win:** Choke Slam Trios Championship: Militanter Mummenschanz  vs. Los Jinetes del Aire vs. Sweet 'n Sour Elite vs. Saint Rebel Radicalz (c) in [[Events/2025-03-03 - S06E11_Sweet but Psycho\|S06E11_Sweet but Psycho]] (2025-03-03)<br> | **Nemesis:** [[Wrestler/Roman Reigns\|Roman Reigns]]<br>**Partner:** [[Wrestler/Tetsuya Naito\|Tetsuya Naito]]<br>**Best Match:** 100% vs. Cibernetico |
 
 ## Häufigste Gegner
-- [[Wrestler/Roman Reigns\|Roman Reigns]] (8x)
-- [[Wrestler/Triple H\|Triple H]] (5x)
-- [[Wrestler/KUSHIDA\|KUSHIDA]] (5x)
-- [[Wrestler/Jun Akiyama\|Jun Akiyama]] (4x)
-- [[Wrestler/The Undertaker\|The Undertaker]] (4x)
+- [[Wrestler/Roman Reigns\|Roman Reigns]] (11x)
+- [[Wrestler/KUSHIDA\|KUSHIDA]] (7x)
+- [[Wrestler/Randy Savage\|Randy Savage]] (6x)
+- [[Wrestler/Triple H\|Triple H]] (6x)
+- [[Wrestler/The Undertaker\|The Undertaker]] (6x)
 
 ## Häufigste Partner
-- [[Wrestler/Tetsuya Naito\|Tetsuya Naito]] (9x)
-- [[Wrestler/Kiana James\|Kiana James]] (7x)
-- [[Wrestler/Roman Reigns\|Roman Reigns]] (6x)
-- [[Wrestler/El Hijo del Vikingo\|El Hijo del Vikingo]] (5x)
-- [[Wrestler/Myzteziz Jr.\|Myzteziz Jr.]] (5x)
+- [[Wrestler/Tetsuya Naito\|Tetsuya Naito]] (11x)
+- [[Wrestler/Kiana James\|Kiana James]] (10x)
+- [[Wrestler/Roman Reigns\|Roman Reigns]] (9x)
+- [[Wrestler/El Hijo del Vikingo\|El Hijo del Vikingo]] (6x)
+- [[Wrestler/Myzteziz Jr.\|Myzteziz Jr.]] (6x)
 
 ## Top Matches
 - 100%: Cibernetico in [[Events/2023-08-22 - S05E08_Dia de los Muertos\|S05E08_Dia de los Muertos]] (2023-08-22)

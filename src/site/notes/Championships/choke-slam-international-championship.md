@@ -20,12 +20,12 @@ title: Choke Slam International Championship
 <tr><td><strong>Erster Champion</strong></td><td>[[Wrestler/AJ Styles\|AJ Styles]] (2020-09-07)</td></tr>
 <tr><td><strong>⌀ Regentschaftsdauer</strong></td><td>141 Tage</td></tr>
 <tr><td><strong>Längste Regentschaft</strong></td><td>[[Wrestler/Lance Storm\|Lance Storm]] (281 Tage)</td></tr>
-<tr><td><strong>Kürzeste Regentschaft</strong></td><td>[[Wrestler/Steve Austin\|Steve Austin]] (1 Tage)</td></tr>
+<tr><td><strong>Kürzeste Regentschaft</strong></td><td>[[Wrestler/Bob Backlund\|Bob Backlund]] (8 Tage)</td></tr>
 <tr><td><strong>Meiste Regentschaften</strong></td><td>[[Wrestler/AJ Styles\|AJ Styles]] (2x)</td></tr>
 <tr><td><strong>Meiste Verteidigungen</strong></td><td>[[Wrestler/Christian Cage\|Christian Cage]] (1 Verteidigungen)</td></tr>
 <tr><td><strong>Titelmatches gesamt</strong></td><td>24</td></tr>
 <tr><td><strong>Erfolgreiche Verteidigungen</strong></td><td>7 (29%)</td></tr>
-<tr><td><strong>Aktuelle Regentschaft</strong></td><td>[[Wrestler/Steve Austin\|Steve Austin]] — Tag 1 🔥</td></tr>
+<tr><td><strong>Aktuelle Regentschaft</strong></td><td>[[Wrestler/Steve Austin\|Steve Austin]] — Tag 17 🔥</td></tr>
 </tbody>
 </table>
 
@@ -47,7 +47,7 @@ title: Choke Slam International Championship
 <tr><td>[[Wrestler/Chris Jericho\|Chris Jericho]]</td><td>1</td><td>0</td><td>200 Tage</td><td>200 Tage</td></tr>
 <tr><td>[[Wrestler/Hiroshi Tanahashi\|Hiroshi Tanahashi]]</td><td>1</td><td>1</td><td>77 Tage</td><td>77 Tage</td></tr>
 <tr><td>[[Wrestler/Masahiro Chono\|Masahiro Chono]]</td><td>1</td><td>1</td><td>115 Tage</td><td>115 Tage</td></tr>
-<tr><td>[[Wrestler/Steve Austin\|Steve Austin]]</td><td>1</td><td>0</td><td>1 Tage</td><td>1 Tage</td></tr>
+<tr><td>[[Wrestler/Steve Austin\|Steve Austin]]</td><td>1</td><td>0</td><td>17 Tage</td><td>17 Tage</td></tr>
 </tbody>
 </table>
 

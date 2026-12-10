@@ -5,12 +5,12 @@ title: CM Punk
 tags:
 - wrestler
 img: https://github.com/CptSpaulding1980/choke-slam-wrestling/releases/download/images/CM_Punk.png
-matches: 18
+matches: 23
 wins: 7
-losses: 9
+losses: 14
 draws: 2
-win_percent: 38.9
-avg_rating: 85.11
+win_percent: 30.4
+avg_rating: 86.13
 ---
 
 # CM Punk
@@ -20,26 +20,26 @@ avg_rating: 85.11
 ## Karriere-Statistiken
 | Matches | Siege | Niederlagen | Draws | Win % | Ø Rating |
 |---|---|---|---|---|---|
-| 18 | 7 | 9 | 2 | 38.9% | 85.11 |
+| 23 | 7 | 14 | 2 | 30.4% | 86.13 |
 
 ### Advanced Stats
 | Record | Form | Facts |
 |:---:|---|---|
-| <img src="/img/charts/cm-punk_stats.png" width="200"> | **❌❌❌❌✅**<br>**Win:** Saint Rebel Radicalz vs. Thea Hail, Miro, CM Punk, & AJ Styles in [[Events/2025-01-16 - S06E10_RoyalNonstop\|S06E10_RoyalNonstop]] (2025-01-16)<br>**Loss:** Nature Game Masters  vs. Militanter Mummenschanz in [[Events/2024-01-29 - S05E12_ChokeSlamMania V\|S05E12_ChokeSlamMania V]] (2024-01-29)<br>**Loss:** Militanter Mummenschanz vs. Aoife Valkyrie, Kurt Angle, Shawn Michaels, & Chris Hero in [[Events/2023-12-15 - S05E11_Tournament Nonstop Action\|S05E11_Tournament Nonstop Action]] (2023-12-15)<br>**Loss:** Killshot, Edge, & KENTA vs. Militanter Mummenschanz in [[Events/2023-12-15 - S05E11_Tournament Nonstop Action\|S05E11_Tournament Nonstop Action]] (2023-12-15)<br>**Loss:** Dune (2 vs 4 Handicap): Saint Rebel Radicalz vs. Militanter Mummenschanz in [[Events/2023-11-03 - S05E10_Batze\|S05E10_Batze]] (2023-11-03)<br> | **Nemesis:** [[Wrestler/Randy Savage\|Randy Savage]]<br>**Partner:** [[Wrestler/Thea Hail\|Thea Hail]]<br>**Best Match:** 103% vs. Militanter Mummenschanz vs. Saint Rebel Radicalz |
+| <img src="/img/charts/cm-punk_stats.png" width="200"> | **❌❌❌✅❌**<br>**Loss:** Royal Rumble in [[Events/2025-01-16 - S06E10_RoyalNonstop\|S06E10_RoyalNonstop]] (2025-01-16)<br>**Win:** Saint Rebel Radicalz vs. Thea Hail, Miro, CM Punk, & AJ Styles in [[Events/2025-01-16 - S06E10_RoyalNonstop\|S06E10_RoyalNonstop]] (2025-01-16)<br>**Loss:** Nature Game Masters  vs. Militanter Mummenschanz in [[Events/2024-01-29 - S05E12_ChokeSlamMania V\|S05E12_ChokeSlamMania V]] (2024-01-29)<br>**Loss:** Big Van Vader Memorial Battle Royal in [[Events/2024-01-29 - S05E12_ChokeSlamMania V\|S05E12_ChokeSlamMania V]] (2024-01-29)<br>**Loss:** EC3 vs. Big Van Vader vs. Brutus Beefcake vs. Tetsuya Naito vs. Ivelisse vs. Tommy End vs. Bob Backlund vs. Sting in [[Events/2023-12-15 - S05E11_Tournament Nonstop Action\|S05E11_Tournament Nonstop Action]] (2023-12-15)<br> | **Nemesis:** [[Wrestler/John Cena\|John Cena]]<br>**Partner:** [[Wrestler/Thea Hail\|Thea Hail]]<br>**Best Match:** 103% vs. Militanter Mummenschanz vs. Saint Rebel Radicalz |
 
 ## Häufigste Gegner
+- [[Wrestler/John Cena\|John Cena]] (2x)
+- [[Wrestler/Ricky Steamboat\|Ricky Steamboat]] (2x)
 - [[Wrestler/Randy Savage\|Randy Savage]] (2x)
+- [[Wrestler/Jay White\|Jay White]] (2x)
 - [[Wrestler/Dynamite Kid\|Dynamite Kid]] (1x)
-- [[Wrestler/Diesel\|Diesel]] (1x)
-- [[Wrestler/Owen Hart\|Owen Hart]] (1x)
-- [[Wrestler/John Cena\|John Cena]] (1x)
 
 ## Häufigste Partner
-- [[Wrestler/Thea Hail\|Thea Hail]] (7x)
-- [[Wrestler/Miro\|Miro]] (7x)
-- [[Wrestler/Bret Hart\|Bret Hart]] (6x)
-- [[Wrestler/AJ Styles\|AJ Styles]] (3x)
-- [[Wrestler/Owen Hart\|Owen Hart]] (1x)
+- [[Wrestler/Thea Hail\|Thea Hail]] (9x)
+- [[Wrestler/Miro\|Miro]] (9x)
+- [[Wrestler/Bret Hart\|Bret Hart]] (8x)
+- [[Wrestler/AJ Styles\|AJ Styles]] (7x)
+- [[Wrestler/Bob Backlund\|Bob Backlund]] (5x)
 
 ## Top Matches
 - 103%: [[Teams/Militanter Mummenschanz\|Militanter Mummenschanz]] vs. [[Teams/Saint Rebel Radicalz\|Saint Rebel Radicalz]] in [[Events/2023-10-09 - S05E09_Survivor Series - War Games\|S05E09_Survivor Series - War Games]] (2023-10-09)

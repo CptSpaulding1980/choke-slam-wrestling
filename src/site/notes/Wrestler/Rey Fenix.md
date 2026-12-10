@@ -5,12 +5,12 @@ title: Rey Fenix
 tags:
 - wrestler
 img: https://github.com/CptSpaulding1980/choke-slam-wrestling/releases/download/images/Rey_Fenix.png
-matches: 41
+matches: 47
 wins: 19
-losses: 19
+losses: 25
 draws: 3
-win_percent: 46.3
-avg_rating: 87.37
+win_percent: 40.4
+avg_rating: 87.91
 ---
 
 # Rey Fenix
@@ -20,7 +20,7 @@ avg_rating: 87.37
 ## Karriere-Statistiken
 | Matches | Siege | Niederlagen | Draws | Win % | Ø Rating |
 |---|---|---|---|---|---|
-| 41 | 19 | 19 | 3 | 46.3% | 87.37 |
+| 47 | 19 | 25 | 3 | 40.4% | 87.91 |
 
 ### Advanced Stats
 | Record | Form | Facts |
@@ -35,15 +35,15 @@ avg_rating: 87.37
 - [[Wrestler/Swerve Strickland\|Swerve Strickland]] (3x)
 
 ## Häufigste Partner
-- [[Wrestler/Bob Backlund\|Bob Backlund]] (12x)
-- [[Wrestler/Kazuchika Okada\|Kazuchika Okada]] (10x)
-- [[Wrestler/Dustin Rhodes\|Dustin Rhodes]] (9x)
-- [[Wrestler/Pac\|Pac]] (7x)
-- [[Wrestler/Penta El Zero Miedo\|Penta El Zero Miedo]] (4x)
+- [[Wrestler/Bob Backlund\|Bob Backlund]] (15x)
+- [[Wrestler/Kazuchika Okada\|Kazuchika Okada]] (13x)
+- [[Wrestler/Dustin Rhodes\|Dustin Rhodes]] (12x)
+- [[Wrestler/Pac\|Pac]] (9x)
+- [[Wrestler/Shingo Takagi\|Shingo Takagi]] (5x)
 
 ## Top Matches
 - 102%: [[Wrestler/Jushin Liger\|Jushin Liger]] vs. [[Wrestler/Dr. Wagner\|Dr. Wagner]] Jr. vs. [[Wrestler/Rey Fenix\|Rey Fenix]] in [[Events/2020-10-13 - S03E01_Choke Slam Carat Gold\|S03E01_Choke Slam Carat Gold]] (2020-10-13)
 - 100%: [[Teams/Saint Rebel Radicalz\|Saint Rebel Radicalz]] vs. [[Wrestler/Davey Boy Smith\|Davey Boy Smith]] & [[Wrestler/Dynamite Kid\|Dynamite Kid]] in [[Events/2020-12-28 - S03E03_Battle of Britain - Night 1\|S03E03_Battle of Britain - Night 1]] (2020-12-28)
 - 100%: [[Teams/Saint Rebel Radicalz\|Saint Rebel Radicalz]] vs. [[Wrestler/Cheeseburger\|Cheeseburger]] & [[Wrestler/Al Snow\|Al Snow]] in [[Events/2021-02-25 - S03E06_Swiss Bliss\|S03E06_Swiss Bliss]] (2021-02-25)
 - 100%: [[Wrestler/Mark Davis\|Mark Davis]] & [[Wrestler/Kyle Fletcher\|Kyle Fletcher]] vs. [[Teams/Saint Rebel Radicalz\|Saint Rebel Radicalz]] in [[Events/2021-04-10 - S03E07_Aussie Open Resurrection\|S03E07_Aussie Open Resurrection]] (2021-04-10)
-- 98%: [[Wrestler/Kane\|Kane]] vs. [[Wrestler/Madison Rayne\|Madison Rayne]] vs. [[Wrestler/Tetsuya Naito\|Tetsuya Naito]] vs. [[Wrestler/Dr. Wagner\|Dr. Wagner]] Jr. vs. [[Wrestler/Dustin Rhodes\|Dustin Rhodes]] vs. [[Wrestler/Rey Fenix\|Rey Fenix]] in [[Events/2021-01-21 - S03E04_Clash of Colosseum\|S03E04_Clash of Colosseum]] (2021-01-21)
+- 100%: Aztec Warfare in [[Events/2023-04-19 - S05E04_Lucha Underground\|S05E04_Lucha Underground]] (2023-04-19)

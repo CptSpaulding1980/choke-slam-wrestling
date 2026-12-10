@@ -5,12 +5,12 @@ title: Lex Luger
 tags:
 - wrestler
 img: https://github.com/CptSpaulding1980/choke-slam-wrestling/releases/download/images/Lex_Luger.png
-matches: 30
+matches: 32
 wins: 11
-losses: 19
+losses: 21
 draws: 0
-win_percent: 36.7
-avg_rating: 85.97
+win_percent: 34.4
+avg_rating: 86.53
 ---
 
 # Lex Luger
@@ -20,7 +20,7 @@ avg_rating: 85.97
 ## Karriere-Statistiken
 | Matches | Siege | Niederlagen | Draws | Win % | Ø Rating |
 |---|---|---|---|---|---|
-| 30 | 11 | 19 | 0 | 36.7% | 85.97 |
+| 32 | 11 | 21 | 0 | 34.4% | 86.53 |
 
 ### Advanced Stats
 | Record | Form | Facts |
@@ -35,15 +35,15 @@ avg_rating: 85.97
 - [[Wrestler/Kazuchika Okada\|Kazuchika Okada]] (2x)
 
 ## Häufigste Partner
-- [[Wrestler/Daniel Bryan\|Daniel Bryan]] (7x)
-- [[Wrestler/Jim Duggan\|Jim Duggan]] (6x)
-- [[Wrestler/Kurt Angle\|Kurt Angle]] (6x)
-- [[Wrestler/Wardlow\|Wardlow]] (6x)
-- [[Wrestler/Roman Reigns\|Roman Reigns]] (2x)
+- [[Wrestler/Daniel Bryan\|Daniel Bryan]] (9x)
+- [[Wrestler/Jim Duggan\|Jim Duggan]] (7x)
+- [[Wrestler/Kurt Angle\|Kurt Angle]] (7x)
+- [[Wrestler/Wardlow\|Wardlow]] (7x)
+- [[Wrestler/Steve Austin\|Steve Austin]] (3x)
 
 ## Top Matches
 - 100%: [[Teams/Militanter Mummenschanz\|Militanter Mummenschanz]] vs. [[Wrestler/Lex Luger\|Lex Luger]] & [[Wrestler/Kurt Angle\|Kurt Angle]] in [[Events/2021-04-29 - S03E09_USA - Day 1 - Cool, Cooler, Icecold\|S03E09_USA - Day 1 - Cool, Cooler, Icecold]] (2021-04-29)
 - 100%: [[Teams/Saint Rebel Radicalz\|Saint Rebel Radicalz]] vs. [[Wrestler/Lex Luger\|Lex Luger]] & [[Wrestler/Kurt Angle\|Kurt Angle]] in [[Events/2021-04-29 - S03E09_USA - Day 1 - Cool, Cooler, Icecold\|S03E09_USA - Day 1 - Cool, Cooler, Icecold]] (2021-04-29)
+- 100%: Reveal Rumble in [[Events/2025-06-03 - S07E01_Brave new World\|S07E01_Brave new World]] (2025-06-03)
 - 100%: [[Choke Slam World Championship]]: [[Wrestler/Chris Jericho\|Chris Jericho]] vs. [[Wrestler/Daniel Bryan\|Daniel Bryan]] vs. [[Wrestler/Lex Luger\|Lex Luger]] vs. [[Wrestler/Kevin Steen\|Kevin Steen]] vs. [[Wrestler/Steve Austin\|Steve Austin]] vs.  [[Wrestler/Roman Reigns\|Roman Reigns]] (c) in [[Events/2025-10-02 - S07E04 The Iron Chamber - Night 2\|S07E04 The Iron Chamber - Night 2]] (2025-10-02)
 - 97%: Semi Finals: [[Wrestler/Kevin Steen\|Kevin Steen]] vs. [[Wrestler/Lex Luger\|Lex Luger]] in [[Events/2025-08-12 - S07E02_King & Queen of the Ring\|S07E02_King & Queen of the Ring]] (2025-08-12)
-- 95%: [[Teams/Militanter Mummenschanz\|Militanter Mummenschanz]] vs. [[Wrestler/Jim Duggan\|Jim Duggan]], [[Wrestler/Kurt Angle\|Kurt Angle]], & [[Wrestler/Lex Luger\|Lex Luger]] in [[Events/2021-04-29 - S03E09_USA - Day 1 - Cool, Cooler, Icecold\|S03E09_USA - Day 1 - Cool, Cooler, Icecold]] (2021-04-29)

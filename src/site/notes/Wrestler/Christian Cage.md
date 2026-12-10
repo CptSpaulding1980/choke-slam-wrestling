@@ -5,12 +5,12 @@ title: Christian Cage
 tags:
 - wrestler
 img: https://github.com/CptSpaulding1980/choke-slam-wrestling/releases/download/images/Christian_Cage.png
-matches: 39
+matches: 42
 wins: 20
-losses: 14
+losses: 17
 draws: 5
-win_percent: 51.3
-avg_rating: 82.85
+win_percent: 47.6
+avg_rating: 83.33
 ---
 
 # Christian Cage
@@ -20,7 +20,7 @@ avg_rating: 82.85
 ## Karriere-Statistiken
 | Matches | Siege | Niederlagen | Draws | Win % | Ø Rating |
 |---|---|---|---|---|---|
-| 39 | 20 | 14 | 5 | 51.3% | 82.85 |
+| 42 | 20 | 17 | 5 | 47.6% | 83.33 |
 
 ### Advanced Stats
 | Record | Form | Facts |
@@ -29,17 +29,17 @@ avg_rating: 82.85
 
 ## Häufigste Gegner
 - [[Wrestler/Tetsuya Naito\|Tetsuya Naito]] (7x)
+- [[Wrestler/Bob Backlund\|Bob Backlund]] (6x)
 - [[Wrestler/Killer Kelly\|Killer Kelly]] (6x)
 - [[Wrestler/Kane\|Kane]] (5x)
-- [[Wrestler/Bob Backlund\|Bob Backlund]] (5x)
 - [[Wrestler/Jeff Jarrett\|Jeff Jarrett]] (5x)
 
 ## Häufigste Partner
-- [[Wrestler/Tetsuya Naito\|Tetsuya Naito]] (5x)
-- [[Wrestler/Rey Mysterio Jr.\|Rey Mysterio Jr.]] (3x)
-- [[Wrestler/Steve Austin\|Steve Austin]] (2x)
-- [[Wrestler/Ivan Koloff\|Ivan Koloff]] (1x)
-- [[Wrestler/Randy Savage\|Randy Savage]] (1x)
+- [[Wrestler/Tetsuya Naito\|Tetsuya Naito]] (8x)
+- [[Wrestler/Rey Mysterio Jr.\|Rey Mysterio Jr.]] (5x)
+- [[Wrestler/Joey Janela\|Joey Janela]] (4x)
+- [[Wrestler/Madison Rayne\|Madison Rayne]] (4x)
+- [[Wrestler/Brutus Beefcake\|Brutus Beefcake]] (4x)
 
 ## Top Matches
 - 99%: Money in the Bank: [[Wrestler/Kane\|Kane]] vs. [[Wrestler/Awesome Kong\|Awesome Kong]] vs. [[Wrestler/Christian Cage\|Christian Cage]] vs. [[Wrestler/Tetsuya Naito\|Tetsuya Naito]] vs. [[Wrestler/Randy Savage\|Randy Savage]] vs. Dusty Rhodes in [[Events/2021-06-15 - S03E11_Sûper Canada!\|S03E11_Sûper Canada!]] (2021-06-15)

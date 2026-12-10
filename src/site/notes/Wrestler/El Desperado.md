@@ -7,8 +7,8 @@ tags:
 img: https://github.com/CptSpaulding1980/choke-slam-wrestling/releases/download/images/El_Desperado.png
 matches: 1
 wins: 0
-losses: 0
-draws: 1
+losses: 1
+draws: 0
 win_percent: 0.0
 avg_rating: 93.0
 ---
@@ -20,14 +20,17 @@ avg_rating: 93.0
 ## Karriere-Statistiken
 | Matches | Siege | Niederlagen | Draws | Win % | Ø Rating |
 |---|---|---|---|---|---|
-| 1 | 0 | 0 | 1 | 0.0% | 93.00 |
+| 1 | 0 | 1 | 0 | 0.0% | 93.00 |
 
 ### Advanced Stats
 | Record | Form | Facts |
 |:---:|---|---|
-| <img src="/img/charts/el-desperado_stats.png" width="200"> | **⚪️**<br>**Draw:** Rumble in [[Events/2024-02-15 - S06E01_Welcome to Ta'if\|S06E01_Welcome to Ta'if]] (2024-02-15)<br> | **Nemesis:** [[Wrestler/Hiroshi Tanahashi\|Hiroshi Tanahashi]]<br>**Partner:** [[Wrestler/Einzelgänger\|Einzelgänger]]<br>**Best Match:** 93% vs. Rumble |
+| <img src="/img/charts/el-desperado_stats.png" width="200"> | **❌**<br>**Loss:** Rumble in [[Events/2024-02-15 - S06E01_Welcome to Ta'if\|S06E01_Welcome to Ta'if]] (2024-02-15)<br> | **Nemesis:** [[Wrestler/Sean Waltman\|Sean Waltman]]<br>**Partner:** [[Wrestler/Hiroshi Tanahashi\|Hiroshi Tanahashi]]<br>**Best Match:** 93% vs. Rumble |
 
 ## Häufigste Gegner
+- [[Wrestler/Sean Waltman\|Sean Waltman]] (1x)
+
+## Häufigste Partner
 - [[Wrestler/Hiroshi Tanahashi\|Hiroshi Tanahashi]] (1x)
 - [[Wrestler/Laredo Kid\|Laredo Kid]] (1x)
 - [[Wrestler/Katsuhiko Nakajima\|Katsuhiko Nakajima]] (1x)

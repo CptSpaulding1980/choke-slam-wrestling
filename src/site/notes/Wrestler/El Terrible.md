@@ -7,8 +7,8 @@ tags:
 img: https://github.com/CptSpaulding1980/choke-slam-wrestling/releases/download/images/El_Terrible.png
 matches: 1
 wins: 0
-losses: 0
-draws: 1
+losses: 1
+draws: 0
 win_percent: 0.0
 avg_rating: 100.0
 ---
@@ -20,14 +20,17 @@ avg_rating: 100.0
 ## Karriere-Statistiken
 | Matches | Siege | Niederlagen | Draws | Win % | Ø Rating |
 |---|---|---|---|---|---|
-| 1 | 0 | 0 | 1 | 0.0% | 100.00 |
+| 1 | 0 | 1 | 0 | 0.0% | 100.00 |
 
 ### Advanced Stats
 | Record | Form | Facts |
 |:---:|---|---|
-| <img src="/img/charts/el-terrible_stats.png" width="200"> | **⚪️**<br>**Draw:** Cibernetico in [[Events/2023-08-22 - S05E08_Dia de los Muertos\|S05E08_Dia de los Muertos]] (2023-08-22)<br> | **Nemesis:** [[Wrestler/Gigi Dolin\|Gigi Dolin]]<br>**Partner:** [[Wrestler/Einzelgänger\|Einzelgänger]]<br>**Best Match:** 100% vs. Cibernetico |
+| <img src="/img/charts/el-terrible_stats.png" width="200"> | **❌**<br>**Loss:** Cibernetico in [[Events/2023-08-22 - S05E08_Dia de los Muertos\|S05E08_Dia de los Muertos]] (2023-08-22)<br> | **Nemesis:** [[Wrestler/Laredo Kid\|Laredo Kid]]<br>**Partner:** [[Wrestler/Gigi Dolin\|Gigi Dolin]]<br>**Best Match:** 100% vs. Cibernetico |
 
 ## Häufigste Gegner
+- [[Wrestler/Laredo Kid\|Laredo Kid]] (1x)
+
+## Häufigste Partner
 - [[Wrestler/Gigi Dolin\|Gigi Dolin]] (1x)
 - [[Wrestler/AJ Styles\|AJ Styles]] (1x)
 - [[Wrestler/Bull Nakano\|Bull Nakano]] (1x)

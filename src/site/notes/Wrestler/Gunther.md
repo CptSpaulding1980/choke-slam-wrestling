@@ -5,12 +5,12 @@ title: Gunther
 tags:
 - wrestler
 img: https://github.com/CptSpaulding1980/choke-slam-wrestling/releases/download/images/Gunther.png
-matches: 54
+matches: 62
 wins: 30
-losses: 18
+losses: 26
 draws: 6
-win_percent: 55.6
-avg_rating: 84.15
+win_percent: 48.4
+avg_rating: 85.05
 ---
 
 # Gunther
@@ -22,7 +22,7 @@ avg_rating: 84.15
 ## Karriere-Statistiken
 | Matches | Siege | Niederlagen | Draws | Win % | Ø Rating |
 |---|---|---|---|---|---|
-| 54 | 30 | 18 | 6 | 55.6% | 84.15 |
+| 62 | 30 | 26 | 6 | 48.4% | 85.05 |
 
 ### Advanced Stats
 | Record | Form | Facts |
@@ -37,11 +37,11 @@ avg_rating: 84.15
 - [[Wrestler/Kiana James\|Kiana James]] (4x)
 
 ## Häufigste Partner
-- [[Wrestler/The Undertaker\|The Undertaker]] (16x)
-- [[Wrestler/Eddie Guerrero\|Eddie Guerrero]] (5x)
-- [[Wrestler/Joe Hendry\|Joe Hendry]] (5x)
-- [[Wrestler/Zack Sabre Jr.\|Zack Sabre Jr.]] (4x)
-- [[Wrestler/Robert Dreissker\|Robert Dreissker]] (3x)
+- [[Wrestler/The Undertaker\|The Undertaker]] (21x)
+- [[Wrestler/Joe Hendry\|Joe Hendry]] (8x)
+- [[Wrestler/Zack Sabre Jr.\|Zack Sabre Jr.]] (7x)
+- [[Wrestler/Eddie Guerrero\|Eddie Guerrero]] (6x)
+- [[Wrestler/Daniel Bryan\|Daniel Bryan]] (5x)
 
 ## Top Matches
 - 100%: [[Teams/Saint Rebel Radicalz\|Saint Rebel Radicalz]] vs. [[Wrestler/Robert Dreissker\|Robert Dreissker]] & WALTER in [[Events/2022-01-26 - S04E06_Olympia\|S04E06_Olympia]] (2022-01-26)

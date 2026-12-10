@@ -5,12 +5,12 @@ title: Grayson Waller
 tags:
 - wrestler
 img: https://github.com/CptSpaulding1980/choke-slam-wrestling/releases/download/images/Grayson_Waller.png
-matches: 21
+matches: 24
 wins: 8
-losses: 9
+losses: 12
 draws: 4
-win_percent: 38.1
-avg_rating: 88.86
+win_percent: 33.3
+avg_rating: 89.04
 ---
 
 # Grayson Waller
@@ -20,7 +20,7 @@ avg_rating: 88.86
 ## Karriere-Statistiken
 | Matches | Siege | Niederlagen | Draws | Win % | Ø Rating |
 |---|---|---|---|---|---|
-| 21 | 8 | 9 | 4 | 38.1% | 88.86 |
+| 24 | 8 | 12 | 4 | 33.3% | 89.04 |
 
 ### Advanced Stats
 | Record | Form | Facts |
@@ -31,19 +31,19 @@ avg_rating: 88.86
 - [[Wrestler/Miro\|Miro]] (5x)
 - [[Wrestler/Jonathan Gresham\|Jonathan Gresham]] (4x)
 - [[Wrestler/Ludwig Kaiser\|Ludwig Kaiser]] (4x)
+- [[Wrestler/Brandon\|Brandon]] (4x)
 - [[Wrestler/Bull Nakano\|Bull Nakano]] (4x)
-- [[Wrestler/Ikemen Jiro\|Ikemen Jiro]] (4x)
 
 ## Häufigste Partner
-- [[Wrestler/Brandon\|Brandon]] (7x)
-- [[Wrestler/Alexa Bliss\|Alexa Bliss]] (4x)
-- [[Wrestler/Hulk Hogan\|Hulk Hogan]] (3x)
-- [[Wrestler/Gigi Dolin\|Gigi Dolin]] (1x)
-- [[Wrestler/Jay White\|Jay White]] (1x)
+- [[Wrestler/Brandon\|Brandon]] (9x)
+- [[Wrestler/Alexa Bliss\|Alexa Bliss]] (6x)
+- [[Wrestler/Hulk Hogan\|Hulk Hogan]] (4x)
+- [[Wrestler/Jonathan Gresham\|Jonathan Gresham]] (4x)
+- [[Wrestler/Randy Savage\|Randy Savage]] (4x)
 
 ## Top Matches
 - 103%: [[Teams/Militanter Mummenschanz\|Militanter Mummenschanz]] vs. [[Teams/Saint Rebel Radicalz\|Saint Rebel Radicalz]] in [[Events/2023-10-09 - S05E09_Survivor Series - War Games\|S05E09_Survivor Series - War Games]] (2023-10-09)
 - 102%: [[Wrestler/Grayson Waller\|Grayson Waller]] vs. [[Wrestler/Jonathan Gresham\|Jonathan Gresham]] vs. [[Wrestler/Miro\|Miro]] in [[Events/2023-02-22 - S05E02_Royal Rumble\|S05E02_Royal Rumble]] (2023-02-22)
+- 100%: Cibernetico in [[Events/2023-08-22 - S05E08_Dia de los Muertos\|S05E08_Dia de los Muertos]] (2023-08-22)
 - 99%: [[Wrestler/Gigi Dolin\|Gigi Dolin]] vs. [[Wrestler/Randy Savage\|Randy Savage]] vs. [[Wrestler/Grayson Waller\|Grayson Waller]] in [[Events/2022-12-16 - S05E01_King of the Ring\|S05E01_King of the Ring]] (2022-12-16)
 - 99%: [[Teams/Saint Rebel Radicalz\|Saint Rebel Radicalz]] vs. [[Teams/Sweet 'n Sour Elite\|Sweet 'n Sour Elite]] in [[Events/2023-10-09 - S05E09_Survivor Series - War Games\|S05E09_Survivor Series - War Games]] (2023-10-09)
-- 98%: [[Tag Team Title]] Battle Royal in [[Events/2023-02-22 - S05E02_Royal Rumble\|S05E02_Royal Rumble]] (2023-02-22)

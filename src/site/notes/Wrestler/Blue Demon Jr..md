@@ -7,8 +7,8 @@ tags:
 img: https://github.com/CptSpaulding1980/choke-slam-wrestling/releases/download/images/Blue_Demon_Jr..png
 matches: 1
 wins: 0
-losses: 0
-draws: 1
+losses: 1
+draws: 0
 win_percent: 0.0
 avg_rating: 100.0
 ---
@@ -20,14 +20,17 @@ avg_rating: 100.0
 ## Karriere-Statistiken
 | Matches | Siege | Niederlagen | Draws | Win % | Ø Rating |
 |---|---|---|---|---|---|
-| 1 | 0 | 0 | 1 | 0.0% | 100.00 |
+| 1 | 0 | 1 | 0 | 0.0% | 100.00 |
 
 ### Advanced Stats
 | Record | Form | Facts |
 |:---:|---|---|
-| <img src="/img/charts/blue-demon-jr_stats.png" width="200"> | **⚪️**<br>**Draw:** Aztec Warfare in [[Events/2023-04-19 - S05E04_Lucha Underground\|S05E04_Lucha Underground]] (2023-04-19)<br> | **Nemesis:** [[Wrestler/Pac\|Pac]]<br>**Partner:** [[Wrestler/Einzelgänger\|Einzelgänger]]<br>**Best Match:** 100% vs. Aztec Warfare |
+| <img src="/img/charts/blue-demon-jr_stats.png" width="200"> | **❌**<br>**Loss:** Aztec Warfare in [[Events/2023-04-19 - S05E04_Lucha Underground\|S05E04_Lucha Underground]] (2023-04-19)<br> | **Nemesis:** [[Wrestler/Bret Hart\|Bret Hart]]<br>**Partner:** [[Wrestler/Pac\|Pac]]<br>**Best Match:** 100% vs. Aztec Warfare |
 
 ## Häufigste Gegner
+- [[Wrestler/Bret Hart\|Bret Hart]] (1x)
+
+## Häufigste Partner
 - [[Wrestler/Pac\|Pac]] (1x)
 - [[Wrestler/Hulk Hogan\|Hulk Hogan]] (1x)
 - [[Wrestler/Gigi Dolin\|Gigi Dolin]] (1x)

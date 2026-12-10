@@ -370,11 +370,26 @@ def part1_xml_to_excel():
             winners = [slot_map[s] for s in winner_slots if s in slot_map]
             losers = [slot_map[s] for s in loser_slots if s in slot_map]
 
-            if (match.findtext("RoyalRumble") or "").strip().lower() == "true":
+            is_rumble = (match.findtext("RoyalRumble") or "").strip().lower() == "true"
+            winner_text = (match.findtext("WinnerString") or "").strip()
+            loser_text = (match.findtext("LoserString") or "").strip()
+            others = re.fullmatch(r"(\d+)\s+other\s+wrestlers?", loser_text, re.I)
+            # A saved roster is complete when it matches the official result:
+            # the named winner holds a slot and "N other wrestlers" equals the
+            # remaining slots (e.g. 11 slots, "10 other wrestlers"). Only rotating
+            # 8-slot Rumbles with entrants added outside MotW fail this check.
+            complete_roster = bool(
+                is_rumble and winner_text and others
+                and get_canonical_name(winner_text) in slot_map.values()
+                and int(others.group(1)) == len(slot_map) - 1
+            )
+            if complete_roster:
+                winner = get_canonical_name(winner_text)
+                winners = [winner]
+                losers = [name for name in slot_map.values() if name != winner]
+            elif is_rumble:
                 # Extra entrants are added outside MotW: saved slots are not the
                 # Rumble result/roster. Only explicit result names are reliable.
-                winner_text = (match.findtext("WinnerString") or "").strip()
-                loser_text = (match.findtext("LoserString") or "").strip()
                 winners = [get_canonical_name(winner_text)] if winner_text else []
                 losers = [] if re.fullmatch(r"\d+\s+other\s+wrestlers?", loser_text, re.I) else [
                     get_canonical_name(n.strip())

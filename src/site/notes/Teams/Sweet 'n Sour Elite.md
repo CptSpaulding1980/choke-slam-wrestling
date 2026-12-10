@@ -20,13 +20,13 @@ title: Sweet 'n Sour Elite
 ## Aktuelles Team
 <!-- AUTO TEAM ROSTER START -->
 <div class="team-roster-grid">
+  <a href="/choke-slam-wrestling/wrestler/brock-lesnar/" class="team-member-card">
+    <img src="https://github.com/CptSpaulding1980/choke-slam-wrestling/releases/download/images/Brock_Lesnar.png" alt="Brock Lesnar">
+    <span>Brock Lesnar</span>
+  </a>
   <a href="/choke-slam-wrestling/wrestler/the-undertaker/" class="team-member-card">
     <img src="https://github.com/CptSpaulding1980/choke-slam-wrestling/releases/download/images/The_Undertaker.png" alt="The Undertaker">
     <span>The Undertaker</span>
-  </a>
-  <a href="/choke-slam-wrestling/wrestler/cesaro/" class="team-member-card">
-    <img src="https://github.com/CptSpaulding1980/choke-slam-wrestling/releases/download/images/Cesaro.png" alt="Cesaro">
-    <span>Cesaro</span>
   </a>
   <a href="/choke-slam-wrestling/wrestler/matanza-cueto/" class="team-member-card">
     <img src="https://github.com/CptSpaulding1980/choke-slam-wrestling/releases/download/images/Matanza_Cueto.png" alt="Matanza Cueto">

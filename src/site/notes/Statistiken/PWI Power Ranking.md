@@ -7,7 +7,7 @@ noteIcon: "🏆"
 
 # 🏆 PWI Power Ranking – S08
 
-> **Stand:** 2026-12-03 20:33 | **Matches:** 59 | **Wrestler geranked:** 24 | **Events:** 4
+> **Stand:** 2026-12-10 15:07 | **Matches:** 59 | **Wrestler geranked:** 25 | **Events:** 4
 
 **Scoring:** PWI Punkte = (Wins × 2) + Draws − Losses + (Ø Rating × 0.3) + Championship Bonus
 
@@ -19,28 +19,29 @@ Championship Bonus: World +20 · International/Women's +15 · Tag Team +10 · Tr
 |:-:|----------|:-:|:-:|:-:|----:|----:|----:|
 | 1 | Big Van Vader 🏆 | 4 | 1 | 0 | 80% | 92 | 55 |
 | 2 | Steve Austin 🏆 | 3 | 5 | 1 | 33% | 87 | 43 |
-| 3 | Kazuchika Okada | 9 | 5 | 0 | 64% | 96 | 42 |
+| 3 | Kazuchika Okada | 9 | 6 | 0 | 60% | 97 | 41 |
 | 4 | Masahiro Chono | 7 | 6 | 0 | 54% | 91 | 35 |
 | 5 | Nick Jackson | 3 | 0 | 0 | 100% | 96 | 35 |
 | 6 | Will Ospreay | 4 | 1 | 0 | 80% | 92 | 35 |
-| 7 | SANADA | 5 | 4 | 0 | 56% | 83 | 31 |
-| 8 | John Cena | 2 | 2 | 0 | 50% | 96 | 31 |
-| 9 | Kota Ibushi | 2 | 2 | 0 | 50% | 95 | 30 |
-| 10 | The Undertaker | 1 | 2 | 0 | 33% | 97 | 29 |
-| 11 | The Miz | 3 | 6 | 0 | 33% | 96 | 29 |
-| 12 | Megumi Kudo | 3 | 5 | 0 | 38% | 91 | 28 |
-| 13 | Madusa | 3 | 5 | 0 | 38% | 91 | 28 |
-| 14 | Mick Foley | 3 | 5 | 0 | 38% | 85 | 26 |
-| 15 | Randy Orton | 2 | 6 | 0 | 25% | 94 | 26 |
+| 7 | Matt Jackson | 2 | 1 | 0 | 67% | 96 | 32 |
+| 8 | SANADA | 5 | 4 | 0 | 56% | 83 | 31 |
+| 9 | John Cena | 2 | 2 | 0 | 50% | 96 | 31 |
+| 10 | Kota Ibushi | 2 | 2 | 0 | 50% | 95 | 30 |
+| 11 | The Undertaker | 1 | 2 | 0 | 33% | 97 | 29 |
+| 12 | The Miz | 3 | 6 | 0 | 33% | 96 | 29 |
+| 13 | Megumi Kudo | 3 | 5 | 0 | 38% | 91 | 28 |
+| 14 | Madusa | 3 | 5 | 0 | 38% | 91 | 28 |
+| 15 | Mick Foley | 3 | 6 | 0 | 33% | 87 | 26 |
 | 16 | Pac | 3 | 5 | 0 | 38% | 83 | 26 |
-| 17 | Cesaro | 3 | 7 | 0 | 30% | 89 | 26 |
-| 18 | Yokozuna | 2 | 6 | 0 | 25% | 92 | 26 |
-| 19 | Penta | 2 | 2 | 0 | 50% | 73 | 24 |
-| 20 | Satoshi Kojima | 2 | 7 | 0 | 22% | 89 | 24 |
-| 21 | Matanza Cueto | 2 | 6 | 0 | 25% | 85 | 24 |
+| 17 | Yokozuna | 2 | 6 | 0 | 25% | 92 | 26 |
+| 18 | Randy Orton | 2 | 7 | 0 | 22% | 94 | 25 |
+| 19 | Cesaro | 3 | 8 | 0 | 27% | 90 | 25 |
+| 20 | Penta | 2 | 2 | 0 | 50% | 73 | 24 |
+| 21 | Satoshi Kojima | 2 | 7 | 0 | 22% | 89 | 24 |
 | 22 | Rosemary | 2 | 6 | 0 | 25% | 85 | 24 |
-| 23 | Chris Benoit | 1 | 6 | 1 | 12% | 84 | 22 |
-| 24 | Rey Fenix | 1 | 3 | 0 | 25% | 73 | 21 |
+| 23 | Matanza Cueto | 2 | 7 | 0 | 22% | 87 | 23 |
+| 24 | Chris Benoit | 1 | 7 | 1 | 11% | 86 | 22 |
+| 25 | Rey Fenix | 1 | 3 | 0 | 25% | 73 | 21 |
 
 ## 🏆 Aktuelle Champions
 
@@ -126,7 +127,7 @@ Championship Bonus: World +20 · International/Women's +15 · Tag Team +10 · Tr
 
 ## 📊 Statistiken
 
-- **Winning Record (≥50%):** 9 Wrestler
+- **Winning Record (≥50%):** 10 Wrestler
 - **Losing Record (<50%):** 15 Wrestler
 
 ### Top 5 – Meiste Siege
@@ -140,4 +141,4 @@ Championship Bonus: World +20 · International/Women's +15 · Tag Team +10 · Tr
 
 ---
 *Auto-generiert vom Choke Slam PWI Power Ranking Generator*
-*Stand: 2026-12-03 20:33*
+*Stand: 2026-12-10 15:07*

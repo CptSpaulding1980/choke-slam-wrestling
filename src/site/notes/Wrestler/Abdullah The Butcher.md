@@ -7,8 +7,8 @@ tags:
 img: https://github.com/CptSpaulding1980/choke-slam-wrestling/releases/download/images/Abdullah_The_Butcher.png
 matches: 2
 wins: 0
-losses: 0
-draws: 2
+losses: 2
+draws: 0
 win_percent: 0.0
 avg_rating: 90.0
 ---
@@ -20,14 +20,17 @@ avg_rating: 90.0
 ## Karriere-Statistiken
 | Matches | Siege | Niederlagen | Draws | Win % | Ø Rating |
 |---|---|---|---|---|---|
-| 2 | 0 | 0 | 2 | 0.0% | 90.00 |
+| 2 | 0 | 2 | 0 | 0.0% | 90.00 |
 
 ### Advanced Stats
 | Record | Form | Facts |
 |:---:|---|---|
-| <img src="/img/charts/abdullah-the-butcher_stats.png" width="200"> | **⚪️⚪️**<br>**Draw:** Greatest Rumble ever in [[Events/2021-05-18 - S03E10_Saudi Arabia - Blood and The biggest, greatest, most awesome, most fantastic Royal Rumble ever!\|S03E10_Saudi Arabia - Blood and The biggest, greatest, most awesome, most fantastic Royal Rumble ever!]] (2021-05-18)<br>**Draw:** Greatest Rumble ever in [[Events/2021-05-18 - S03E10_Saudi Arabia - Blood and The biggest, greatest, most awesome, most fantastic Royal Rumble ever!\|S03E10_Saudi Arabia - Blood and The biggest, greatest, most awesome, most fantastic Royal Rumble ever!]] (2021-05-18)<br> | **Nemesis:** [[Wrestler/Jimmy Snuka\|Jimmy Snuka]]<br>**Partner:** [[Wrestler/Einzelgänger\|Einzelgänger]]<br>**Best Match:** 90% vs. Greatest Rumble ever |
+| <img src="/img/charts/abdullah-the-butcher_stats.png" width="200"> | **❌❌**<br>**Loss:** Greatest Rumble ever in [[Events/2021-05-18 - S03E10_Saudi Arabia - Blood and The biggest, greatest, most awesome, most fantastic Royal Rumble ever!\|S03E10_Saudi Arabia - Blood and The biggest, greatest, most awesome, most fantastic Royal Rumble ever!]] (2021-05-18)<br>**Loss:** Greatest Rumble ever in [[Events/2021-05-18 - S03E10_Saudi Arabia - Blood and The biggest, greatest, most awesome, most fantastic Royal Rumble ever!\|S03E10_Saudi Arabia - Blood and The biggest, greatest, most awesome, most fantastic Royal Rumble ever!]] (2021-05-18)<br> | **Nemesis:** [[Wrestler/John Cena\|John Cena]]<br>**Partner:** [[Wrestler/Jimmy Snuka\|Jimmy Snuka]]<br>**Best Match:** 90% vs. Greatest Rumble ever |
 
 ## Häufigste Gegner
+- [[Wrestler/John Cena\|John Cena]] (2x)
+
+## Häufigste Partner
 - [[Wrestler/Jimmy Snuka\|Jimmy Snuka]] (4x)
 - [[Wrestler/Tiger Mask\|Tiger Mask]] (2x)
 - [[Wrestler/Pat Patterson\|Pat Patterson]] (2x)

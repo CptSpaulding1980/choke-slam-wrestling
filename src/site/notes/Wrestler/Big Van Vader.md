@@ -5,12 +5,12 @@ title: Big Van Vader
 tags:
 - wrestler
 img: https://github.com/CptSpaulding1980/choke-slam-wrestling/releases/download/images/Big_Van_Vader.png
-matches: 60
+matches: 67
 wins: 37
-losses: 20
+losses: 27
 draws: 3
-win_percent: 61.7
-avg_rating: 83.23
+win_percent: 55.2
+avg_rating: 83.97
 ---
 
 # Big Van Vader
@@ -29,7 +29,7 @@ avg_rating: 83.23
 ## Karriere-Statistiken
 | Matches | Siege | Niederlagen | Draws | Win % | Ø Rating |
 |---|---|---|---|---|---|
-| 60 | 37 | 20 | 3 | 61.7% | 83.23 |
+| 67 | 37 | 27 | 3 | 55.2% | 83.97 |
 
 ### Advanced Stats
 | Record | Form | Facts |
@@ -44,11 +44,11 @@ avg_rating: 83.23
 - [[Wrestler/AJ Styles\|AJ Styles]] (3x)
 
 ## Häufigste Partner
-- [[Wrestler/Triple H\|Triple H]] (8x)
-- [[Wrestler/Bam Bam Bigelow\|Bam Bam Bigelow]] (7x)
-- [[Wrestler/Madison Rayne\|Madison Rayne]] (5x)
-- [[Wrestler/Samoa Joe\|Samoa Joe]] (3x)
-- [[Wrestler/Big Ryck\|Big Ryck]] (3x)
+- [[Wrestler/Triple H\|Triple H]] (12x)
+- [[Wrestler/Madison Rayne\|Madison Rayne]] (11x)
+- [[Wrestler/Bam Bam Bigelow\|Bam Bam Bigelow]] (8x)
+- [[Wrestler/Big Ryck\|Big Ryck]] (6x)
+- [[Wrestler/Sting\|Sting]] (6x)
 
 ## Top Matches
 - 104%: [[Choke Slam World Championship]]: [[Wrestler/Big Van Vader\|Big Van Vader]] vs. [[Wrestler/Kazuchika Okada\|Kazuchika Okada]] (c) in [[Events/2026-11-23 - S08E04_Royal Rumble\|S08E04_Royal Rumble]] (2026-11-23)

@@ -5,12 +5,12 @@ title: Owen Hart
 tags:
 - wrestler
 img: https://github.com/CptSpaulding1980/choke-slam-wrestling/releases/download/images/Owen_Hart.png
-matches: 26
+matches: 29
 wins: 17
-losses: 8
+losses: 11
 draws: 1
-win_percent: 65.4
-avg_rating: 88.46
+win_percent: 58.6
+avg_rating: 88.83
 ---
 
 # Owen Hart
@@ -20,7 +20,7 @@ avg_rating: 88.46
 ## Karriere-Statistiken
 | Matches | Siege | Niederlagen | Draws | Win % | Ø Rating |
 |---|---|---|---|---|---|
-| 26 | 17 | 8 | 1 | 65.4% | 88.46 |
+| 29 | 17 | 11 | 1 | 58.6% | 88.83 |
 
 ### Advanced Stats
 | Record | Form | Facts |
@@ -35,15 +35,15 @@ avg_rating: 88.46
 - [[Wrestler/Dalton Castle\|Dalton Castle]] (2x)
 
 ## Häufigste Partner
-- [[Wrestler/Bret Hart\|Bret Hart]] (18x)
-- [[Wrestler/Daniel Bryan\|Daniel Bryan]] (4x)
-- [[Wrestler/AJ Styles\|AJ Styles]] (2x)
-- [[Wrestler/Dr. Wagner Jr.\|Dr. Wagner Jr.]] (2x)
-- [[Wrestler/The Butcher\|The Butcher]] (2x)
+- [[Wrestler/Bret Hart\|Bret Hart]] (20x)
+- [[Wrestler/Daniel Bryan\|Daniel Bryan]] (5x)
+- [[Wrestler/AJ Styles\|AJ Styles]] (4x)
+- [[Wrestler/Dr. Wagner Jr.\|Dr. Wagner Jr.]] (4x)
+- [[Wrestler/The Butcher\|The Butcher]] (4x)
 
 ## Top Matches
 - 98%: [[Wrestler/Mansoor\|Mansoor]] & [[Wrestler/Sara Del Rey\|Sara Del Rey]] vs. [[Teams/Sweet 'n Sour Elite\|Sweet 'n Sour Elite]] in [[Events/2020-06-08 - S02E10_Dubai\|S02E10_Dubai]] (2020-06-08)
 - 97%: [[Wrestler/Bret Hart\|Bret Hart]] & [[Wrestler/Owen Hart\|Owen Hart]] vs. [[Wrestler/Hiromu Takahashi\|Hiromu Takahashi]] & [[Wrestler/Rey Fenix\|Rey Fenix]] in [[Events/2021-06-15 - S03E11_Sûper Canada!\|S03E11_Sûper Canada!]] (2021-06-15)
 - 97%: [[Wrestler/Bret Hart\|Bret Hart]] & [[Wrestler/Owen Hart\|Owen Hart]] vs. [[Teams/Sweet 'n Sour Elite\|Sweet 'n Sour Elite]] in [[Events/2025-12-30 - S07E07_Turbo Turnier\|S07E07_Turbo Turnier]] (2025-12-30)
 - 96%: [[Choke Slam Tag Team Championship]] in [[Events/2020-09-07 - S02E12_ChokeSlamMania II\|S02E12_ChokeSlamMania II]] (2020-09-07)
-- 95%: [[Wrestler/Joey Janela\|Joey Janela]] & [[Wrestler/The Blade\|The Blade]] vs. [[Wrestler/Owen Hart\|Owen Hart]] & [[Wrestler/The Butcher\|The Butcher]] in [[Events/2021-06-15 - S03E11_Sûper Canada!\|S03E11_Sûper Canada!]] (2021-06-15)
+- 95%: [[Wrestler/Sara Del Rey\|Sara Del Rey]] vs. [[Wrestler/Dr. Wagner\|Dr. Wagner]] Jr. vs. [[Wrestler/Sid Vicious\|Sid Vicious]] vs. [[Wrestler/Owen Hart\|Owen Hart]] vs. [[Wrestler/AJ Styles\|AJ Styles]] vs. [[Wrestler/Gorilla Monsoon\|Gorilla Monsoon]] vs. [[Wrestler/Yokozuna\|Yokozuna]] vs. [[Wrestler/Ric Flair\|Ric Flair]] in [[Events/2020-06-08 - S02E10_Dubai\|S02E10_Dubai]] (2020-06-08)

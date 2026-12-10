@@ -5,12 +5,12 @@ title: Mick Foley
 tags:
 - wrestler
 img: https://github.com/CptSpaulding1980/choke-slam-wrestling/releases/download/images/Mick_Foley.png
-matches: 18
+matches: 19
 wins: 5
-losses: 13
+losses: 14
 draws: 0
-win_percent: 27.8
-avg_rating: 82.22
+win_percent: 26.3
+avg_rating: 83.16
 ---
 
 # Mick Foley
@@ -22,7 +22,7 @@ avg_rating: 82.22
 ## Karriere-Statistiken
 | Matches | Siege | Niederlagen | Draws | Win % | Ø Rating |
 |---|---|---|---|---|---|
-| 18 | 5 | 13 | 0 | 27.8% | 82.22 |
+| 19 | 5 | 14 | 0 | 26.3% | 83.16 |
 
 ### Advanced Stats
 | Record | Form | Facts |
@@ -38,14 +38,14 @@ avg_rating: 82.22
 
 ## Häufigste Partner
 - [[Wrestler/Masahiro Chono\|Masahiro Chono]] (2x)
+- [[Wrestler/Chris Benoit\|Chris Benoit]] (2x)
 - [[Wrestler/Rosemary\|Rosemary]] (2x)
-- [[Wrestler/Sheamus\|Sheamus]] (1x)
-- [[Wrestler/Awesome Kong\|Awesome Kong]] (1x)
-- [[Wrestler/Roman Reigns\|Roman Reigns]] (1x)
+- [[Wrestler/Cesaro\|Cesaro]] (2x)
+- [[Wrestler/Randy Orton\|Randy Orton]] (2x)
 
 ## Top Matches
 - 102%: [[Wrestler/Rosemary\|Rosemary]] vs. [[Wrestler/Satoshi Kojima\|Satoshi Kojima]] vs. Mankind vs. [[Wrestler/Tyson Kidd\|Tyson Kidd]] in [[Events/2026-10-26 - S08E03_Tribute to the Bastard\|S08E03_Tribute to the Bastard]] (2026-10-26)
+- 100%: [[Choke Slam Tag Team Championship]] - Gauntlet Rumble in [[Events/2026-09-14 - S08E02_All In\|S08E02_All In]] (2026-09-14)
 - 98%: [[Teams/Saint Rebel Radicalz\|Saint Rebel Radicalz]] vs. [[Teams/Militanter Mummenschanz\|Militanter Mummenschanz]] in [[Events/2026-10-26 - S08E03_Tribute to the Bastard\|S08E03_Tribute to the Bastard]] (2026-10-26)
 - 96%: Extreme Rules: Mankind vs. [[Wrestler/Kevin Owens\|Kevin Owens]] in [[Events/2026-06-16 - S07E11_Tanzt!DerKönigHatLaune\|S07E11_Tanzt!DerKönigHatLaune]] (2026-06-16)
 - 93%: Lumberjack: [[Teams/Saint Rebel Radicalz\|Saint Rebel Radicalz]] vs. [[Teams/Militanter Mummenschanz\|Militanter Mummenschanz]] in [[Events/2026-07-31 - S08E01_Genesis\|S08E01_Genesis]] (2026-07-31)
-- 91%: [[Wrestler/Steve Austin\|Steve Austin]] vs. [[Wrestler/Sami Zayn\|Sami Zayn]] vs. Mankind in [[Events/2026-10-26 - S08E03_Tribute to the Bastard\|S08E03_Tribute to the Bastard]] (2026-10-26)

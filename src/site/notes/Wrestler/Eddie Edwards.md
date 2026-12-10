@@ -5,12 +5,12 @@ title: Eddie Edwards
 tags:
 - wrestler
 img: https://github.com/CptSpaulding1980/choke-slam-wrestling/releases/download/images/Eddie_Edwards.png
-matches: 24
+matches: 27
 wins: 10
-losses: 9
+losses: 12
 draws: 5
-win_percent: 41.7
-avg_rating: 85.96
+win_percent: 37.0
+avg_rating: 86.56
 ---
 
 # Eddie Edwards
@@ -20,26 +20,26 @@ avg_rating: 85.96
 ## Karriere-Statistiken
 | Matches | Siege | Niederlagen | Draws | Win % | Ø Rating |
 |---|---|---|---|---|---|
-| 24 | 10 | 9 | 5 | 41.7% | 85.96 |
+| 27 | 10 | 12 | 5 | 37.0% | 86.56 |
 
 ### Advanced Stats
 | Record | Form | Facts |
 |:---:|---|---|
-| <img src="/img/charts/eddie-edwards_stats.png" width="200"> | **❌❌✅✅✅**<br>**Win:** Eight Man Tag: Militanter Mummenschanz vs. Nature Game Masters  in [[Events/2023-07-30 - S05E07_What if... Japan\|S05E07_What if... Japan]] (2023-07-30)<br>**Win:** Militanter Mummenschanz vs. Nature Game Masters  in [[Events/2023-07-30 - S05E07_What if... Japan\|S05E07_What if... Japan]] (2023-07-30)<br>**Win:** Jerry Lynn vs. Eddie Edwards in [[Events/2023-06-26 - S05E06_ECSW\|S05E06_ECSW]] (2023-06-26)<br>**Loss:** Gruesome Fighting: Taz vs. Eddie Edwards in [[Events/2023-06-26 - S05E06_ECSW\|S05E06_ECSW]] (2023-06-26)<br>**Loss:** Choke Slam Trios Championship: Sweet 'n Sour Elite vs. Militanter Mummenschanz (vacant) in [[Events/2023-05-30 - S05E05_WCSW\|S05E05_WCSW]] (2023-05-30)<br> | **Nemesis:** [[Wrestler/Fit Finlay\|Fit Finlay]]<br>**Partner:** [[Wrestler/Kenny Omega\|Kenny Omega]]<br>**Best Match:** 100% vs. Carat First Round: Pac vs. Eddie Edwards |
+| <img src="/img/charts/eddie-edwards_stats.png" width="200"> | **❌✅✅✅❌**<br>**Loss:** What if... Battle Royal in [[Events/2023-07-30 - S05E07_What if... Japan\|S05E07_What if... Japan]] (2023-07-30)<br>**Win:** Eight Man Tag: Militanter Mummenschanz vs. Nature Game Masters  in [[Events/2023-07-30 - S05E07_What if... Japan\|S05E07_What if... Japan]] (2023-07-30)<br>**Win:** Militanter Mummenschanz vs. Nature Game Masters  in [[Events/2023-07-30 - S05E07_What if... Japan\|S05E07_What if... Japan]] (2023-07-30)<br>**Win:** Jerry Lynn vs. Eddie Edwards in [[Events/2023-06-26 - S05E06_ECSW\|S05E06_ECSW]] (2023-06-26)<br>**Loss:** Gruesome Fighting: Taz vs. Eddie Edwards in [[Events/2023-06-26 - S05E06_ECSW\|S05E06_ECSW]] (2023-06-26)<br> | **Nemesis:** [[Wrestler/Fit Finlay\|Fit Finlay]]<br>**Partner:** [[Wrestler/Bret Hart\|Bret Hart]]<br>**Best Match:** 100% vs. Carat First Round: Pac vs. Eddie Edwards |
 
 ## Häufigste Gegner
 - [[Wrestler/Fit Finlay\|Fit Finlay]] (3x)
 - [[Wrestler/Pac\|Pac]] (3x)
 - [[Wrestler/Miro\|Miro]] (3x)
+- [[Wrestler/Brandon\|Brandon]] (3x)
 - [[Wrestler/Xavier Woods\|Xavier Woods]] (2x)
-- [[Wrestler/Randy Savage\|Randy Savage]] (2x)
 
 ## Häufigste Partner
-- [[Wrestler/Kenny Omega\|Kenny Omega]] (3x)
-- [[Wrestler/Bret Hart\|Bret Hart]] (3x)
-- [[Wrestler/Miro\|Miro]] (3x)
-- [[Wrestler/Gigi Dolin\|Gigi Dolin]] (3x)
-- [[Wrestler/Fit Finlay\|Fit Finlay]] (1x)
+- [[Wrestler/Bret Hart\|Bret Hart]] (5x)
+- [[Wrestler/Randy Savage\|Randy Savage]] (4x)
+- [[Wrestler/Kenny Omega\|Kenny Omega]] (4x)
+- [[Wrestler/Miro\|Miro]] (4x)
+- [[Wrestler/Gigi Dolin\|Gigi Dolin]] (4x)
 
 ## Top Matches
 - 100%: Carat First Round: [[Wrestler/Pac\|Pac]] vs. [[Wrestler/Eddie Edwards\|Eddie Edwards]] in [[Events/2023-03-29 - S05E03_Europa - Day 1\|S05E03_Europa - Day 1]] (2023-03-29)

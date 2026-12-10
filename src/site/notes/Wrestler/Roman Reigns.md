@@ -5,12 +5,12 @@ title: Roman Reigns
 tags:
 - wrestler
 img: https://github.com/CptSpaulding1980/choke-slam-wrestling/releases/download/images/Roman_Reigns.png
-matches: 86
+matches: 95
 wins: 48
-losses: 34
+losses: 43
 draws: 4
-win_percent: 55.8
-avg_rating: 86.51
+win_percent: 50.5
+avg_rating: 87.14
 ---
 
 # Roman Reigns
@@ -20,26 +20,26 @@ avg_rating: 86.51
 ## Karriere-Statistiken
 | Matches | Siege | Niederlagen | Draws | Win % | Ø Rating |
 |---|---|---|---|---|---|
-| 86 | 48 | 34 | 4 | 55.8% | 86.51 |
+| 95 | 48 | 43 | 4 | 50.5% | 87.14 |
 
 ### Advanced Stats
 | Record | Form | Facts |
 |:---:|---|---|
-| <img src="/img/charts/roman-reigns_stats.png" width="200"> | **✅❌✅❌❌**<br>**Loss:** Choke Slam World Championship: Roman Reigns vs. Steve Austin (c) in [[Events/2026-06-23 - S07E12_ChokeSlamMania VII\|S07E12_ChokeSlamMania VII]] (2026-06-23)<br>**Loss:** Brock Lesnar vs. Wardlow vs. Roman Reigns in [[Events/2026-06-23 - S07E12_ChokeSlamMania VII\|S07E12_ChokeSlamMania VII]] (2026-06-23)<br>**Win:** Militanter Mummenschanz vs. Mick Foley, Awesome Kong, & Roman Reigns in [[Events/2026-06-16 - S07E11_Tanzt!DerKönigHatLaune\|S07E11_Tanzt!DerKönigHatLaune]] (2026-06-16)<br>**Loss:** Saint Rebel Radicalz vs. EC3, Killer Kelly, & Kevin Owens in [[Events/2026-06-16 - S07E11_Tanzt!DerKönigHatLaune\|S07E11_Tanzt!DerKönigHatLaune]] (2026-06-16)<br>**Win:** Roman Reigns vs. Jay White in [[Events/2026-05-15 - S07E10_Night of Champions\|S07E10_Night of Champions]] (2026-05-15)<br> | **Nemesis:** [[Wrestler/Hiroshi Tanahashi\|Hiroshi Tanahashi]]<br>**Partner:** [[Wrestler/Seth Rollins\|Seth Rollins]]<br>**Best Match:** 107% vs. Jay White vs. Tommaso Ciampa vs. Roman Reigns |
+| <img src="/img/charts/roman-reigns_stats.png" width="200"> | **✅❌✅❌❌**<br>**Loss:** Choke Slam World Championship: Roman Reigns vs. Steve Austin (c) in [[Events/2026-06-23 - S07E12_ChokeSlamMania VII\|S07E12_ChokeSlamMania VII]] (2026-06-23)<br>**Loss:** Brock Lesnar vs. Wardlow vs. Roman Reigns in [[Events/2026-06-23 - S07E12_ChokeSlamMania VII\|S07E12_ChokeSlamMania VII]] (2026-06-23)<br>**Win:** Militanter Mummenschanz vs. Mick Foley, Awesome Kong, & Roman Reigns in [[Events/2026-06-16 - S07E11_Tanzt!DerKönigHatLaune\|S07E11_Tanzt!DerKönigHatLaune]] (2026-06-16)<br>**Loss:** Saint Rebel Radicalz vs. EC3, Killer Kelly, & Kevin Owens in [[Events/2026-06-16 - S07E11_Tanzt!DerKönigHatLaune\|S07E11_Tanzt!DerKönigHatLaune]] (2026-06-16)<br>**Win:** Roman Reigns vs. Jay White in [[Events/2026-05-15 - S07E10_Night of Champions\|S07E10_Night of Champions]] (2026-05-15)<br> | **Nemesis:** [[Wrestler/Hiroshi Tanahashi\|Hiroshi Tanahashi]]<br>**Partner:** [[Wrestler/Tetsuya Naito\|Tetsuya Naito]]<br>**Best Match:** 107% vs. Jay White vs. Tommaso Ciampa vs. Roman Reigns |
 
 ## Häufigste Gegner
-- [[Wrestler/Hiroshi Tanahashi\|Hiroshi Tanahashi]] (9x)
+- [[Wrestler/Hiroshi Tanahashi\|Hiroshi Tanahashi]] (10x)
+- [[Wrestler/Laredo Kid\|Laredo Kid]] (9x)
 - [[Wrestler/Daniel Bryan\|Daniel Bryan]] (7x)
-- [[Wrestler/Laredo Kid\|Laredo Kid]] (7x)
+- [[Wrestler/AJ Styles\|AJ Styles]] (6x)
 - [[Wrestler/Steve Austin\|Steve Austin]] (6x)
-- [[Wrestler/Gunther\|Gunther]] (5x)
 
 ## Häufigste Partner
-- [[Wrestler/Seth Rollins\|Seth Rollins]] (8x)
-- [[Wrestler/Kensuke Sasaki\|Kensuke Sasaki]] (8x)
-- [[Wrestler/Jon Moxley\|Jon Moxley]] (6x)
-- [[Wrestler/Triple H\|Triple H]] (6x)
-- [[Wrestler/Laredo Kid\|Laredo Kid]] (6x)
+- [[Wrestler/Tetsuya Naito\|Tetsuya Naito]] (11x)
+- [[Wrestler/Triple H\|Triple H]] (10x)
+- [[Wrestler/Seth Rollins\|Seth Rollins]] (9x)
+- [[Wrestler/Laredo Kid\|Laredo Kid]] (9x)
+- [[Wrestler/Kensuke Sasaki\|Kensuke Sasaki]] (9x)
 
 ## Top Matches
 - 107%: [[Wrestler/Jay White\|Jay White]] vs. [[Wrestler/Tommaso Ciampa\|Tommaso Ciampa]] vs. [[Wrestler/Roman Reigns\|Roman Reigns]] in [[Events/2025-10-27 - S07E05_Threeway Fiasko\|S07E05_Threeway Fiasko]] (2025-10-27)

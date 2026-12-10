@@ -35,11 +35,11 @@ avg_rating: 96.25
 | <img src="/img/charts/nick-jackson_stats.png" width="200"> | **⚪️✅✅✅**<br>**Win:** Choke Slam Tag Team Championship: Sweet 'n Sour Elite vs. The Young Bucks (c) in [[Events/2026-10-26 - S08E03_Tribute to the Bastard\|S08E03_Tribute to the Bastard]] (2026-10-26)<br>**Win:** Sweet 'n Sour Elite vs. The Young Bucks in [[Events/2026-10-26 - S08E03_Tribute to the Bastard\|S08E03_Tribute to the Bastard]] (2026-10-26)<br>**Win:** Choke Slam Tag Team Championship - Gauntlet Rumble in [[Events/2026-09-14 - S08E02_All In\|S08E02_All In]] (2026-09-14)<br>**Draw:** Exhibition 3 - Backstage Brawl in [[Events/2022-11-07 - S04E12_ChokeSlamMania IV - Day 1\|S04E12_ChokeSlamMania IV - Day 1]] (2022-11-07)<br> | **Nemesis:** [[Wrestler/Cesaro\|Cesaro]]<br>**Partner:** [[Wrestler/Matt Jackson\|Matt Jackson]]<br>**Best Match:** 100% vs. Choke Slam Tag Team Championship - Gauntlet Rumble |
 
 ## Häufigste Gegner
-- [[Wrestler/Cesaro\|Cesaro]] (2x)
+- [[Wrestler/Cesaro\|Cesaro]] (3x)
+- [[Wrestler/Matt Jackson\|Matt Jackson]] (2x)
 - [[Wrestler/CM Punk\|CM Punk]] (1x)
 - [[Wrestler/Ace Steel\|Ace Steel]] (1x)
 - [[Wrestler/Kenny Omega\|Kenny Omega]] (1x)
-- [[Wrestler/Matt Jackson\|Matt Jackson]] (1x)
 
 ## Häufigste Partner
 - [[Wrestler/Matt Jackson\|Matt Jackson]] (2x)

@@ -5,12 +5,12 @@ title: The Blade
 tags:
 - wrestler
 img: https://github.com/CptSpaulding1980/choke-slam-wrestling/releases/download/images/The_Blade.png
-matches: 13
+matches: 15
 wins: 3
-losses: 8
+losses: 10
 draws: 2
-win_percent: 23.1
-avg_rating: 81.23
+win_percent: 20.0
+avg_rating: 82.47
 ---
 
 # The Blade
@@ -20,12 +20,12 @@ avg_rating: 81.23
 ## Karriere-Statistiken
 | Matches | Siege | Niederlagen | Draws | Win % | Ø Rating |
 |---|---|---|---|---|---|
-| 13 | 3 | 8 | 2 | 23.1% | 81.23 |
+| 15 | 3 | 10 | 2 | 20.0% | 82.47 |
 
 ### Advanced Stats
 | Record | Form | Facts |
 |:---:|---|---|
-| <img src="/img/charts/the-blade_stats.png" width="200"> | **✅❌❌❌❌**<br>**Loss:** Christian Cage, The Blade, & The Butcher vs. Big Van Vader, Madison Rayne, & Triple H in [[Events/2023-12-15 - S05E11_Tournament Nonstop Action\|S05E11_Tournament Nonstop Action]] (2023-12-15)<br>**Loss:** Dan Koloff HC Tournament: The Blade vs. Kane vs. Jeff Cobb in [[Events/2021-06-30 - S03E12_ChokeSlamMania III - Andre has a posse - Day 1\|S03E12_ChokeSlamMania III - Andre has a posse - Day 1]] (2021-06-30)<br>**Loss:** Joey Janela & The Blade vs. Owen Hart & The Butcher in [[Events/2021-06-15 - S03E11_Sûper Canada!\|S03E11_Sûper Canada!]] (2021-06-15)<br>**Loss:** Owen Hart & Hiromu Takahashi vs. Sweet 'n Sour Elite in [[Events/2021-06-15 - S03E11_Sûper Canada!\|S03E11_Sûper Canada!]] (2021-06-15)<br>**Win:** Jim Neidhart & Joey Janela vs. Johnny Mundo & The Blade in [[Events/2021-06-15 - S03E11_Sûper Canada!\|S03E11_Sûper Canada!]] (2021-06-15)<br> | **Nemesis:** [[Wrestler/Texano Jr.\|Texano Jr.]]<br>**Partner:** [[Wrestler/The Butcher\|The Butcher]]<br>**Best Match:** 98% vs. Sweet 'n Sour Elite vs. Daga , Texano Jr. & Rey Escorpión |
+| <img src="/img/charts/the-blade_stats.png" width="200"> | **❌❌❌❌❌**<br>**Loss:** Christian Cage, The Blade, & The Butcher vs. Big Van Vader, Madison Rayne, & Triple H in [[Events/2023-12-15 - S05E11_Tournament Nonstop Action\|S05E11_Tournament Nonstop Action]] (2023-12-15)<br>**Loss:** The Greatest Royal Rumble in [[Events/2021-10-17 - S04E03_Saudi Arabia\|S04E03_Saudi Arabia]] (2021-10-17)<br>**Loss:** Dan Koloff HC Tournament: The Blade vs. Kane vs. Jeff Cobb in [[Events/2021-06-30 - S03E12_ChokeSlamMania III - Andre has a posse - Day 1\|S03E12_ChokeSlamMania III - Andre has a posse - Day 1]] (2021-06-30)<br>**Loss:** Joey Janela & The Blade vs. Owen Hart & The Butcher in [[Events/2021-06-15 - S03E11_Sûper Canada!\|S03E11_Sûper Canada!]] (2021-06-15)<br>**Loss:** Owen Hart & Hiromu Takahashi vs. Sweet 'n Sour Elite in [[Events/2021-06-15 - S03E11_Sûper Canada!\|S03E11_Sûper Canada!]] (2021-06-15)<br> | **Nemesis:** [[Wrestler/Texano Jr.\|Texano Jr.]]<br>**Partner:** [[Wrestler/The Butcher\|The Butcher]]<br>**Best Match:** 98% vs. Sweet 'n Sour Elite vs. Daga , Texano Jr. & Rey Escorpión |
 
 ## Häufigste Gegner
 - [[Wrestler/Texano Jr.\|Texano Jr.]] (2x)
@@ -35,11 +35,11 @@ avg_rating: 81.23
 - [[Wrestler/Lex Luger\|Lex Luger]] (2x)
 
 ## Häufigste Partner
-- [[Wrestler/The Butcher\|The Butcher]] (7x)
-- [[Wrestler/Ivelisse\|Ivelisse]] (4x)
-- [[Wrestler/Tetsuya Naito\|Tetsuya Naito]] (3x)
-- [[Wrestler/Christian\|Christian]] (1x)
-- [[Wrestler/Johnny Mundo\|Johnny Mundo]] (1x)
+- [[Wrestler/The Butcher\|The Butcher]] (9x)
+- [[Wrestler/Ivelisse\|Ivelisse]] (5x)
+- [[Wrestler/Tetsuya Naito\|Tetsuya Naito]] (4x)
+- [[Wrestler/Joey Janela\|Joey Janela]] (4x)
+- [[Wrestler/Johnny Mundo\|Johnny Mundo]] (3x)
 
 ## Top Matches
 - 98%: [[Teams/Sweet 'n Sour Elite\|Sweet 'n Sour Elite]] vs. [[Wrestler/Daga\|Daga]] , [[Wrestler/Texano\|Texano]] Jr. & [[Wrestler/Rey Escorpión\|Rey Escorpión]] in [[Events/2021-04-15 - S03E08_BYOC Fiesta Mexicana\|S03E08_BYOC Fiesta Mexicana]] (2021-04-15)

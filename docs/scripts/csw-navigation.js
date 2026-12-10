@@ -109,3 +109,101 @@
   for (const el of items) { el.setAttribute('data-reveal', ''); observer.observe(el); }
   document.documentElement.classList.add('motion-ready');
 })();
+
+// Videos page: YouTube-style player dialog, relative dates, "Als Nächstes".
+(() => {
+  const cards = [...document.querySelectorAll('.yt-card')];
+  if (!cards.length) return;
+  const rtf = 'Intl' in window && Intl.RelativeTimeFormat ? new Intl.RelativeTimeFormat('de', { numeric: 'auto' }) : null;
+  const relative = iso => {
+    const days = Math.round((Date.now() - new Date(`${iso}T12:00:00`).getTime()) / 86400000);
+    if (!rtf || Number.isNaN(days)) return null;
+    const steps = [[365, 'year'], [30, 'month'], [7, 'week'], [1, 'day']];
+    for (const [size, unit] of steps) if (Math.abs(days) >= size) return rtf.format(-Math.round(days / size), unit);
+    return 'heute';
+  };
+  for (const time of document.querySelectorAll('time[data-relative]')) {
+    const text = relative(time.getAttribute('datetime'));
+    if (text) { time.title = time.textContent; time.textContent = text; }
+  }
+
+  const info = card => ({
+    source: (card.querySelector('video source') || card.querySelector('video')).getAttribute('src'),
+    poster: card.querySelector('video').getAttribute('poster'),
+    title: card.querySelector('.title')?.textContent.trim() || 'Video',
+    sub: card.querySelector('.yt-sub')?.textContent.replace(/\s+/g, ' ').trim() || '',
+    subParts: [...(card.querySelector('.yt-sub')?.children || [])].map(node => node.textContent.trim()).filter(Boolean),
+    href: card.querySelector('.yt-event-link')?.getAttribute('href') || '',
+  });
+
+  const dialog = document.createElement('dialog');
+  dialog.className = 'yt-modal';
+  dialog.setAttribute('aria-label', 'Videoplayer');
+  dialog.innerHTML = '<div class="yt-modal-inner"><div class="yt-modal-main">'
+    + '<video class="yt-modal-video" controls playsinline preload="auto"></video>'
+    + '<h2 class="yt-modal-title"></h2><p class="yt-modal-sub"></p>'
+    + '<div class="yt-modal-actions"><a class="yt-btn yt-modal-event">Zur Event-Seite</a>'
+    + '<a class="yt-btn yt-modal-download" download>Download MP4</a></div></div>'
+    + '<aside class="yt-modal-next"><p class="eyebrow">Als Nächstes</p><ol></ol></aside>'
+    + '<button class="yt-modal-close" type="button" aria-label="Player schließen">✕</button></div>';
+  document.body.appendChild(dialog);
+  const player = dialog.querySelector('video');
+  const list = dialog.querySelector('ol');
+
+  function open(card) {
+    const data = info(card);
+    player.poster = data.poster;
+    player.src = data.source;
+    dialog.querySelector('.yt-modal-title').textContent = data.title;
+    dialog.querySelector('.yt-modal-sub').textContent = data.subParts.join(' · ');
+    const event = dialog.querySelector('.yt-modal-event');
+    event.hidden = !data.href;
+    event.href = data.href || '#';
+    dialog.querySelector('.yt-modal-download').href = data.source;
+    const visible = cards.filter(other => !other.hidden && other !== card);
+    const start = visible.findIndex(other => cards.indexOf(other) > cards.indexOf(card));
+    const next = [...visible.slice(start < 0 ? 0 : start), ...visible.slice(0, start < 0 ? 0 : start)].slice(0, 8);
+    list.innerHTML = '';
+    for (const other of next) {
+      const item = info(other);
+      const li = document.createElement('li');
+      const button = document.createElement('button');
+      button.type = 'button';
+      button.className = 'yt-next-item';
+      button.innerHTML = '<img alt="" loading="lazy"><span><strong></strong><small></small></span>';
+      button.querySelector('img').src = item.poster;
+      button.querySelector('strong').textContent = item.title;
+      button.querySelector('small').textContent = item.subParts.join(' · ');
+      button.addEventListener('click', () => open(other));
+      li.appendChild(button);
+      list.appendChild(li);
+    }
+    if (!dialog.open) dialog.showModal();
+    dialog.querySelector('.yt-modal-inner').scrollTop = 0;
+    player.play().catch(() => {});
+  }
+  dialog.addEventListener('close', () => { player.pause(); player.removeAttribute('src'); player.load(); });
+  dialog.addEventListener('click', event => { if (event.target === dialog) dialog.close(); });
+  dialog.querySelector('.yt-modal-close').addEventListener('click', () => dialog.close());
+
+  for (const card of cards) {
+    const overlay = card.querySelector('.yt-thumb-overlay');
+    const video = card.querySelector('video');
+    video.removeAttribute('controls');
+    video.setAttribute('tabindex', '-1');
+    if (overlay) {
+      overlay.hidden = false;
+      overlay.addEventListener('click', () => open(card));
+    }
+  }
+  for (const trigger of document.querySelectorAll('[data-play-index]')) {
+    trigger.hidden = false;
+    trigger.addEventListener('click', event => {
+      const card = cards.find(node => node.dataset.index === trigger.dataset.playIndex);
+      if (!card) return;
+      event.preventDefault();
+      open(card);
+    });
+  }
+  document.documentElement.classList.add('yt-ready');
+})();

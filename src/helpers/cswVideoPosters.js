@@ -17,7 +17,13 @@ function loadEvents(directory = path.join(__dirname, '../site/notes/Events')) {
       source: video.getAttribute('src') || video.querySelector('source')?.getAttribute('src'),
       poster: isPoster(video.getAttribute('poster')) ? video.getAttribute('poster') : poster,
     }));
-    return { href: eventPath(data.permalink), title: String(data.title || path.basename(file, '.md')), date: String(data.date || ''), poster, videos };
+    // Facts for the Videos page spotlight; the last match row is the main event.
+    const rows = content.split(/^## Matches\s*$/m)[1]?.split(/^## /m)[0].split('\n').filter(line => /^\|\s*\d+\s*\|/.test(line)) || [];
+    const mainEvent = rows.length ? (rows[rows.length - 1].split('|')[3] || '').replace(/\[\[[^\]|]*\\?\|([^\]]*)\]\]/g, '$1').replace(/\[\[([^\]]*)\]\]/g, '$1').trim() : '';
+    return {
+      href: eventPath(data.permalink), title: String(data.title || path.basename(file, '.md')), date: String(data.date || ''), poster, videos,
+      venue: String(data.venue || ''), location: String(data.location || ''), matches: rows.length, mainEvent,
+    };
   });
 }
 

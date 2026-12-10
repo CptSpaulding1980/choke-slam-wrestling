@@ -11,7 +11,7 @@ const sections = [
   ['titles', 'championships', 'Titel', 'CSW_Championships_Banner.png'],
   ['teams', 'teams', 'Teams', 'CSW_Teams_Banner.png'],
   ['stats', 'statistiken', 'Statistiken', 'CSW_Header_Banner.png'],
-  ['highlights', 'highlights', 'Highlights', 'CSW_Highlights_Banner.png'],
+  ['highlights', 'highlights', 'Videos', 'CSW_Highlights_Banner.png'],
   ['s08', 's08', 'Season 8', 'CSW_Header_Banner.png'],
 ].map(([key, path, label, banner]) => ({ key, path, label, banner: images + banner, href: `${base}/${path ? path + '/' : ''}` }));
 
@@ -22,6 +22,7 @@ function sectionFor(url = '/') {
 
 // Presentation-only enhancement: generated notes and historical results stay intact.
 function displayTitle(title, url = '') {
+  if (/^\/highlights\/$/.test(url)) return 'Videos und Highlights';
   return url.includes('/teams/') && title === 'Saint Rebel Radicalz' ? 'Special Response Rangers' : title;
 }
 
@@ -98,6 +99,7 @@ function enhanceContent(content, url = '') {
     }
   }
   if (/^\/wrestler\/[^/]+\/$/.test(url)) enhanceWrestlerProfile(root, url.split('/')[2]);
+  if (url.startsWith('/highlights/')) require('./cswVideoChannel').buildVideoChannel(root, require('./cswVideoPosters').loadEvents());
   for (const table of root.querySelectorAll('table')) {
     if (table.parentNode.classList?.contains('table-scroll')) continue;
     table.replaceWith(`<div class="table-scroll" role="region" aria-label="Datentabelle, horizontal scrollbar" tabindex="0">${table.outerHTML}</div>`);

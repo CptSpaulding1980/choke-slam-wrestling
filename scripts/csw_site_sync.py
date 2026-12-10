@@ -51,7 +51,7 @@ TEAM_CONFIG = {
         "manager": "Pascal LePas",
         "manager_slug": "pascal-le-pas",
         "manager_image": "Pascal_LePas.png",
-        "logo": "/choke-slam-wrestling/img/teams/special-response-rangers-20261210.png",
+        "logo": "/choke-slam-wrestling/img/teams/special-response-rangers-20261210-v2.png",
         "legacy_logo": "ChokeSlam_SRR.png",
         "audio": "Saint_Rebel_Radicalz.mp3",
         "slug": "saint-rebel-radicalz",

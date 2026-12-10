@@ -504,7 +504,7 @@ def update_season_eight_highlights(repo: Path) -> int:
         + "\n  </div>\n</section>\n"
         + HIGHLIGHTS_END
     )
-    path = repo / "src/site/notes/highlights.md"
+    path = repo / "src/site/notes/videos.md"
     text = path.read_text(encoding="utf-8")
     marker_pattern = re.compile(
         rf"{re.escape(HIGHLIGHTS_START)}.*?{re.escape(HIGHLIGHTS_END)}", re.DOTALL

@@ -20,7 +20,7 @@ SOURCE = re.compile(r'<(?:source|video)\b[^>]*\bsrc="(https?://[^"]+\.(?:mp4|web
 
 def video_sources(repo: Path):
     notes = repo / "src/site/notes"
-    files = [notes / "highlights.md", *sorted((notes / "Events").glob("*.md"))]
+    files = [notes / "videos.md", *sorted((notes / "Events").glob("*.md"))]
     found = []
     for path in files:
         if path.exists():

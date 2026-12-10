@@ -13,7 +13,7 @@ const page = `<div class="hl-hero"><p>Full Events</p></div><div class="hl-filter
 </div></section>`;
 
 test('Videos lives at /videos/ and the old /highlights/ address redirects there', () => {
-  const note = matter(fs.readFileSync('src/site/notes/highlights.md', 'utf8'));
+  const note = matter(fs.readFileSync('src/site/notes/videos.md', 'utf8'));
   assert.equal(note.data.permalink, '/videos/');
   assert.equal(note.data.title, 'Videos');
   assert.equal(displayTitle(note.data.title, '/videos/'), 'Videos');
@@ -80,7 +80,7 @@ test('measured video lengths render like YouTube timestamps on the thumbnail', (
 });
 
 test('Genesis has one full event and the separately titled Yokozuna clip, even on reconciliation', () => {
-  const { content } = matter(fs.readFileSync('src/site/notes/highlights.md', 'utf8'));
+  const { content } = matter(fs.readFileSync('src/site/notes/videos.md', 'utf8'));
   for (const html of [content, '<div class="hl-filter"></div>']) {
     const root = parse(enhanceContent(html, '/videos/'));
     const genesis = root.querySelectorAll('.hl-card').filter(card =>

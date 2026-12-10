@@ -266,7 +266,7 @@ class GeneratedContentTests(unittest.TestCase):
         self.assertIn("World Championship", alice)
 
     def test_highlights_discovers_all_season_eight_event_videos(self):
-        highlights = self.repo / "src/site/notes/highlights.md"
+        highlights = self.repo / "src/site/notes/videos.md"
         highlights.write_text(
             "---\npermalink: /videos/\n---\n\n"
             '<div class="hl-filter"><button onclick="filter(\'all\')">All</button></div>\n'
@@ -292,7 +292,7 @@ class GeneratedContentTests(unittest.TestCase):
         self.assertIn("/events/2026-09-14-s08e02-all-in/", rendered)
 
     def test_season_eight_episodes_descend_numerically_without_reversing_parts(self):
-        highlights = self.repo / "src/site/notes/highlights.md"
+        highlights = self.repo / "src/site/notes/videos.md"
         prefix = '<div class="hl-filter"><button onclick="filter(\'all\')">All</button></div>\n'
         older = '<div class="hl-season" data-season="s07">Older seasons unchanged</div>\n'
         highlights.write_text(prefix + older, encoding="utf-8")
@@ -332,7 +332,7 @@ class GeneratedContentTests(unittest.TestCase):
         self.assertEqual(highlights.read_text(encoding="utf-8"), first)
 
     def test_explicit_clip_title_and_role_do_not_turn_one_full_event_into_two_parts(self):
-        highlights = self.repo / "src/site/notes/highlights.md"
+        highlights = self.repo / "src/site/notes/videos.md"
         highlights.write_text(site_sync.HIGHLIGHTS_START + '\n' + site_sync.HIGHLIGHTS_END
                               + '\n<button onclick="filter(\'s08\')">Season 8</button>')
         (self.repo / "src/site/notes/Events/fixture.md").write_text(
@@ -451,7 +451,7 @@ class GeneratedContentTests(unittest.TestCase):
         self._index_with_events(names)
         notes = self.repo / "src/site/notes"
         (notes / "Events/2025-12-01 - Kept.md").write_text("---\npermalink: /events/kept/\n---\n", encoding="utf-8")
-        (notes / "highlights.md").write_text('<a href="/choke-slam-wrestling/events/kept/">x</a>', encoding="utf-8")
+        (notes / "videos.md").write_text('<a href="/choke-slam-wrestling/events/kept/">x</a>', encoding="utf-8")
         self.assertEqual(site_sync.prune_orphan_notes(self.repo), [])
         for day in range(1, 5):
             (notes / f"Events/2025-11-0{day} - Stale.md").write_text("---\n---\n", encoding="utf-8")

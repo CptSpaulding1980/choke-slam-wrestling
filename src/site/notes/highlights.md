@@ -84,7 +84,7 @@ title: Videos
     </div>
     <div class="hl-card" data-type="full" data-season="s07">
       <video controls poster="https://github.com/CptSpaulding1980/choke-slam-wrestling/releases/download/images/ChokeSlam.png" preload="metadata">
-        <source src="https://github.com/CptSpaulding1980/choke-slam-wrestling/releases/download/video/S07E11_606589152dae81a4eb19_66cae071c05f41f0_full_event.mp4" type="video/mp4">
+        <source src="https://github.com/CptSpaulding1980/choke-slam-wrestling/releases/download/video/S07E11_b9ab19667e5c8b1ef043_58d4c128546829eb_full_event.mp4" type="video/mp4">
       </video>
       <div class="info">
         <div class="title">S07E11_Tanzt!DerKönigHatLaune</div>

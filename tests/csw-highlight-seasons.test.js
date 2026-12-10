@@ -11,7 +11,7 @@ test('classification ignores date and stale attributes, and refuses conflicting 
 });
 
 const card = (source, title = 'Clip', meta = '2023-05-19') => `<div class="hl-card" data-type="clip" data-season="s05"><video controls poster="logo.png"><source src="${source}"></video><div class="info"><div class="title">${title}</div><div class="meta">${meta}</div></div></div>`;
-const render = cards => parse(enhanceContent(`<div class="hl-filter"><button class="active" onclick="filter('all')">All</button><button onclick="filter('s05')">Season 5</button></div><div class="hl-season" data-season="s05"><h2>Season 5</h2><div class="hl-grid">${cards}</div></div>`, '/highlights/'));
+const render = cards => parse(enhanceContent(`<div class="hl-filter"><button class="active" onclick="filter('all')">All</button><button onclick="filter('s05')">Season 5</button></div><div class="hl-season" data-season="s05"><h2>Season 5</h2><div class="hl-grid">${cards}</div></div>`, '/videos/'));
 
 test('unknown dated clip is never Season 5 and has consistent cross-season group, badge and filter', () => {
   const root = render(card('misc_2023-05-19_unknown.mp4'));

@@ -41,7 +41,7 @@ def main():
              'championships/choke-slam-world-championship/', 'teams/',
              'teams/militanter-mummenschanz/', 'teams/saint-rebel-radicalz/',
              'teams/sweet-n-sour-elite/', 'statistiken/',
-             'statistiken/globale-statistiken/', 'highlights/', 's08/']
+             'statistiken/globale-statistiken/', 'videos/', 's08/']
     results = []
     failures = []
     errors = []
@@ -83,7 +83,7 @@ def main():
                     failures.append({'layout': data})
                 if len(data['headings']) != 1 or len(data['current']) != 1:
                     failures.append({'headings/navigation': data})
-                if data['bannerHeight'] != (220 if path == 'highlights/' else 200):
+                if data['bannerHeight'] != (220 if path == 'videos/' else 200):
                     failures.append({'banner-height': data})
                 if data['tables'] != data['wrappedTables']:
                     failures.append({'table-regions': data})
@@ -120,7 +120,7 @@ def main():
                 if path == 'teams/saint-rebel-radicalz/':
                     assert data['headings'] == ['Special Response Rangers']
                     assert page.locator('.team-member-card').count() == 5
-                if path == 'highlights/':
+                if path == 'videos/':
                     season_filter = page.locator('.hl-filter [data-filter="s08"]')
                     season_filter.click()
                     assert season_filter.get_attribute('aria-pressed') == 'true'

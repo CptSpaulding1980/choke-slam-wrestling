@@ -11,9 +11,12 @@ const sections = [
   ['titles', 'championships', 'Titel', 'CSW_Championships_Banner.png'],
   ['teams', 'teams', 'Teams', 'CSW_Teams_Banner.png'],
   ['stats', 'statistiken', 'Statistiken', 'CSW_Header_Banner.png'],
-  ['highlights', 'highlights', 'Videos', 'CSW_Highlights_Banner.png'],
+  ['highlights', 'videos', 'Videos', 'CSW_Highlights_Banner.png'],
   ['s08', 's08', 'Season 8', 'CSW_Header_Banner.png'],
 ].map(([key, path, label, banner]) => ({ key, path, label, banner: images + banner, href: `${base}/${path ? path + '/' : ''}` }));
+
+// The Videos page moved from /highlights/ to /videos/; accept both for old callers.
+const isVideosPage = url => /^\/(videos|highlights)\//.test(url);
 
 function sectionFor(url = '/') {
   const path = url.replace(base, '').replace(/^\//, '').split('/')[0];
@@ -53,7 +56,7 @@ function enhanceContent(content, url = '') {
     ? (content || '').replace(/(^|\n)## Matches(?=\n|$)/g, '$1<h2 id="matches">Matches</h2>')
     : content || '';
   const root = parse(html);
-  if (url.startsWith('/highlights/')) require('./cswVideoPosters').enhanceHighlights(root);
+  if (isVideosPage(url)) require('./cswVideoPosters').enhanceHighlights(root);
   // Only the known decorative duplicate, never posters/portraits/content images.
   for (const image of root.querySelectorAll('.hl-hero img')) {
     if ((image.getAttribute('src') || '').endsWith('CSW_Highlights_Banner.png')) image.remove();
@@ -120,7 +123,7 @@ function enhanceContent(content, url = '') {
   }
   if (/^\/wrestler\/[^/]+\/$/.test(url)) enhanceWrestlerProfile(root, url.split('/')[2]);
   if (url === '/wrestler/') require('./cswRoster').enhanceRosterIndex(root);
-  if (url.startsWith('/highlights/')) require('./cswVideoChannel').buildVideoChannel(root, require('./cswVideoPosters').loadEvents());
+  if (isVideosPage(url)) require('./cswVideoChannel').buildVideoChannel(root, require('./cswVideoPosters').loadEvents());
   for (const table of root.querySelectorAll('table')) {
     if (table.parentNode.classList?.contains('table-scroll')) continue;
     table.replaceWith(`<div class="table-scroll" role="region" aria-label="Datentabelle, horizontal scrollbar" tabindex="0">${table.outerHTML}</div>`);

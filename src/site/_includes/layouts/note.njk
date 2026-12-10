@@ -10,7 +10,7 @@ permalink: "notes/{{ page.fileSlug | slugify }}/"
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="theme-color" content="#101113">
-  <title>{% if isHome %}Choke Slam Wrestling – Die Liga{% elif page.url == '/highlights/' %}{{ displayTitle }}{% else %}{{ displayTitle }} – Choke Slam Wrestling{% endif %}</title>{% if page.url == '/highlights/' %}
+  <title>{% if isHome %}Choke Slam Wrestling – Die Liga{% elif page.url == '/videos/' %}{{ displayTitle }}{% else %}{{ displayTitle }} – Choke Slam Wrestling{% endif %}</title>{% if page.url == '/highlights/' %}
   <link rel="canonical" href="{{ section.href }}">{% endif %}
   <link href="{{ 'styles/custom-style.css' | cswAsset }}" rel="stylesheet">
   {% for imp in dynamics.common.head %}{% include imp %}{% endfor %}

@@ -23,7 +23,7 @@ test('multipart resolution respects exact event links and selects source-specifi
 });
 
 test('Highlights always includes every unique event video, especially S08E03, with official event date and poster', () => {
-  const root = parse(enhanceContent('<div class="hl-season" data-season="s08"><div class="hl-grid"></div></div>', '/highlights/'));
+  const root = parse(enhanceContent('<div class="hl-season" data-season="s08"><div class="hl-grid"></div></div>', '/videos/'));
   const sources = root.querySelectorAll('video source').map(source => source.getAttribute('src'));
   const events = loadEvents();
   const expected = [...new Set(events.flatMap(event => event.videos.map(video => video.source)))];
@@ -44,12 +44,12 @@ test('Highlights always includes every unique event video, especially S08E03, wi
   assert(!video.parentNode.text.includes('2026-10-03'));
   assert.equal(video.parentNode.querySelector('a').getAttribute('href'), '/choke-slam-wrestling/events/2026-10-26-s08e03-tribute-to-the-bastard/');
   const input = root.toString();
-  assert.equal(enhanceContent(input, '/highlights/'), input);
+  assert.equal(enhanceContent(input, '/videos/'), input);
 });
 
 test('Highlights build resolver uses restored exact-event posters and keeps absent posters as logo fallback', () => {
   const input = '<div class="hl-card"><video controls poster="logo.png"><source src="clip.mp4"></video><a href="/choke-slam-wrestling/events/2026-07-31-s08e01-genesis/">Event</a></div><div class="hl-card"><video controls poster="logo.png"><source src="unknown.mp4"></video><a href="/events/unknown/">Event</a></div>';
-  const root = parse(enhanceContent(input, '/highlights/'));
+  const root = parse(enhanceContent(input, '/videos/'));
   assert.match(root.querySelector('video').getAttribute('poster'), /S08E01_Genesis_poster.png$/);
   assert.match(root.querySelectorAll('video')[1].getAttribute('poster'), /ChokeSlam.png$/);
   assert.equal(root.querySelector('source').getAttribute('src'), 'clip.mp4');

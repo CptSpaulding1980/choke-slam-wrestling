@@ -12,7 +12,7 @@ test('section/banner and current navigation are server-resolved, including desce
   }
   assert.equal(sectionFor('/home/').key, 'home');
   assert.equal(sectionFor('/').key, 'home');
-  assert.match(sectionFor('/highlights/').banner, /CSW_Highlights_Banner.png$/);
+  assert.match(sectionFor('/videos/').banner, /CSW_Highlights_Banner.png$/);
 });
 
 test('generated tables gain keyboard-scroll regions without destroying links/media/order', () => {

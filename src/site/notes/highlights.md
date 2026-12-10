@@ -1,5 +1,5 @@
 ---
-permalink: /highlights/
+permalink: /videos/
 title: Videos
 ---
 

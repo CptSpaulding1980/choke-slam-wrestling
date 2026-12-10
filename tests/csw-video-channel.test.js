@@ -12,18 +12,18 @@ const page = `<div class="hl-hero"><p>Full Events</p></div><div class="hl-filter
 <article class="hl-card" data-type="clip" data-season="s08"><video controls poster="g.png"><source src="S08E01_clip.mp4"></video><div class="info"><div class="title">S08E01_Genesis · Teil 1</div><div class="meta">2026-07-31 · Arena · 2h 14m</div><a href="/choke-slam-wrestling/events/2026-07-31-s08e01-genesis/">→ Event Page</a></div></article>
 </div></section>`;
 
-test('Videos keeps the direct Highlights permalink and the Videos alias redirects to it', () => {
+test('Videos lives at /videos/ and the old /highlights/ address redirects there', () => {
   const note = matter(fs.readFileSync('src/site/notes/highlights.md', 'utf8'));
-  assert.equal(note.data.permalink, '/highlights/');
+  assert.equal(note.data.permalink, '/videos/');
   assert.equal(note.data.title, 'Videos');
-  assert.equal(displayTitle(note.data.title, '/highlights/'), 'Videos');
-  assert.equal(sectionFor('/highlights/').href, '/choke-slam-wrestling/highlights/');
-  assert.equal(sectionFor('/highlights/').label, 'Videos');
-  const redirect = matter(fs.readFileSync('src/site/videos/index.njk', 'utf8'));
-  assert.equal(redirect.data.permalink, '/videos/');
+  assert.equal(displayTitle(note.data.title, '/videos/'), 'Videos');
+  assert.equal(sectionFor('/videos/').href, '/choke-slam-wrestling/videos/');
+  assert.equal(sectionFor('/videos/').label, 'Videos');
+  const redirect = matter(fs.readFileSync('src/site/redirects/highlights.njk', 'utf8'));
+  assert.equal(redirect.data.permalink, '/highlights/index.html');
   const root = parse(redirect.content);
-  assert.equal(root.querySelector('link[rel=canonical]').getAttribute('href'), '/choke-slam-wrestling/highlights/');
-  assert.equal(root.querySelector('meta[http-equiv=refresh]').getAttribute('content'), '0; url=/choke-slam-wrestling/highlights/');
+  assert.equal(root.querySelector('link[rel=canonical]').getAttribute('href'), '/choke-slam-wrestling/videos/');
+  assert.equal(root.querySelector('meta[http-equiv=refresh]').getAttribute('content'), '0; url=/choke-slam-wrestling/videos/');
 });
 
 test('notes preserve the breadcrumb just before the article, heading and date', () => {
@@ -41,7 +41,7 @@ test('notes preserve the breadcrumb just before the article, heading and date', 
 });
 
 test('Highlights page becomes a channel page without duplicating any video source', () => {
-  const output = enhanceContent(page, '/highlights/');
+  const output = enhanceContent(page, '/videos/');
   const root = parse(output);
   assert.ok(root.querySelector('.yt-channel'));
   assert.equal(root.querySelector('.hl-hero'), null);
@@ -63,7 +63,7 @@ test('Highlights page becomes a channel page without duplicating any video sourc
   assert.equal(clip.querySelector('.yt-part').text, 'Teil 1');
   assert.equal(root.querySelector('.hl-season h2').text, 'Season 8');
   assert.match(root.querySelector('.yt-count').text, /^\d+ Videos$/);
-  assert.equal(enhanceContent(output, '/highlights/'), output);
+  assert.equal(enhanceContent(output, '/videos/'), output);
 });
 
 test('measured video lengths render like YouTube timestamps on the thumbnail', () => {
@@ -73,7 +73,7 @@ test('measured video lengths render like YouTube timestamps on the thumbnail', (
   assert.equal(clock(20297.97), '5:38:18');
   const durations = require('../data/video_durations.json');
   const [source, seconds] = Object.entries(durations).find(([url]) => /full_event/.test(url));
-  const root = parse(enhanceContent(page.replace('S08E04_x_full_event.mp4', source), '/highlights/'));
+  const root = parse(enhanceContent(page.replace('S08E04_x_full_event.mp4', source), '/videos/'));
   const card = root.querySelector(`source[src="${source}"]`).closest('.hl-card');
   assert.equal(card.querySelector('.yt-badge').text, clock(seconds));
   assert.equal(card.getAttribute('data-duration'), clock(seconds));
@@ -82,7 +82,7 @@ test('measured video lengths render like YouTube timestamps on the thumbnail', (
 test('Genesis has one full event and the separately titled Yokozuna clip, even on reconciliation', () => {
   const { content } = matter(fs.readFileSync('src/site/notes/highlights.md', 'utf8'));
   for (const html of [content, '<div class="hl-filter"></div>']) {
-    const root = parse(enhanceContent(html, '/highlights/'));
+    const root = parse(enhanceContent(html, '/videos/'));
     const genesis = root.querySelectorAll('.hl-card').filter(card =>
       card.querySelector('a[href]')?.getAttribute('href').endsWith('/2026-07-31-s08e01-genesis/'));
     assert.equal(genesis.length, 2);

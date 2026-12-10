@@ -268,7 +268,7 @@ class GeneratedContentTests(unittest.TestCase):
     def test_highlights_discovers_all_season_eight_event_videos(self):
         highlights = self.repo / "src/site/notes/highlights.md"
         highlights.write_text(
-            "---\npermalink: /highlights/\n---\n\n"
+            "---\npermalink: /videos/\n---\n\n"
             '<div class="hl-filter"><button onclick="filter(\'all\')">All</button></div>\n'
             '<div class="hl-season" data-season="s07"></div>\n',
             encoding="utf-8",

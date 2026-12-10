@@ -38,5 +38,5 @@ test('all event players, including bare players, receive the compact preview con
   }
   assert(!root.querySelector('.event-poster').classList.contains('event-video-preview'));
   assert.equal(enhanceContent(output, '/events/example/'), output);
-  assert.equal(parse(enhanceContent(input, '/highlights/')).querySelectorAll('.event-video-preview').length, 0);
+  assert.equal(parse(enhanceContent(input, '/videos/')).querySelectorAll('.event-video-preview').length, 0);
 });

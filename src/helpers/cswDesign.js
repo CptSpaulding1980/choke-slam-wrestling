@@ -231,4 +231,19 @@ function headerFor(url = '/', { headerImage, headerPosition } = {}) {
   return { image: valid ? `${base}${relative}` : fallback, position };
 }
 
-module.exports = { base, sections, sectionFor, headerFor, enhanceContent, displayTitle };
+// Versioned asset URLs: the query changes whenever the file content does, so
+// browsers and the Pages CDN never combine new HTML with a stale stylesheet.
+const assetVersions = new Map();
+function assetUrl(asset) {
+  const relative = String(asset).replace(/^\/+/, '');
+  if (!assetVersions.has(relative)) {
+    const candidates = [path.join(__dirname, '../site', relative), path.join(__dirname, '../../docs', relative)];
+    const file = candidates.find(candidate => fs.existsSync(candidate));
+    const hash = file ? require('node:crypto').createHash('sha256').update(fs.readFileSync(file)).digest('hex').slice(0, 10) : '';
+    assetVersions.set(relative, hash);
+  }
+  const hash = assetVersions.get(relative);
+  return `${base}/${relative}${hash ? `?v=${hash}` : ''}`;
+}
+
+module.exports = { assetUrl, base, sections, sectionFor, headerFor, enhanceContent, displayTitle };

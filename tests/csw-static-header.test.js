@@ -10,6 +10,7 @@ test('all independent HTML families use the shared shell and scoped content styl
   const env = new nunjucks.Environment(new nunjucks.FileSystemLoader('src/site/_includes'));
   env.addFilter('cswSection', design.sectionFor);
   env.addFilter('cswHeader', design.headerFor);
+  env.addFilter('cswAsset', design.assetUrl);
   for (const [file, url] of [
     ['s08/draft/index.njk', '/s08/draft/'],
     ['wrestling_map_northamerica.njk', '/wrestling_map_northamerica.html'],
@@ -23,8 +24,8 @@ test('all independent HTML families use the shared shell and scoped content styl
     assert(root.querySelector('.csw-masthead .brand-logo'), file);
     assert(root.querySelector('main#main-content'), file);
     assert.equal(root.querySelectorAll('.csw-navigation').length, 1, file);
-    assert(root.querySelector('script[src$="csw-navigation.js"]'), file);
-    assert(root.querySelector('link[href$="custom-style.css"]'), file);
+    assert(root.querySelector('script[src*="csw-navigation.js"]'), file);
+    assert(root.querySelector('link[href*="custom-style.css"]'), file);
     if (source.data.staticClass) {
       const css = fs.readFileSync(`src/site/styles/${source.data.staticClass}.scss`, 'utf8');
       assert(css.startsWith(`.${source.data.staticClass} {`));

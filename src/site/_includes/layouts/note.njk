@@ -11,7 +11,7 @@ permalink: "notes/{{ page.fileSlug | slugify }}/"
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="theme-color" content="#101113">
   <title>{% if isHome %}Choke Slam Wrestling – Die Liga{% else %}{{ displayTitle }} – Choke Slam Wrestling{% endif %}</title>
-  <link href="/choke-slam-wrestling/styles/custom-style.css" rel="stylesheet">
+  <link href="{{ 'styles/custom-style.css' | cswAsset }}" rel="stylesheet">
   {% for imp in dynamics.common.head %}{% include imp %}{% endfor %}
   {% for imp in dynamics.notes.head %}{% include imp %}{% endfor %}
 </head>

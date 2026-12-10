@@ -440,7 +440,7 @@ blockquote { margin: 1.5rem 0; border-left: 3px solid var(--csw-red); padding: .
 .yt-btn--primary:hover { background: #a91931; border-color: #a91931; box-shadow: var(--glow-red); }
 
 /* Spotlight: newest video */
-.yt-feature { display: grid; grid-template-columns: minmax(0, 1.35fr) minmax(0, 1fr); gap: 28px; align-items: center; margin: 0 0 30px; padding-bottom: 30px; border-bottom: 1px solid var(--csw-border); animation: csw-fade-up .7s var(--ease-out) .3s both; }
+.yt-feature { display: grid; grid-template-columns: minmax(0, 520px) minmax(0, 1fr); gap: 28px; align-items: center; margin: 0 0 30px; padding-bottom: 30px; border-bottom: 1px solid var(--csw-border); animation: csw-fade-up .7s var(--ease-out) .3s both; }
 .yt-feature-thumb { position: relative; display: block; aspect-ratio: 16 / 9; overflow: hidden; border-radius: 16px; background: #000; box-shadow: 0 30px 60px -30px #000; }
 .yt-feature-thumb img { width: 100%; height: 100%; object-fit: contain; transition: transform .7s var(--ease-out), filter .4s; }
 .yt-feature-thumb::after { content: ''; position: absolute; inset: 0; background: linear-gradient(0deg, rgba(0, 0, 0, .55), transparent 45%); pointer-events: none; }

@@ -11,7 +11,7 @@ Dies ist die Übersicht aller teilnehmenden Teams:
     <span>Militanter Mummenschanz<br><small>Manager: Philipp Brunckovic</small></span>
   </a>
   <a href="https://cptspaulding1980.github.io/choke-slam-wrestling/teams/saint-rebel-radicalz" class="champ-card">
-    <img src="/choke-slam-wrestling/img/teams/special-response-rangers-20261016.jpg" alt="Saint Rebel Radicalz">
+    <img src="/choke-slam-wrestling/img/teams/special-response-rangers-20261210.png" alt="Saint Rebel Radicalz">
     <span>Saint Rebel Radicalz</span>
   </a>
   <a href="https://cptspaulding1980.github.io/choke-slam-wrestling/teams/sweet-n-sour-elite" class="champ-card">

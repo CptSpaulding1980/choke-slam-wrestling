@@ -4,7 +4,7 @@ const { parse } = require('node-html-parser');
 const fs = require('node:fs');
 const matter = require('gray-matter');
 const nunjucks = require('nunjucks');
-const { enhanceContent, displayTitle, sections, sectionFor, headerFor, assetUrl } = require('../src/helpers/cswDesign');
+const { enhanceContent, displayTitle, sections, sectionFor, headerFor, assetUrl, crumbs } = require('../src/helpers/cswDesign');
 
 const page = `<div class="hl-hero"><p>Full Events</p></div><div class="hl-filter"><button class="active" onclick="filter('all')">All</button><button onclick="filter('full')">Full Events</button></div>
 <section class="hl-season" data-season="s08"><h2>Season 8 — Videos</h2><div class="hl-grid">
@@ -28,11 +28,12 @@ test('Videos keeps the direct Highlights permalink and the Videos alias redirect
 
 test('notes preserve the breadcrumb just before the article, heading and date', () => {
   const env = new nunjucks.Environment(new nunjucks.FileSystemLoader('src/site/_includes'));
-  Object.entries({cswSection: sectionFor, cswTitle: displayTitle, cswHeader: headerFor, cswAsset: assetUrl,
+  Object.entries({cswSection: sectionFor, cswCrumbs: crumbs, cswTitle: displayTitle, cswHeader: headerFor, cswAsset: assetUrl,
     hideDataview: x => x, taggify: x => x, link: x => x, cswContent: x => x}).forEach(([name, fn]) => env.addFilter(name, fn));
   const layout = matter(fs.readFileSync('src/site/_includes/layouts/note.njk', 'utf8')).content;
   const root = parse(env.renderString(layout, {page:{url:'/events/sample/'}, title:'Sample Event', content:'<time datetime="2026-07-31">31.07.26</time>', csw:{ sections }}));
   assert.deepEqual(root.querySelectorAll('.breadcrumbs a').map(a => a.text), ['Start', 'Events']);
+  assert.equal(root.querySelector('.breadcrumbs [aria-current="page"]').text, 'Sample Event');
   assert.equal(root.querySelector('.breadcrumbs').nextElementSibling.tagName, 'ARTICLE');
   assert.ok(root.querySelector('.csw-navigation'));
   assert.equal(root.querySelector('h1').text, 'Sample Event');

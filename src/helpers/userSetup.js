@@ -3,9 +3,10 @@ function userMarkdownSetup(md) {
   // Feel free to add any plugin you want here instead of /.eleventy.js
 }
 function userEleventySetup(eleventyConfig) {
-  const { sectionFor, headerFor, enhanceContent, displayTitle, assetUrl } = require('./cswDesign');
+  const { sectionFor, headerFor, enhanceContent, displayTitle, assetUrl, crumbs } = require('./cswDesign');
   const markdown = require('markdown-it')({ html: true });
   eleventyConfig.addFilter('cswSection', sectionFor);
+  eleventyConfig.addFilter('cswCrumbs', crumbs);
   eleventyConfig.addFilter('cswHeader', headerFor);
   eleventyConfig.addFilter('cswContent', enhanceContent);
   eleventyConfig.addFilter('cswTitle', displayTitle);

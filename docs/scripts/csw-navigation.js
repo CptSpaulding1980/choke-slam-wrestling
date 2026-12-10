@@ -290,6 +290,8 @@
       if (visible) shown += 1;
     }
     for (const chip of chips) chip.setAttribute('aria-pressed', String(chip.dataset.filter === state.filter));
+    const pressed = chips.find(chip => chip.dataset.filter === state.filter);
+    if (pressed) pressed.parentNode.scrollLeft = pressed.offsetLeft - pressed.parentNode.offsetLeft - 16;
     count.textContent = shown === rows.length ? `${rows.length} Wrestler` : `${shown} von ${rows.length} Wrestlern`;
     empty.hidden = shown > 0;
   }

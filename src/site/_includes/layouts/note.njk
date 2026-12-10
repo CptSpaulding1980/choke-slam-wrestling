@@ -22,7 +22,7 @@ permalink: "notes/{{ page.fileSlug | slugify }}/"
     {% if isHome %}
       {% include "components/landing.njk" %}
     {% else %}
-      <nav class="breadcrumbs" aria-label="Brotkrumennavigation"><a href="/choke-slam-wrestling/">Start</a><span aria-hidden="true">/</span><a href="{{ section.href }}">{{ section.label }}</a></nav>
+      <nav class="breadcrumbs" aria-label="Brotkrumennavigation"><ol>{% for crumb in page.url | cswCrumbs(displayTitle) %}<li>{% if loop.last %}<span aria-current="page">{{ crumb.label }}</span>{% else %}<a href="{{ crumb.href }}">{{ crumb.label }}</a>{% endif %}</li>{% endfor %}</ol></nav>
       <article class="note-content">
         {% if '<h1' not in content %}<h1>{{ displayTitle }}</h1>{% endif %}
         {{ content | hideDataview | taggify | link | cswContent(page.url) | safe }}

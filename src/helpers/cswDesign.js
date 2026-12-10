@@ -25,6 +25,27 @@ function displayTitle(title, url = '') {
   return url.includes('/teams/') && title === 'Saint Rebel Radicalz' ? 'Special Response Rangers' : title;
 }
 
+// Breadcrumb trail: Start / Bereich / aktuelle Seite. The last entry is the
+// current page (no link); every level in between links to its overview.
+const extraParents = {
+  manager: { label: 'Teams', href: `${base}/teams/` },
+  referees: { label: 'Referees', href: `${base}/referees/` },
+};
+function crumbs(url = '/', title = '') {
+  const parts = url.replace(base, '').split('/').filter(Boolean);
+  const trail = [{ label: 'Start', href: `${base}/` }];
+  if (!parts.length || parts[0] === 'home') return trail;
+  const section = sections.find(item => item.path === parts[0]);
+  const parent = section ? { label: section.label, href: section.href } : extraParents[parts[0]];
+  const name = String(title || parts[parts.length - 1]).replace(/_/g, ' ').trim();
+  if (parts.length === 1) trail.push({ label: parent?.label || name, href: `${base}/${parts[0]}/` });
+  else {
+    if (parent) trail.push(parent);
+    trail.push({ label: name, href: `${base}/${parts.join('/')}/` });
+  }
+  return trail;
+}
+
 function enhanceContent(content, url = '') {
   // Legacy generators omit the blank line after raw video HTML. Markdown-it
   // leaves this heading as text; repair presentation without rewriting notes.
@@ -246,4 +267,4 @@ function assetUrl(asset) {
   return `${base}/${relative}${hash ? `?v=${hash}` : ''}`;
 }
 
-module.exports = { assetUrl, base, sections, sectionFor, headerFor, enhanceContent, displayTitle };
+module.exports = { crumbs, assetUrl, base, sections, sectionFor, headerFor, enhanceContent, displayTitle };

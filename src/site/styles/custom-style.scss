@@ -68,6 +68,11 @@ blockquote { margin: 1.5rem 0; border-left: 3px solid var(--csw-red); padding: .
 .note-content > p > img:not([width="40"]) { max-height: 560px; width: auto; object-fit: contain; }
 .breadcrumbs { display: flex; flex-wrap: wrap; gap: 10px; margin-bottom: 26px; font-size: .75rem; color: var(--csw-muted); }
 .breadcrumbs a { color: var(--csw-muted); text-decoration: none; }
+.breadcrumbs ol { display: flex; flex-wrap: wrap; align-items: center; gap: 0; margin: 0; padding: 0; list-style: none; }
+.breadcrumbs li { display: inline-flex; align-items: center; min-width: 0; }
+.breadcrumbs li + li::before { content: '/'; margin: 0 10px; color: #5d6068; }
+.breadcrumbs a:hover { color: var(--csw-gold-bright); }
+.breadcrumbs [aria-current="page"] { color: var(--csw-text); font-weight: 650; max-width: 48ch; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
 .eyebrow { color: var(--csw-muted); font-size: .66rem; font-weight: 750; text-transform: uppercase; letter-spacing: .15em; }
 .section-heading { display: flex; align-items: end; justify-content: space-between; gap: 24px; margin-bottom: 20px; }
 .section-heading h2 { margin: 0; }

@@ -64,11 +64,12 @@ function styleCard(item, index) {
   card.setAttribute('data-index', String(index));
   if (item.date) card.setAttribute('data-date', item.date);
   if (item.duration) card.setAttribute('data-duration', item.duration);
-  const badge = item.duration || (item.type === 'Full Event' ? 'FULL EVENT' : 'CLIP');
+  const badge = item.duration || (item.type === 'Full Event' ? 'FULL EVENT' : 'HIGHLIGHT');
   const video = card.querySelector('video');
   // Overlay shares the thumbnail grid cell with the video (CSS), so the
   // video stays a direct child of the card.
   video.insertAdjacentHTML('afterend', `<button class="yt-thumb-overlay" type="button" aria-label="${escape(item.title)} abspielen" hidden>`
+    + `<span class="yt-kind yt-kind--${item.type === 'Full Event' ? 'full' : 'clip'}">${item.type === 'Full Event' ? 'Full Event' : 'Highlight'}</span>`
     + `<span class="yt-play" aria-hidden="true"></span>${item.part ? `<span class="yt-part">Teil ${escape(item.part)}</span>` : ''}`
     + `<span class="yt-badge${item.duration ? '' : ' yt-badge--type'}"${item.seconds ? ` aria-label="Laufzeit ${spoken(item.seconds)}"` : ''}>${escape(badge)}</span></button>`);
   const info = card.querySelector('.info');

@@ -348,12 +348,9 @@ class GeneratedContentTests(unittest.TestCase):
         self.assertIn('data-type="full"', text)
         self.assertIn('>S08E01 — Example</div>', text)
         self.assertNotIn('Teil ', text)
-        # Clips get their own Highlights shelf after the full events.
-        full_shelf = text.index('aria-label="Season 8 · Full Events"')
-        clip_shelf = text.index('aria-label="Season 8 · Highlights"')
-        self.assertLess(full_shelf, text.index('complete.mp4'))
-        self.assertLess(text.index('complete.mp4'), clip_shelf)
-        self.assertLess(clip_shelf, text.index('clip_full_event.mp4'))
+        # One Season 8 shelf: full events first, highlights after them.
+        self.assertEqual(text.count('<section class="hl-season"'), 1)
+        self.assertLess(text.index('complete.mp4'), text.index('clip_full_event.mp4'))
 
     def test_event_link_validator_handles_escaped_pipes_and_special_names(self):
         event = self.repo / "src/site/notes/Events/2024-01-01 - Show: Don't_Stop!.md"

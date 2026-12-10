@@ -495,21 +495,13 @@ def update_season_eight_highlights(repo: Path) -> int:
                 video["permalink"],
             )
         )
-    # Full shows and match highlights get separate shelves, like older seasons.
-    shelves = [
-        ("full", "Season 8 · Full Events", "📺 Season 8 — Full Events"),
-        ("clip", "Season 8 · Highlights", "🎬 Match Highlights — Season 8"),
-    ]
+    # One shelf per season; inside it full events first, then highlights.
     block = (
         HIGHLIGHTS_START
-        + "".join(
-            f'\n<section class="hl-season" data-season="s08" aria-label="{label}">\n'
-            + f"  <h2>{heading}</h2>\n  <div class=\"hl-grid\">\n"
-            + "\n".join(cards[kind])
-            + "\n  </div>\n</section>\n"
-            for kind, label, heading in shelves
-            if cards[kind]
-        )
+        + '\n<section class="hl-season" data-season="s08">\n'
+        + "  <h2>Season 8 — Videos</h2>\n  <div class=\"hl-grid\">\n"
+        + "\n".join(cards["full"] + cards["clip"])
+        + "\n  </div>\n</section>\n"
         + HIGHLIGHTS_END
     )
     path = repo / "src/site/notes/highlights.md"

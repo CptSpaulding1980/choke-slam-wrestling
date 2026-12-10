@@ -42,8 +42,8 @@ title: Videos
 </div>
 
 <!-- AUTO S08 HIGHLIGHTS START -->
-<section class="hl-season" data-season="s08" aria-label="Season 8 · Full Events">
-  <h2>📺 Season 8 — Full Events</h2>
+<section class="hl-season" data-season="s08">
+  <h2>Season 8 — Videos</h2>
   <div class="hl-grid">
     <article class="hl-card" data-type="full" data-season="s08">
       <video controls preload="metadata" poster="https://github.com/CptSpaulding1980/choke-slam-wrestling/releases/download/images/2026-11-23-s08e04-royal-rumble_variant-b-action_6c9d3fb48cec_poster.png"><source src="https://github.com/CptSpaulding1980/choke-slam-wrestling/releases/download/video/S08E04_97e5321b56e7694bb582_e02d292e8986a9d7_full_event.mp4" type="video/mp4"></video>
@@ -61,12 +61,6 @@ title: Videos
       <video controls preload="metadata" poster="https://github.com/CptSpaulding1980/choke-slam-wrestling/releases/download/images/ChokeSlam.png"><source src="https://github.com/CptSpaulding1980/choke-slam-wrestling/releases/download/video/S08E01_2833889255_2026-07-31_full_event.mp4" type="video/mp4"></video>
       <div class="info"><div class="title">S08E01 — Genesis</div><div class="meta">2026-07-31</div><a href="/choke-slam-wrestling/events/2026-07-31-s08e01-genesis/">→ Event Page</a></div>
     </article>
-  </div>
-</section>
-
-<section class="hl-season" data-season="s08" aria-label="Season 8 · Highlights">
-  <h2>🎬 Match Highlights — Season 8</h2>
-  <div class="hl-grid">
     <article class="hl-card" data-type="clip" data-season="s08">
       <video controls preload="metadata" poster="https://github.com/CptSpaulding1980/choke-slam-wrestling/releases/download/images/ChokeSlam.png"><source src="https://github.com/CptSpaulding1980/choke-slam-wrestling/releases/download/video/clip_Yokozuna_shocked_the_World_S08E01.mp4" type="video/mp4"></video>
       <div class="info"><div class="title">Yokozuna shocked the World</div><div class="meta">2026-07-31</div><a href="/choke-slam-wrestling/events/2026-07-31-s08e01-genesis/">→ Event Page</a></div>

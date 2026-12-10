@@ -608,3 +608,9 @@ blockquote { margin: 1.5rem 0; border-left: 3px solid var(--csw-red); padding: .
   .roster-count { grid-column: 1; grid-row: 3; justify-self: start; }
   .roster-table .col-team, .roster-table .col-rating { display: none; }
 }
+
+/* Videos: one shelf per season; each thumbnail says what it is. */
+.yt-kind { position: absolute; left: 10px; top: 10px; z-index: 1; padding: 3px 8px; border-radius: 6px; font-size: .66rem; font-weight: 800; letter-spacing: .06em; text-transform: uppercase; box-shadow: 0 2px 8px rgba(0, 0, 0, .35); }
+.yt-kind--full { background: var(--csw-red); color: #fff; }
+.yt-kind--clip { background: var(--csw-gold); color: #101113; }
+.yt-part { left: auto; right: 10px; background: rgba(0, 0, 0, .82); }

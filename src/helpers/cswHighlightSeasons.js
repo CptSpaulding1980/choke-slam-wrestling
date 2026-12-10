@@ -45,9 +45,13 @@ function normalizeHighlights(root) {
   }
   for (const section of root.querySelectorAll('.hl-season')) {
     if (!section.querySelector('.hl-card')) { section.remove(); continue; }
-    const label = labelFor(section.getAttribute('data-season'));
+    const season = labelFor(section.getAttribute('data-season'));
+    // Single-type shelves say what they hold: "Season 8 · Highlights".
+    const types = new Set(section.querySelectorAll('.hl-card').map(card => card.getAttribute('data-type')));
+    const kind = types.size === 1 ? { clip: 'Highlights', full: 'Full Events' }[[...types][0]] : '';
+    const label = season === crossSeason || !kind ? season : `${season} · ${kind}`;
     section.setAttribute('aria-label', label);
-    if (label === crossSeason) section.querySelector('h2')?.set_content(crossSeason);
+    if (season === crossSeason) section.querySelector('h2')?.set_content(crossSeason);
   }
   const filters = root.querySelector('.hl-filter');
   if (filters) {

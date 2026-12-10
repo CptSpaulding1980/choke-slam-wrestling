@@ -52,9 +52,9 @@
     });
     const clipShelf = document.createElement('section');
     clipShelf.className = 'hl-season';
-    clipShelf.setAttribute('aria-label', 'Clips');
+    clipShelf.setAttribute('aria-label', 'Highlights');
     clipShelf.hidden = true;
-    clipShelf.innerHTML = '<h2 class="yt-shelf-title">Clips</h2><div class="hl-grid"></div>';
+    clipShelf.innerHTML = '<h2 class="yt-shelf-title">Highlights</h2><div class="hl-grid"></div>';
     filters.after(clipShelf);
     filters.hidden = false;
     filters.addEventListener('click', event => {

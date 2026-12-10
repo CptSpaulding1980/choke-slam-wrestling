@@ -45,7 +45,7 @@ function cardData(card, durations = {}) {
   const date = Number.isFinite(parsed.getTime()) && parsed.toISOString().slice(0, 10) === iso ? iso : '';
   const seconds = durations[sourceOf(card)] || 0;
   const duration = seconds ? clock(seconds) : (meta.match(/\b(\d+h(?:\s*\d+m)?|\d+m)\b/) || [])[1] || '';
-  const type = card.getAttribute('data-type') === 'full' ? 'Full Event' : 'Clip';
+  const type = card.getAttribute('data-type') === 'full' ? 'Full Event' : 'Highlight';
   const part = (title.match(/Teil\s*(\d+)/i) || [])[1] || '';
   return {
     card, title, date, duration, seconds, type, part,
@@ -139,7 +139,7 @@ function buildVideoChannel(root, events = []) {
   const header = `<section class="yt-channel" aria-label="Kanal">`
     + `<img class="yt-channel-avatar" src="${LOGO}" alt="${CHANNEL}" width="128" height="128">`
     + `<div class="yt-channel-body"><p class="yt-channel-title">${CHANNEL}<span class="yt-verified" aria-label="verifiziert"></span></p>`
-    + `<p class="yt-channel-stats"><span>@ChokeSlamWrestling</span><span>${items.length} Videos</span><span>${full} Full Events</span><span>${items.length - full} Clips</span><span>${seasons} Seasons</span>${runtime >= 3600 ? `<span>${Math.round(runtime / 3600)} Std. Videomaterial</span>` : ''}</p>`
+    + `<p class="yt-channel-stats"><span>@ChokeSlamWrestling</span><span>${items.length} Videos</span><span>${full} Full Events</span><span>${items.length - full} Highlights</span><span>${seasons} Seasons</span>${runtime >= 3600 ? `<span>${Math.round(runtime / 3600)} Std. Videomaterial</span>` : ''}</p>`
     + `<p class="yt-channel-about">Alle Full Events, Match-Clips und legendären Momente der privaten Fantasy-Liga seit 2018 – von ChokeSlamMania bis zum Royal Rumble.</p>`
     + `<div class="yt-channel-actions"><button class="yt-btn yt-btn--primary" type="button" data-play-index="${newest.card.getAttribute('data-index')}" hidden>▶ Neuestes Video</button>`
     + `<a class="yt-btn" href="${base}/events/">Alle Events</a></div></div></section>`;
@@ -158,7 +158,7 @@ function buildVideoChannel(root, events = []) {
   const filters = root.querySelector('.hl-filter');
   if (filters) {
     filters.classList.add('yt-chips');
-    const chipLabel = { all: 'Alle', full: 'Full Events', clip: 'Clips' };
+    const chipLabel = { all: 'Alle', full: 'Full Events', clip: 'Highlights' };
     for (const button of filters.querySelectorAll('button')) {
       const key = button.getAttribute('data-filter');
       if (chipLabel[key]) button.set_content(chipLabel[key]);

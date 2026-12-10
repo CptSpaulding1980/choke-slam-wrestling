@@ -475,13 +475,13 @@ def update_season_eight_highlights(repo: Path) -> int:
     videos = _season_eight_videos(repo)
     if not videos:
         raise ValueError("No Season 8 event videos found; refusing to erase the highlights section")
-    cards = []
+    cards = {"full": [], "clip": []}
     for video in videos:
         title = video.get("media_title") or video["title"].replace("_", " — ", 1)
         if video["part"]:
             title += f" · Teil {video['part']}"
         poster = video["poster"] or "https://github.com/CptSpaulding1980/choke-slam-wrestling/releases/download/images/ChokeSlam.png"
-        cards.append(
+        cards["clip" if video["type"] == "clip" else "full"].append(
             '    <article class="hl-card" data-type="{}" data-season="s08">\n'
             '      <video controls preload="metadata" poster="{}"><source src="{}" type="video/mp4"></video>\n'
             '      <div class="info"><div class="title">{}</div><div class="meta">{}</div>'
@@ -495,12 +495,21 @@ def update_season_eight_highlights(repo: Path) -> int:
                 video["permalink"],
             )
         )
+    # Full shows and match highlights get separate shelves, like older seasons.
+    shelves = [
+        ("full", "Season 8 · Full Events", "📺 Season 8 — Full Events"),
+        ("clip", "Season 8 · Highlights", "🎬 Match Highlights — Season 8"),
+    ]
     block = (
         HIGHLIGHTS_START
-        + '\n<section class="hl-season" data-season="s08">\n'
-        + "  <h2>Season 8 — Videos</h2>\n  <div class=\"hl-grid\">\n"
-        + "\n".join(cards)
-        + "\n  </div>\n</section>\n"
+        + "".join(
+            f'\n<section class="hl-season" data-season="s08" aria-label="{label}">\n'
+            + f"  <h2>{heading}</h2>\n  <div class=\"hl-grid\">\n"
+            + "\n".join(cards[kind])
+            + "\n  </div>\n</section>\n"
+            for kind, label, heading in shelves
+            if cards[kind]
+        )
         + HIGHLIGHTS_END
     )
     path = repo / "src/site/notes/highlights.md"

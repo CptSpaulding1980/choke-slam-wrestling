@@ -21,6 +21,6 @@
 </div>
 <section class="league-hubs" aria-labelledby="hub-title"><div class="section-heading"><div><p class="eyebrow">Mehr als die Matchcard</p><h2 id="hub-title">Dein Weg durch die Liga</h2></div></div>
   <div class="hub-grid">
-    {% for item in csw.sections %}{% if item.key != 'home' %}<a class="hub-card" href="{{ item.href }}"><span class="eyebrow">CSW / {{ loop.index }}</span><strong>{{ item.label }}</strong><span aria-hidden="true">↗</span></a>{% endif %}{% endfor %}
+    {% for item in csw.sections %}{% if item.key != 'home' %}<a class="hub-card" href="{{ item.href }}"><strong>{{ item.label }}</strong><span aria-hidden="true">↗</span></a>{% endif %}{% endfor %}
   </div>
 </section>

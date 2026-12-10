@@ -241,3 +241,88 @@
   }
   document.documentElement.classList.add('yt-ready');
 })();
+
+// Roster index: search, filter chips and sortable columns. State lives in the
+// URL (?q=…&filter=…&sort=…), so a filtered view can be shared or bookmarked.
+(() => {
+  const browser = document.querySelector('.roster-browser');
+  if (!browser) return;
+  const toolbar = browser.querySelector('.roster-toolbar');
+  const input = browser.querySelector('[data-roster-search]');
+  const chips = [...browser.querySelectorAll('.roster-chips button')];
+  const tbody = browser.querySelector('tbody');
+  const rows = [...tbody.rows];
+  const headers = [...browser.querySelectorAll('thead th[data-sort]')];
+  const count = browser.querySelector('[data-roster-count]');
+  const empty = browser.querySelector('[data-roster-empty]');
+  const fold = text => text.toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g, '').replace(/[^a-z0-9]+/g, ' ').trim();
+  for (const row of rows) row.dataset.fold = fold(row.dataset.search || '');
+  const params = new URLSearchParams(location.search);
+  const state = { q: params.get('q') || '', filter: params.get('filter') || 'all', sort: params.get('sort') || 'name', dir: params.get('dir') || '' };
+  if (!chips.some(chip => chip.dataset.filter === state.filter)) state.filter = 'all';
+  if (!headers.some(th => th.dataset.sort === state.sort)) state.sort = 'name';
+  const defaultDir = key => (headers.find(th => th.dataset.sort === key)?.dataset.type === 'num' || key === 'last' ? 'desc' : 'asc');
+  if (state.dir !== 'asc' && state.dir !== 'desc') state.dir = defaultDir(state.sort);
+  input.value = state.q;
+
+  const cellValue = (row, key) => row.querySelector(`.col-${key}`)?.dataset.v || '';
+  function sort() {
+    const th = headers.find(header => header.dataset.sort === state.sort);
+    const numeric = th.dataset.type === 'num';
+    const factor = state.dir === 'asc' ? 1 : -1;
+    const sorted = rows.slice().sort((a, b) => {
+      const x = cellValue(a, state.sort); const y = cellValue(b, state.sort);
+      const result = numeric ? Number(x) - Number(y) : (!x && y ? 1 : x && !y ? -1 : x.localeCompare(y, 'de', { sensitivity: 'base' }) * factor);
+      return (numeric ? result * factor : result) || cellValue(a, 'name').localeCompare(cellValue(b, 'name'), 'de');
+    });
+    tbody.append(...sorted);
+    for (const header of headers) {
+      if (header === th) header.setAttribute('aria-sort', state.dir === 'asc' ? 'ascending' : 'descending');
+      else header.removeAttribute('aria-sort');
+    }
+  }
+  function filter() {
+    const query = fold(state.q);
+    let shown = 0;
+    for (const row of rows) {
+      const visible = row.dataset.filters.split(' ').includes(state.filter) && (!query || row.dataset.fold.includes(query));
+      row.hidden = !visible;
+      if (visible) shown += 1;
+    }
+    for (const chip of chips) chip.setAttribute('aria-pressed', String(chip.dataset.filter === state.filter));
+    count.textContent = shown === rows.length ? `${rows.length} Wrestler` : `${shown} von ${rows.length} Wrestlern`;
+    empty.hidden = shown > 0;
+  }
+  function remember() {
+    const next = new URLSearchParams();
+    if (state.q) next.set('q', state.q);
+    if (state.filter !== 'all') next.set('filter', state.filter);
+    if (state.sort !== 'name') next.set('sort', state.sort);
+    if (state.dir !== defaultDir(state.sort)) next.set('dir', state.dir);
+    const query = next.toString();
+    history.replaceState(null, '', query ? `?${query}` : location.pathname);
+  }
+
+  let timer;
+  input.addEventListener('input', () => {
+    clearTimeout(timer);
+    timer = setTimeout(() => { state.q = input.value.trim(); filter(); remember(); }, 80);
+  });
+  input.addEventListener('keydown', event => { if (event.key === 'Escape' && input.value) { input.value = ''; state.q = ''; filter(); remember(); } });
+  for (const chip of chips) {
+    chip.addEventListener('click', () => { state.filter = chip.dataset.filter; filter(); remember(); });
+  }
+  for (const th of headers) {
+    th.querySelector('button').addEventListener('click', () => {
+      const key = th.dataset.sort;
+      state.dir = state.sort === key ? (state.dir === 'asc' ? 'desc' : 'asc') : defaultDir(key);
+      state.sort = key;
+      sort(); remember();
+    });
+  }
+  document.addEventListener('keydown', event => {
+    if (event.key === '/' && !/input|textarea|select/i.test(document.activeElement?.tagName || '')) { event.preventDefault(); input.focus(); }
+  });
+  toolbar.hidden = false;
+  sort(); filter();
+})();

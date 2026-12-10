@@ -539,3 +539,67 @@ blockquote { margin: 1.5rem 0; border-left: 3px solid var(--csw-red); padding: .
   .yt-next-item { grid-template-columns: 120px minmax(0, 1fr); }
   .yt-next-item img { width: 120px; }
 }
+
+/* Roster index (/wrestler/): search, filter chips, sortable table. */
+.visually-hidden { position: absolute !important; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+.roster-lead { margin: -6px 0 22px; color: var(--csw-muted); font-size: .95rem; }
+.roster-lead strong { color: var(--csw-text); font-variant-numeric: tabular-nums; }
+.roster-toolbar { position: sticky; top: 58px; z-index: 15; display: grid; grid-template-columns: minmax(220px, 380px) 1fr; gap: 12px 18px; align-items: center; padding: 14px 0; background: linear-gradient(var(--csw-dark) 82%, rgba(16, 17, 19, 0)); }
+.roster-toolbar[hidden] { display: none; }
+.roster-search { position: relative; display: block; }
+.roster-search svg { position: absolute; left: 14px; top: 50%; width: 18px; height: 18px; transform: translateY(-50%); fill: none; stroke: var(--csw-muted); stroke-width: 2; stroke-linecap: round; pointer-events: none; transition: stroke .2s; }
+.roster-search input { width: 100%; min-height: 44px; padding: 10px 14px 10px 42px; border: 1px solid var(--csw-border); border-radius: 999px; background: #1d1f24; color: var(--csw-text); transition: border-color .2s, box-shadow .2s, background .2s; }
+.roster-search input::placeholder { color: #8b8d94; }
+.roster-search input:focus { outline: none; border-color: var(--csw-gold); background: #22242a; box-shadow: 0 0 0 3px rgba(245, 158, 11, .18); }
+.roster-search:focus-within svg { stroke: var(--csw-gold-bright); }
+.roster-chips { grid-column: 1 / -1; display: flex; flex-wrap: wrap; gap: 8px; padding: 2px; }
+.roster-chips::-webkit-scrollbar { display: none; }
+.roster-chips button { flex-shrink: 0; display: inline-flex; align-items: center; gap: 8px; min-height: 36px; padding: 6px 14px; border: 0; border-radius: 10px; background: #24262b; color: var(--csw-text); font-size: .82rem; font-weight: 650; transition: background .2s, color .2s, transform .2s var(--ease-snap); }
+.roster-chips button span { padding: 1px 7px; border-radius: 999px; background: rgba(255, 255, 255, .08); color: var(--csw-muted); font-size: .7rem; font-variant-numeric: tabular-nums; }
+.roster-chips button:hover { background: #33363c; }
+.roster-chips button:active { transform: scale(.96); }
+.roster-chips button[aria-pressed="true"] { background: var(--csw-text); color: #101113; }
+.roster-chips button[aria-pressed="true"] span { background: rgba(16, 17, 19, .12); color: #101113; }
+.roster-count { grid-column: 2; grid-row: 1; justify-self: end; margin: 0; color: var(--csw-muted); font-size: .82rem; white-space: nowrap; font-variant-numeric: tabular-nums; }
+.roster-browser .table-scroll { margin-top: 6px; border-radius: 12px; }
+.content .roster-table { font-size: .86rem; }
+.content .roster-table thead th { position: sticky; top: 0; z-index: 1; padding: 0; }
+.roster-table thead th button { display: inline-flex; align-items: center; gap: 6px; width: 100%; padding: 15px 12px; border: 0; background: none; color: inherit; font: inherit; letter-spacing: inherit; text-transform: inherit; text-align: left; }
+.roster-table thead th button:hover { color: var(--csw-gold-bright); }
+.roster-table .sort-icon { width: 8px; height: 8px; opacity: .3; border-right: 2px solid currentColor; border-bottom: 2px solid currentColor; transform: rotate(45deg) translate(-2px, -2px); transition: transform .2s, opacity .2s; }
+.roster-table th[aria-sort] { color: var(--csw-gold-bright); }
+.roster-table th[aria-sort] .sort-icon { opacity: 1; }
+.roster-table th[aria-sort="ascending"] .sort-icon { transform: rotate(-135deg) translate(-2px, -2px); }
+.content .roster-table tbody th, .content .roster-table td { padding: 11px 12px; border-top: 1px solid var(--csw-border); vertical-align: middle; min-width: 0; background: transparent; text-transform: none; letter-spacing: 0; font-size: inherit; white-space: nowrap; color: var(--csw-text); font-variant-numeric: tabular-nums; }
+.content .roster-table tbody th { font-weight: 650; position: relative; }
+.content .roster-table tbody tr:nth-child(even) > * { background: #1c1e22; }
+.content .roster-table tbody tr:hover > * { background: #26282d; }
+.content .roster-table tbody tr:hover > th::before { content: ''; position: absolute; left: 0; top: 0; bottom: 0; width: 3px; background: linear-gradient(var(--csw-red), var(--csw-gold)); }
+.roster-table tbody th a { color: var(--csw-text); text-decoration: none; }
+.roster-table tbody th a:hover { color: var(--csw-gold-bright); text-decoration: underline; }
+.roster-live { display: inline-block; margin-left: 8px; padding: 1px 7px; border-radius: 999px; background: rgba(34, 197, 94, .14); color: #6ee7a0; font-size: .62rem; font-weight: 750; letter-spacing: .06em; text-transform: uppercase; vertical-align: 1px; }
+.roster-team { display: inline-flex; align-items: center; gap: 7px; color: var(--csw-muted) !important; font-size: .8rem; text-decoration: none; }
+.roster-team::before { content: ''; width: 9px; height: 9px; border-radius: 50%; background: var(--team, var(--csw-muted)); box-shadow: 0 0 0 3px color-mix(in srgb, var(--team, #888) 22%, transparent); }
+.roster-team:hover { color: var(--csw-text) !important; }
+.team-militanter-mummenschanz { --team: #c41e3a; }
+.team-saint-rebel-radicalz { --team: #38bdf8; }
+.team-sweet-n-sour-elite { --team: #f59e0b; }
+.roster-none { color: #5d6068; }
+.roster-titles { color: var(--csw-gold-bright); letter-spacing: 1px; }
+.roster-rate { position: relative; display: inline-block; min-width: 76px; padding-bottom: 6px; }
+.roster-rate::before, .roster-rate::after { content: ''; position: absolute; left: 0; bottom: 0; height: 3px; border-radius: 3px; }
+.roster-rate::before { width: 100%; background: #2c2f35; }
+.roster-rate::after { width: var(--rate); background: linear-gradient(90deg, var(--csw-red), var(--csw-gold)); }
+.roster-table .col-last { color: var(--csw-muted); }
+.roster-empty { padding: 40px 20px; border: 1px dashed var(--csw-border); border-radius: 12px; text-align: center; color: var(--csw-muted); }
+.roster-empty[hidden] { display: none; }
+@media (max-width: 900px) {
+  .roster-toolbar { position: static; }
+  .roster-chips { flex-wrap: nowrap; overflow-x: auto; scrollbar-width: none; }
+  .roster-table .col-draws, .roster-table .col-losses, .roster-table .col-last { display: none; }
+}
+@media (max-width: 560px) {
+  .roster-toolbar { grid-template-columns: 1fr; }
+  .roster-count { grid-column: 1; grid-row: 3; justify-self: start; }
+  .roster-table .col-team, .roster-table .col-rating { display: none; }
+}

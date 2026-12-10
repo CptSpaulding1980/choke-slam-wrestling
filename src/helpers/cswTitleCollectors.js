@@ -28,7 +28,7 @@ function titleHistory(markdown) {
   }).filter(reign => reign.holders.length);
 }
 
-function collect(notesDir) {
+function holdings(notesDir) {
   const wrestlers = new Map();
   for (const title of TITLES) {
     const file = path.join(notesDir, 'Championships', `${title.slug}.md`);
@@ -44,6 +44,11 @@ function collect(notesDir) {
       }
     }
   }
+  return wrestlers;
+}
+
+function collect(notesDir) {
+  const wrestlers = holdings(notesDir);
   const order = TITLES.map(title => title.short);
   const rows = [...wrestlers].map(([name, held]) => ({
     name,
@@ -56,4 +61,4 @@ function collect(notesDir) {
   return { groups, total: multi.length, champions: rows.length, titles: TITLES.length };
 }
 
-module.exports = { collect, titleHistory, holdersOf, TITLES };
+module.exports = { collect, holdings, titleHistory, holdersOf, TITLES };

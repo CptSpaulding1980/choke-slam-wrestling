@@ -98,6 +98,7 @@ function enhanceContent(content, url = '') {
     }
   }
   if (/^\/wrestler\/[^/]+\/$/.test(url)) enhanceWrestlerProfile(root, url.split('/')[2]);
+  if (url === '/wrestler/') require('./cswRoster').enhanceRosterIndex(root);
   if (url.startsWith('/highlights/')) require('./cswVideoChannel').buildVideoChannel(root, require('./cswVideoPosters').loadEvents());
   for (const table of root.querySelectorAll('table')) {
     if (table.parentNode.classList?.contains('table-scroll')) continue;

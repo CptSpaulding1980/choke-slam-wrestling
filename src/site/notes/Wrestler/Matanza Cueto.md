@@ -31,7 +31,7 @@ avg_rating: 88.3
 - [[Wrestler/Masahiro Chono\|Masahiro Chono]] (3x)
 - [[Wrestler/SANADA\|SANADA]] (2x)
 - [[Wrestler/Bret Hart\|Bret Hart]] (1x)
-- [[Wrestler/LePunisseur\|LePunisseur]] (1x)
+- [[Wrestler/Pascal LePas\|Pascal LePas]] (1x)
 - [[Wrestler/Nick Jackson\|Nick Jackson]] (1x)
 
 ## Häufigste Partner

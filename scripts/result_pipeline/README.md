@@ -22,8 +22,16 @@ can contain **team labels**, not individual wrestler names. A real-export
 differential verified all 1,267 non-Rumble rows unchanged; all 32 Rumble rows
 were corrected without modifying the XML.
 
+`LePunisseur` is the recorded mask name of `Pascal LePas`. The XML import
+and standalone PWI fold only these exact names into Pascal LePas in result
+fields, once per match (a winner credit takes precedence if both slots appear
+on opposite sides). Match/finish text retains the billed name; historical
+links and the old profile URL lead to the combined profile. This is results
+identity only, not a change to the roster, team sheet or PWI eligibility.
+
 Tests against versioned snapshots:
 
 ```
 /usr/bin/python3 -m unittest discover -s tests -p test_csw_rumble_results.py -v
+/usr/bin/python3 -m unittest discover -s tests -p test_csw_pascal_identity.py -v
 ```

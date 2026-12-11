@@ -45,8 +45,9 @@ def result_names(value):
         return []
     names = []
     for raw in str(value).split(','):
-        name = {'Vader': 'Big Van Vader', 'Philipp Brunkovic': 'Philipp Brunckovic'}.get(raw.strip(), raw.strip())
-        if name and (name != 'Philipp Brunckovic' or name not in names):
+        name = {'Vader': 'Big Van Vader', 'Philipp Brunkovic': 'Philipp Brunckovic',
+                'LePunisseur': 'Pascal LePas'}.get(raw.strip(), raw.strip())
+        if name and (name not in {'Philipp Brunckovic', 'Pascal LePas'} or name not in names):
             names.append(name)
     return names
 
@@ -74,6 +75,8 @@ def compute_stats(df):
         
         winners = result_names(row['Winner'])
         losers = result_names(row['Loser'])
+        if 'Pascal LePas' in winners:
+            losers = [name for name in losers if name != 'Pascal LePas']
         
         if draw_val and not winners:
             draw_parts = result_names(draw_val)

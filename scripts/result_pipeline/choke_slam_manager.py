@@ -56,6 +56,7 @@ PATHS = {
 WRESTLER_ALIASES = {
     "Vader": "Big Van Vader",
     "Philipp Brunkovic": "Philipp Brunckovic",
+    "LePunisseur": "Pascal LePas",
     "Brother Nero": "Jeff Hardy",
     "Bryan Danielson": "Daniel Bryan",
     "WALTER": "Gunther",
@@ -75,15 +76,15 @@ def get_canonical_name(name):
     """Map alias to canonical name; return name unchanged if not an alias."""
     return WRESTLER_ALIASES.get(name, name)
 
-def unique_philipp(names):
-    """The two MotW IDs may occupy more than one historical slot."""
-    seen = False
+def unique_merged_identities(names):
+    """Deduplicate the verified identities that can occupy multiple MotW slots."""
+    seen = set()
     result = []
     for name in names:
-        if name == "Philipp Brunckovic":
-            if seen:
+        if name in {"Philipp Brunckovic", "Pascal LePas"}:
+            if name in seen:
                 continue
-            seen = True
+            seen.add(name)
         result.append(name)
     return result
 
@@ -197,6 +198,8 @@ def enhanced_smart_link(text, participants):
             all_entities.append(entity)
             if entity == "Philipp Brunckovic":
                 all_entities.append("Philipp Brunkovic")
+            if entity == "Pascal LePas":
+                all_entities.append("LePunisseur")
             if entity.endswith("Jr") or entity.endswith("Jr."):
                 base_name = re.sub(r"\s*Jr\.?$", "", entity)
                 all_entities.append(base_name)
@@ -214,7 +217,10 @@ def enhanced_smart_link(text, participants):
     for entity in sorted(set(all_entities), key=len, reverse=True):
         if not any(x in entity for x in ["[[", "]]", "Championship"]):
             target = "Philipp Brunckovic" if entity == "Philipp Brunkovic" else entity
-            text = re.sub(rf"(?<!\[)\b{re.escape(entity)}\b(?!\])", f"[[Wrestler/{target}\|{target}]]", text)
+            if entity == "LePunisseur":
+                target = get_canonical_name(entity)
+            label = entity if entity == "LePunisseur" else target
+            text = re.sub(rf"(?<!\[)\b{re.escape(entity)}\b(?!\])", f"[[Wrestler/{target}\|{label}]]", text)
 
     text = re.sub(r"\(TEMP_SECOND:([^)]+)\)", lambda m: f"({m.group(1)[0]}/[[Wrestler/{m.group(1)[1:].strip()}\|{m.group(1)[1:].strip()}]])", text)
     
@@ -364,7 +370,7 @@ def part1_xml_to_excel():
                 if slot and name and name.lower() != "none" and str(second).lower() != "true":
                     slot_map[int(slot)] = get_canonical_name(name.strip())
             
-            participants = ", ".join(unique_philipp(slot_map.values()))
+            participants = ", ".join(unique_merged_identities(slot_map.values()))
             winner_slots = [int(x.text) for x in match.findall(".//Winners/int") if x.text]
             loser_slots = [int(x.text) for x in match.findall(".//Losers/int") if x.text]
             winners = [slot_map[s] for s in winner_slots if s in slot_map]
@@ -400,13 +406,17 @@ def part1_xml_to_excel():
                 if not winner_text:
                     print(f"⚠️ Rumble ohne WinnerString: {show} / {match_name}")
 
+            # If both identities occur on opposite sides, keep the win (the
+            # career profile already gives winner credit precedence).
+            if "Pascal LePas" in winners:
+                losers = [name for name in losers if name != "Pascal LePas"]
             matches.append({
                 "Show": show, "Datum": date, "Venue": venue, "Location": location_city,
                 "Match": match_name, "Stipulation": extract_stipulation(match_name),
                 "Championship": championship, "Teilnehmer": participants,
-                "Winner": ", ".join(unique_philipp(winners)) if not is_draw else "",
-                "Loser": ", ".join(unique_philipp(losers)) if not is_draw else "",
-                "Draw": ", ".join(unique_philipp(slot_map.values())) if is_draw else "",
+                "Winner": ", ".join(unique_merged_identities(winners)) if not is_draw else "",
+                "Loser": ", ".join(unique_merged_identities(losers)) if not is_draw else "",
+                "Draw": ", ".join(unique_merged_identities(slot_map.values())) if is_draw else "",
                 "Finish": finish.strip(". "), "Dauer": duration,
                 "Bewertung (Numerisch)": rating_num,
                 "Bewertung (Sterne)": get_star_text(rating_num),
@@ -501,10 +511,13 @@ def part2_events():
             f.write("## Matches\n\n| Nr. | Type | Match | Finish | Time | Rating | Score |\n|-----|------|-------|--------|------|--------|-------|\n")
             for idx, (_, row) in enumerate(group.iterrows(), 1):
                  match_link = enhanced_smart_link(row['Match'], row['Teilnehmer'])
+                 finish = str(row.get('Finish', ''))
+                 if 'Pascal LePas' in str(row['Teilnehmer']).split(', '):
+                     finish = re.sub(r'\bLePunisseur\b', lambda _: r'[[Wrestler/Pascal LePas\|LePunisseur]]', finish)
                  stars = get_star_rating(row.get('Bewertung (Numerisch)', 0), r_map)
                  stip = str(row.get(stip_col, "")).strip() if stip_col else ""
                  if stip.lower() == "nan": stip = ""
-                 f.write(f"| {idx} | {stip} | {match_link} | {row.get('Finish','')} | {row.get('Dauer','')} | {stars} | {int(row.get('Bewertung (Numerisch)', 0))} |\n")
+                 f.write(f"| {idx} | {stip} | {match_link} | {finish} | {row.get('Dauer','')} | {stars} | {int(row.get('Bewertung (Numerisch)', 0))} |\n")
             f.write("\n## Links\n- [[Events\|📅 Alle Events]]\n- [[Wrestler\|🤼 Roster & Stats]]\n")
 
         if existing_prefix is not None:
@@ -614,9 +627,11 @@ def part3_wrestlers():
     # Iterate matches for stats
     for _, row in df.iterrows():
         match_idx += 1
-        parts = unique_philipp(get_canonical_name(p.strip()) for p in str(row.get('Teilnehmer','')).split(',') if p.strip())
-        winners = unique_philipp(get_canonical_name(x) for x in parse_list(row, 'Winner'))
-        losers = unique_philipp(get_canonical_name(x) for x in parse_list(row, 'Loser'))
+        parts = unique_merged_identities(get_canonical_name(p.strip()) for p in str(row.get('Teilnehmer','')).split(',') if p.strip())
+        winners = unique_merged_identities(get_canonical_name(x) for x in parse_list(row, 'Winner'))
+        losers = unique_merged_identities(get_canonical_name(x) for x in parse_list(row, 'Loser'))
+        if 'Pascal LePas' in winners:
+            losers = [name for name in losers if name != 'Pascal LePas']
         match_date = row['Datum']
         
         for name in parts:

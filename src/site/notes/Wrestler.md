@@ -280,7 +280,6 @@ tags: [index, wrestler]
 | [[Wrestler/Lance Storm\|Lance Storm]] | 8 | 6 | 2 | 0 | 75.0% | 90.00 |
 | [[Wrestler/Laredo Kid\|Laredo Kid]] | 42 | 14 | 23 | 5 | 33.3% | 84.24 |
 | [[Wrestler/Larry Zbyszko\|Larry Zbyszko]] | 16 | 7 | 5 | 4 | 43.8% | 81.88 |
-| [[Wrestler/LePunisseur\|LePunisseur]] | 1 | 1 | 0 | 0 | 100.0% | 87.00 |
 | [[Wrestler/Lex Luger\|Lex Luger]] | 32 | 11 | 21 | 0 | 34.4% | 86.53 |
 | [[Wrestler/Lita\|Lita]] | 11 | 2 | 9 | 0 | 18.2% | 89.91 |
 | [[Wrestler/Little Beaver\|Little Beaver]] | 1 | 1 | 0 | 0 | 100.0% | 100.00 |
@@ -352,7 +351,7 @@ tags: [index, wrestler]
 | [[Wrestler/Owen Hart\|Owen Hart]] | 29 | 17 | 11 | 1 | 58.6% | 88.83 |
 | [[Wrestler/Oz\|Oz]] | 1 | 0 | 0 | 1 | 0.0% | 77.00 |
 | [[Wrestler/Pac\|Pac]] | 31 | 14 | 16 | 1 | 45.2% | 85.84 |
-| [[Wrestler/Pascal LePas\|Pascal LePas]] | 8 | 0 | 6 | 2 | 0.0% | 88.00 |
+| [[Wrestler/Pascal LePas\|Pascal LePas]] | 9 | 1 | 6 | 2 | 11.1% | 87.89 |
 | [[Wrestler/Pat Patterson\|Pat Patterson]] | 2 | 0 | 1 | 1 | 0.0% | 93.00 |
 | [[Wrestler/Paul Burchill\|Paul Burchill]] | 1 | 0 | 1 | 0 | 0.0% | 90.00 |
 | [[Wrestler/Paul Orndorff\|Paul Orndorff]] | 9 | 0 | 9 | 0 | 0.0% | 88.67 |

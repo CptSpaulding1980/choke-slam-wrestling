@@ -30,10 +30,10 @@ import urllib.request
 from pathlib import Path
 
 REPO = "CptSpaulding1980/choke-slam-wrestling"
-NEXTCLOUD_FILES = Path("/Volumes/SSD_4TB/nextcloud/app/data/hendrik/files")
+NEXTCLOUD_FILES = Path(os.environ.get("CSW_NEXTCLOUD_FILES", "/Volumes/SSD_4TB/nextcloud/app/data/hendrik/files"))
 INBOX_REL = "Fire Prowrestling World/CSW-Website/Bilder-Eingang"
 DEFAULT_INBOX = NEXTCLOUD_FILES / INBOX_REL
-TOKEN_FILE = Path.home() / ".hermes/profiles/hermes-wrestling/data/twitch_config.json"
+TOKEN_FILE = Path(os.environ.get("CSW_TWITCH_CONFIG", Path.home() / ".hermes/profiles/hermes-wrestling/data/twitch_config.json"))
 IMAGE_SUFFIXES = {".png", ".jpg", ".jpeg", ".webp"}
 SIZE = 1024
 ALIASES = {  # spellings people type -> roster name
@@ -120,7 +120,10 @@ def rescan_nextcloud(inbox):
         relative = inbox.resolve().relative_to(NEXTCLOUD_FILES)
     except ValueError:
         return
-    docker = shutil.which("docker") or "/usr/local/bin/docker"
+    # Only on the Nextcloud host; a desktop sync client uploads changes itself.
+    docker = shutil.which("docker") or ("/usr/local/bin/docker" if Path("/usr/local/bin/docker").exists() else None)
+    if not docker:
+        return
     subprocess.run([docker, "exec", "-u", "www-data", "nextcloud-app", "php", "occ", "files:scan",
                     f"--path=hendrik/files/{relative}", "--quiet"], capture_output=True, timeout=300)
 

@@ -39,4 +39,4 @@ tags: [statistik]
 | [[Wrestler/Triple H\|Triple H]] | 38 |
 | [[Wrestler/Big Van Vader\|Big Van Vader]] | 37 |
 | [[Wrestler/Daniel Bryan\|Daniel Bryan]] | 36 |
-| [[Wrestler/Hulk Hogan\|Hulk Hogan]] | 34 |
+| [[Wrestler/The Undertaker\|The Undertaker]] | 34 |

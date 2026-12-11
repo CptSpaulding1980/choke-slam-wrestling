@@ -7,7 +7,7 @@ noteIcon: "🏆"
 
 # 🏆 PWI Power Ranking – S08
 
-> **Stand:** 2026-12-11 08:19 | **Matches:** 59 | **Wrestler geranked:** 25 | **Events:** 4
+> **Stand:** 2026-12-11 11:01 | **Matches:** 59 | **Wrestler geranked:** 25 | **Events:** 4
 
 **Scoring:** PWI Punkte = (Wins × 2) + Draws − Losses + (Ø Rating × 0.3) + Championship Bonus
 
@@ -69,30 +69,30 @@ Championship Bonus: World +20 · International/Women's +15 · Tag Team +10 · Tr
 | Datum | Show | Match | Rating | Score |
 |-------|------|-------|--------|------:|
 | 2026-11-23 00:00:00 | S08E04_Royal Rumble | Masahiro Chono vs. Cesaro  vs. Kazuchika Okada | 108★ | 108 |
-| 2026-10-26 00:00:00 | S08E03_Tribute to the Bastard | Masahiro Chono vs. Kazuchika Okada vs. Will Ospreay | ★★★★★¼ | 104 |
-| 2026-11-23 00:00:00 | S08E04_Royal Rumble | Choke Slam World Championship: Big Van Vader vs. Kazuchika Okada (c) | ★★★★★¼ | 104 |
 | 2026-09-14 00:00:00 | S08E02_All In | Kazuchika Okada vs. Kota Ibushi | ★★★★★¼ | 104 |
 | 2026-09-14 00:00:00 | S08E02_All In | The Miz vs. SANADA vs. Satoshi Kojima | ★★★★★¼ | 104 |
+| 2026-10-26 00:00:00 | S08E03_Tribute to the Bastard | Masahiro Chono vs. Kazuchika Okada vs. Will Ospreay | ★★★★★¼ | 104 |
+| 2026-11-23 00:00:00 | S08E04_Royal Rumble | Choke Slam World Championship: Big Van Vader vs. Kazuchika Okada (c) | ★★★★★¼ | 104 |
 | 2026-10-26 00:00:00 | S08E03_Tribute to the Bastard | Rosemary vs. Satoshi Kojima vs. Mankind vs. Tyson Kidd | ★★★★★ | 102 |
-| 2026-09-14 00:00:00 | S08E02_All In | Kenny Omega vs. Kota Ibushi vs. Kazuchika Okada | ★★★★★ | 102 |
 | 2026-10-26 00:00:00 | S08E03_Tribute to the Bastard | Megumi Kudo vs. Kazuchika Okada vs. Madusa vs. Finn Bálor | ★★★★★ | 102 |
+| 2026-09-14 00:00:00 | S08E02_All In | Kenny Omega vs. Kota Ibushi vs. Kazuchika Okada | ★★★★★ | 102 |
+| 2026-09-14 00:00:00 | S08E02_All In | Choke Slam Tag Team Championship - Gauntlet Rumble | ★★★★★ | 100 |
 | 2026-11-23 00:00:00 | S08E04_Royal Rumble | John Cena vs. Randy Orton vs. The Miz vs. The Undertaker | ★★★★★ | 100 |
 | 2026-07-31 00:00:00 | S08E01_Genesis | Satoshi Kojima vs. Randy Orton vs. The Miz | ★★★★★ | 100 |
-| 2026-09-14 00:00:00 | S08E02_All In | Choke Slam Tag Team Championship - Gauntlet Rumble | ★★★★★ | 100 |
 | 2026-09-14 00:00:00 | S08E02_All In | Madusa vs. Megumi Kudo vs. Rosemary | ★★★★¾ | 99 |
 | 2026-10-26 00:00:00 | S08E03_Tribute to the Bastard | Yokozuna vs. SANADA vs. Matanza Cueto vs. Tyler Breeze | ★★★★¾ | 99 |
-| 2026-09-14 00:00:00 | S08E02_All In | Choke Slam World Championship: Kazuchika Okada vs. Yokozuna (c) | ★★★★¾ | 98 |
 | 2026-10-26 00:00:00 | S08E03_Tribute to the Bastard | Saint Rebel Radicalz vs. Militanter Mummenschanz | ★★★★¾ | 98 |
+| 2026-09-14 00:00:00 | S08E02_All In | Choke Slam World Championship: Kazuchika Okada vs. Yokozuna (c) | ★★★★¾ | 98 |
 | 2026-11-23 00:00:00 | S08E04_Royal Rumble | John Cena vs. The Undertaker | ★★★★¾ | 98 |
-| 2026-10-26 00:00:00 | S08E03_Tribute to the Bastard | Steve Austin vs. The Miz vs. Masahiro Chono vs. Pac | ★★★★¾ | 97 |
 | 2026-07-31 00:00:00 | S08E01_Genesis | Best 2 out of 3 Falls: Sweet 'n Sour Elite vs. Saint Rebel Radicalz | ★★★★¾ | 97 |
-| 2026-09-14 00:00:00 | S08E02_All In | Militanter Mummenschanz vs. Kenny Omega & Kota Ibushi | ★★★★¾ | 96 |
+| 2026-10-26 00:00:00 | S08E03_Tribute to the Bastard | Steve Austin vs. The Miz vs. Masahiro Chono vs. Pac | ★★★★¾ | 97 |
 | 2026-10-26 00:00:00 | S08E03_Tribute to the Bastard | Choke Slam Tag Team Championship: Sweet 'n Sour Elite vs. The Young Bucks (c) | ★★★★¾ | 96 |
-| 2026-07-31 00:00:00 | S08E01_Genesis | Falls Count Anywhere - Choke Slam World Championship: Yokozuna vs. Steve Austin (c) | ★★★★¾ | 96 |
 | 2026-11-23 00:00:00 | S08E04_Royal Rumble | Big Van Vader vs. John Cena | ★★★★¾ | 96 |
+| 2026-09-14 00:00:00 | S08E02_All In | Militanter Mummenschanz vs. Kenny Omega & Kota Ibushi | ★★★★¾ | 96 |
+| 2026-07-31 00:00:00 | S08E01_Genesis | Falls Count Anywhere - Choke Slam World Championship: Yokozuna vs. Steve Austin (c) | ★★★★¾ | 96 |
 | 2026-10-26 00:00:00 | S08E03_Tribute to the Bastard | Chris Benoit vs. Cesaro  vs. Randy Orton vs. Sami Zayn | ★★★★½ | 95 |
+| 2026-10-26 00:00:00 | S08E03_Tribute to the Bastard | Madusa vs. Masahiro Chono vs. Yokozuna vs. Pac | ★★★★½ | 94 |
 | 2026-10-26 00:00:00 | S08E03_Tribute to the Bastard | The Miz vs. Yokozuna vs. Chris Benoit vs. Randy Orton vs. Satoshi Kojima vs. Finn Bálor vs. SANADA vs. Rosemary | ★★★★½ | 94 |
-| 2026-07-31 00:00:00 | S08E01_Genesis | Steve Austin vs. SANADA vs. Yokozuna | ★★★★½ | 94 |
 
 ## 📜 Championship History
 
@@ -141,4 +141,4 @@ Championship Bonus: World +20 · International/Women's +15 · Tag Team +10 · Tr
 
 ---
 *Auto-generiert vom Choke Slam PWI Power Ranking Generator*
-*Stand: 2026-12-11 08:19*
+*Stand: 2026-12-11 11:01*

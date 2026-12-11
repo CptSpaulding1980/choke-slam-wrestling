@@ -7,7 +7,7 @@ noteIcon: "🏆"
 
 # 🏆 PWI Power Ranking – S08
 
-> **Stand:** 2026-12-10 15:17 | **Matches:** 59 | **Wrestler geranked:** 25 | **Events:** 4
+> **Stand:** 2026-12-11 08:06 | **Matches:** 59 | **Wrestler geranked:** 25 | **Events:** 4
 
 **Scoring:** PWI Punkte = (Wins × 2) + Draws − Losses + (Ø Rating × 0.3) + Championship Bonus
 
@@ -141,4 +141,4 @@ Championship Bonus: World +20 · International/Women's +15 · Tag Team +10 · Tr
 
 ---
 *Auto-generiert vom Choke Slam PWI Power Ranking Generator*
-*Stand: 2026-12-10 15:17*
+*Stand: 2026-12-11 08:06*

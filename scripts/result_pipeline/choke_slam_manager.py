@@ -778,7 +778,8 @@ def part4_global():
     lines.append("\n## Top 10 Siege\n| Wrestler | Siege |\n|---|---|")
     for w, c in win_counts.items(): lines.append(f"| [[Wrestler/{w}\|{w}]] | {c} |")
     if 'Bewertung (Numerisch)' in df.columns:
-        top25 = df.sort_values('Bewertung (Numerisch)', ascending=False).head(25)
+        # Deterministic tie order (rating, newest first, match name): identical on every machine.
+        top25 = df.sort_values(['Bewertung (Numerisch)', 'Datum', 'Match'], ascending=[False, False, True], kind='mergesort').head(25)
         with open(os.path.join(PATHS['stats'], "Top 25 Matches.md"), "w", encoding="utf-8") as f:
             f.write("---\ndg-publish: true\npermalink: /statistiken/top-25-matches/\n---\n# Top 25 Matches\n| Date | Match | Rating |\n|---|---|---|\n")
             for _, row in top25.iterrows():

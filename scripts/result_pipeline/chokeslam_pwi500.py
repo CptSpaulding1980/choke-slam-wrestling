@@ -197,7 +197,9 @@ def compute_tag_ranking(tag_stats):
 
 def get_top_matches(df, n=25):
     top = df[df['Bewertung (Numerisch)'].notna()].copy()
-    return top.sort_values('Bewertung (Numerisch)', ascending=False).head(n)
+    # Deterministic tie order on every machine/pandas version.
+    cols = ['Bewertung (Numerisch)', 'Datum', 'Match'] if 'Match' in top.columns else ['Bewertung (Numerisch)', 'Datum']
+    return top.sort_values(cols, ascending=[False, False] + [True] * (len(cols) - 2), kind='mergesort').head(n)
 
 def get_championship_history(df):
     title_matches = chronological_title_matches(df)

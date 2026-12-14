@@ -569,15 +569,12 @@ blockquote { margin: 1.5rem 0; border-left: 3px solid var(--csw-red); padding: .
 .roster-belt:hover::after, .roster-belt:focus-visible::after { opacity: 1; transform: translate(-50%, 0); }
 
 /* Keep custom note artwork intact; the default panorama fills the masthead. */
-.csw-banner { height: clamp(180px, 19vw, 280px); background: #0b0b0d; overflow: hidden; }
+.csw-banner { height: clamp(116px, 11vw, 150px); background: #0b0b0d; overflow: hidden; }
 .banner-backdrop { position: absolute; inset: -40px; z-index: 0; background: center / cover no-repeat; filter: blur(28px) brightness(.42) saturate(1.25); transform: scale(1.1); }
 #csw-banner-img { z-index: 0; object-fit: contain; object-position: center; filter: drop-shadow(0 0 40px #000c); }
 .csw-banner::after { background: linear-gradient(90deg, rgba(0, 0, 0, .55), transparent 38%), linear-gradient(0deg, rgba(0, 0, 0, .35), transparent 30%); }
 @media (max-width: 768px) {
-  .csw-banner { height: auto; aspect-ratio: 3 / 2; }
   .banner-backdrop { display: none; }
-  .banner-inner { align-items: flex-start; padding-top: 12px; }
-  .brand-logo { width: 92px; height: 92px; }
 }
 /* Exact 3:2 box for the artwork so its left/right edges can fade into the backdrop. */
 #csw-banner-img { inset: 0; margin: 0 auto; width: auto; height: 100%; mask-image: linear-gradient(90deg, transparent, #000 7%, #000 93%, transparent); }
@@ -585,20 +582,13 @@ blockquote { margin: 1.5rem 0; border-left: 3px solid var(--csw-red); padding: .
 
 /* Ringside: the same three ropes frame the poster and mark section starts. */
 .csw-masthead::after { content: ''; display: block; height: 4px; background: var(--csw-red); }
-.brand-logo { width: clamp(72px, 13vw, 172px); height: auto; }
+.brand-logo { width: clamp(72px, 8vw, 106px); height: auto; }
 .ringside .csw-banner {
   height: auto;
   aspect-ratio: auto;
   background: #0a090c;
 }
-.ringside .csw-banner::after {
-  background: repeating-linear-gradient(0deg, transparent 0 8px, #d22236 9px 12px);
-  inset: auto 0 0;
-  height: 36px;
-  transform: skewY(-5deg);
-  transform-origin: left;
-  mask-image: linear-gradient(90deg, transparent 25%, black);
-}
+.ringside .csw-banner::after { content: none; }
 .ring-action {
   position: absolute;
   top: 0;
@@ -633,9 +623,9 @@ blockquote { margin: 1.5rem 0; border-left: 3px solid var(--csw-red); padding: .
   gap: 0 20px;
   align-items: center;
   justify-items: start;
-  padding-block: 24px 40px;
+  padding-block: 16px 21px;
 }
-.ringside .brand-logo { width: 78px; }
+.ringside .brand-logo { width: 52px; }
 .season-link {
   font: 400 1.1rem var(--display);
   color: var(--csw-gold-bright);
@@ -645,14 +635,15 @@ blockquote { margin: 1.5rem 0; border-left: 3px solid var(--csw-red); padding: .
 }
 .ringside h1, .ringside p, .ringside .action-row { grid-column: 1 / -1; }
 .ringside h1 {
-  font: 400 clamp(4rem, 7.65vw, 6.7rem)/1.02 var(--display);
+  font: 400 clamp(2.8rem, 5vw, 4.3rem)/1.02 var(--display);
   text-transform: uppercase;
   letter-spacing: -.012em;
-  margin: 20px 0 0 .11em;
+  margin: 10px 0 0 .11em;
   transform: skewX(-8deg);
   text-shadow: -4px 5px #941829, 0 5px 25px #000;
 }
-.ringside p { margin: 20px 0 0; font-weight: 600; text-shadow: 0 1px 5px black; }
+.ringside p { margin: 10px 0 0; font-weight: 600; text-shadow: 0 1px 5px black; }
+.ringside .action-row { margin-top: 12px; }
 .action-row a { gap: 10px; font-size: .92rem; border-radius: 3px; }
 .action-row .button-secondary { background: #0a090cbb; border-color: #ffffff78; }
 .csw-navigation { background: #191a20; }
@@ -695,24 +686,25 @@ blockquote { margin: 1.5rem 0; border-left: 3px solid var(--csw-red); padding: .
 .roster-browser .table-scroll, .roster-chips button, .roster-search input { border-radius: 4px; }
 .roster-search input::placeholder { color: var(--csw-muted); }
 @media (max-width: 768px) {
-  .csw-banner { height: clamp(155px, 47vw, 240px); aspect-ratio: auto; }
+  .csw-banner { height: clamp(88px, 25vw, 120px); }
   .banner-section { display: none; }
   .roster-art { left: 55%; }
-  .csw-masthead:not(.ringside) .brand-logo { width: clamp(50px, 14vw, 88px); }
-  .ringside .banner-inner { padding-block: 16px 26px; gap: 0 12px; }
-  .ringside .brand-logo { width: 62px; }
-  .season-link { position: absolute; top: 84px; left: 20px; font-size: .9rem; padding: 1px 5px; background: #0a090cdb; }
+  .csw-masthead:not(.ringside) .brand-logo { width: clamp(46px, 14vw, 72px); }
+  .ringside .banner-inner { padding-block: 12px 16px; gap: 0 10px; }
+  .ringside .brand-logo { width: 44px; }
+  .season-link { font-size: .9rem; padding: 1px 6px; background: #0a090cdb; }
   .ring-action {
     left: auto;
-    right: -4%;
+    right: max(-17%, -72px);
     margin: 0;
-    width: 90%;
-    height: auto;
-    mask-image: linear-gradient(90deg, transparent 3%, black 25%), linear-gradient(black 62%, transparent);
+    width: min(98%, 492px);
+    height: 78%;
+    object-fit: cover;
+    mask-image: linear-gradient(90deg, transparent 9%, black 36%), linear-gradient(black 62%, transparent);
     mask-composite: intersect;
   }
-  .ringside h1 { font-size: clamp(2.65rem, 11vw, 4.7rem); margin-top: 23vw; }
-  .ringside p { font-size: .86rem; margin-top: 16px; }
+  .ringside h1 { font-size: clamp(1.95rem, 8.6vw, 3.2rem); margin-top: 14px; }
+  .ringside p { font-size: .82rem; margin-top: 12px; }
   .action-row { gap: 8px; margin-top: 18px; }
   .action-row a { font-size: .8rem; padding: 10px 12px; min-height: 44px; }
   .league-team { padding: 14px 12px; gap: 12px; }

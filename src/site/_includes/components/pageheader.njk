@@ -4,9 +4,9 @@
 <header class="csw-masthead{% if isHome %} ringside{% endif %}">
   <div class="csw-banner" style="--banner-position: {{ banner.position }}">
     {% if isHome %}
-    <img class="ring-action" src="/choke-slam-wrestling/img/ringside.webp" alt="" width="1536" height="900" loading="eager" fetchpriority="high">
+    <img class="ring-action" src="/choke-slam-wrestling/img/ringside.webp?v=suplex" alt="" width="1600" height="720" loading="eager" fetchpriority="high">
     {% elif banner.image == section.banner %}
-    <img class="roster-art" src="/choke-slam-wrestling/img/banners/ringside-{{ section.key }}.webp" alt="" width="2400" height="480" loading="eager" fetchpriority="high">
+    <img class="roster-art" src="/choke-slam-wrestling/img/banners/ringside-{{ section.key }}.webp?v=match" alt="" width="2520" height="360" loading="eager" fetchpriority="high">
     {% else %}
     <div class="banner-backdrop" style="background-image: url('{{ banner.image }}')" aria-hidden="true"></div>
     <img id="csw-banner-img" src="{{ banner.image }}" alt="" width="1536" height="1024" fetchpriority="high" loading="eager">

@@ -1,0 +1,18 @@
+{% set current = page.url | cswSection %}
+{% set art = page.url | cswHeader({headerImage: headerImage, headerPosition: headerPosition}) %}
+{% set photos = {
+  start: ['Brock_Lesnar_German_Suplex.jpg', 'Miguel Discart', 'by-sa/2.0'],
+  events: ['WrestleMania_32_2016-04-03_22-43-39_ILCE-6000_DSC01250_(27385135824).jpg', 'Miguel Discart', 'by-sa/2.0'],
+  teams: ['Bucks_vs_ANX.jpg', 'Anton Jackson', 'by-sa/2.0'],
+  highlights: ['Bucks_vs_ANX_2.jpg', 'Anton Jackson', 'by-sa/2.0'],
+  titles: ['Chokeslam_on....jpg', 'Vishal Somaiya', 'by-sa/2.0'],
+  s08: ['Okada_Dropkick.jpg', 'ゾーヒョー', 'by-sa/4.0'],
+  roster: ['The_Rock_and_Undertaker,_WrestleMania_XL.jpg', 'Diego Serrano', 'by/2.0'],
+  stats: ['Bryan_Danielson_v_Kazuchika_Okada,_AEW_Forbidden_Door_2023,_2023-06-25_08.jpg', 'Crisco 1492', 'by-sa/4.0'],
+  home: ['WrestleMania_31_2015-03-29_19-40-40_ILCE-6000_DSC09661_(17930245359).jpg', 'Miguel Discart', 'by-sa/2.0']
+} %}
+{% set photo = photos.start if isHome else photos[current.key] %}
+{% if photo and (isHome or art.image == current.banner) %}
+  <small>Banner: <a href="https://commons.wikimedia.org/wiki/File:{{ photo[0] }}">{{ photo[1] }}</a>
+    (bearbeitet, <a href="https://creativecommons.org/licenses/{{ photo[2] }}/">CC {{ photo[2] | replace('/', ' ') | upper }}</a>)</small>
+{% endif %}

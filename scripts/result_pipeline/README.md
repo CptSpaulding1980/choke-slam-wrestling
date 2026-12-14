@@ -1,10 +1,25 @@
 # CSW result pipeline — verified installed source snapshots
 
 These two scripts are the single production source. Since 2026-12-10 the
-nightly `chokeslam_cron.sh` runs them directly from this repo (after its
-`git reset --hard origin/main`). The files with the same names under
+nightly `chokeslam_cron.sh` runs them directly from this repo on `origin/main`.
+The files with the same names under
 `/Users/homeserver/.hermes/profiles/hermes-wrestling/scripts/` are only
 forwarders to these files; never edit or re-install copies there.
+
+`data/team-rosters.json` is the current verified sheet cache. `data/team-history.json`
+is the cumulative membership archive, keyed by season and the stable team key.
+Only validated live sheet updates extend it. Never rebuild it from the current
+roster or from a series of cached drafts: the S08 Dean Malenko pick was revoked
+in favour of Kevin Nash. Historical corrections are deliberate manual commits.
+Season 1 comes from the original lineups and match cards. Seasons 2–7 use the
+Roster Overview reconciled with event sheets, including Philipp's Path of God
+in season 6. Season 8 also includes confirmed roster changes.
+
+Generate chart data in `src/site/img/charts` before building. Run
+`node scripts/csw_publish_guard.js --nightly` after staging a data refresh,
+before committing. This checks changes against HEAD, including archive losses.
+GitHub Pages independently verifies the build and compares automated results
+commits with their parent before deployment.
 
 For `RoyalRumble=true` the saved slots are the full roster only when they match
 the official result: the WinnerString wrestler holds a slot and `N other

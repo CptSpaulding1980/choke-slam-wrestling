@@ -161,20 +161,18 @@ class TeamSheetTests(unittest.TestCase):
         first, second = list(site_sync.TEAM_CONFIG)[:2]
         with tempfile.TemporaryDirectory() as directory:
             repo = Path(directory)
-            path = repo / site_sync.CACHE_RELATIVE_PATH
+            path = repo / site_sync.HISTORY_RELATIVE_PATH
 
             def sync(season, left, right):
                 result = site_sync.TeamSheetResult(
                     f"Choke Slam Wrestling S{season}", {}, {first: [left], second: [right]}
                 )
                 site_sync._write_team_cache(repo, result, {}, "sheet")
-                return json.loads(path.read_text())["history"]
+                return json.loads(path.read_text())
 
             sync(8, "Alice", "Bob")
-            # First run after upgrading an existing roster-only cache.
-            legacy = json.loads(path.read_text())
-            del legacy["history"]
-            path.write_text(json.dumps(legacy))
+            # Replacing a generated cache must not lose the old roster.
+            (repo / site_sync.CACHE_RELATIVE_PATH).unlink()
             history = sync(8, "Bob", "Alice")
             self.assertEqual(history["S08"][first], ["Alice", "Bob"])
             self.assertEqual(history["S08"][second], ["Alice", "Bob"])
@@ -186,6 +184,24 @@ class TeamSheetTests(unittest.TestCase):
             self.assertNotIn("Alice", table)
             self.assertIn("<td>Bob</td><td>S08</td>", table)
             self.assertIn("Alice", page)
+
+    def test_withdrawn_draft_cannot_return_from_an_older_sheet(self):
+        team = "Militanter Mummenschanz"
+        with tempfile.TemporaryDirectory() as directory:
+            repo = Path(directory)
+
+            def save(name, date):
+                result = site_sync.TeamSheetResult("Choke Slam Wrestling S8", {}, {team: [name]})
+                return site_sync._write_team_cache(repo, result, {"modifiedTime": date}, "s8")
+
+            self.assertTrue(save("Kevin Nash", "2026-12-01T16:02:06.826Z"))
+            self.assertFalse(save("Dean Malenko", "2026-11-23T22:21:41.943Z"))
+            self.assertEqual(site_sync._load_team_cache(repo).teams[team], ["Kevin Nash"])
+            archive = repo / site_sync.HISTORY_RELATIVE_PATH
+            self.assertEqual(json.loads(archive.read_text())["S08"][team], ["Kevin Nash"])
+            archive.unlink()
+            with self.assertRaisesRegex(RuntimeError, "history missing"):
+                save("Alice", "2026-12-02T00:00:00Z")
 
     def test_historical_ring_names_do_not_duplicate_an_active_member(self):
         team = "Militanter Mummenschanz"

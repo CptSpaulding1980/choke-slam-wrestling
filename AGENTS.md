@@ -11,6 +11,8 @@ Stand 10.12.2026. Gilt für alle automatischen Läufe und Agenten in diesem Repo
 | Pipeline-Code | gemeinsam, nur über `origin/main` | `scripts/**`, `tests/**` |
 
 - Daten werden bei jedem Lauf überschrieben – gewollt.
+- Ausnahme: `data/team-history.json` ist ein fortlaufendes Archiv. Nur ergänzen, nicht aus dem aktuellen Kader ersetzen. Korrekturen nur gezielt auf Hendriks Wunsch. `data/team-rosters.json` bleibt der aktuelle Stand.
+- Datenläufe dürfen nur Notes, Daten, generierte Charts (`src/site/img/charts/`), Export und Build-Ausgabe veröffentlichen. Nach dem Build und Staging `node scripts/csw_publish_guard.js --nightly` ausführen. Kein `git add .`.
 - Design entsteht zur Renderzeit (`enhanceContent` in `src/helpers/cswDesign.js`). Darum bleibt es bei neuen Daten erhalten, solange die Generatoren ihr Format beibehalten.
 - Design-Dateien nur auf ausdrücklichen Wunsch von Hendrik ändern und das im Commit vermerken.
 

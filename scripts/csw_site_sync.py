@@ -15,6 +15,7 @@ import re
 import sys
 import xml.etree.ElementTree as ET
 from dataclasses import dataclass
+from datetime import datetime
 from html.parser import HTMLParser
 from io import BytesIO
 from pathlib import Path
@@ -31,6 +32,7 @@ DEFAULT_CREDENTIALS = Path(
 )
 TEAM_SHEET_NAME = "Choke Slam Wrestling S8"
 CACHE_RELATIVE_PATH = Path("data/team-rosters.json")
+HISTORY_RELATIVE_PATH = Path("data/team-history.json")
 
 MANAGER_TO_TEAM = {
     "Pascal": "Saint Rebel Radicalz",
@@ -233,26 +235,38 @@ def _wrestler_catalog(repo: Path) -> Tuple[Set[str], Mapping[str, dict]]:
     return names, metadata
 
 
+def _write_json(path: Path, payload: dict) -> None:
+    temporary = path.with_suffix(".json.tmp")
+    temporary.write_text(json.dumps(payload, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+    temporary.replace(path)
+
+
 def _write_team_cache(
     repo: Path,
     result: TeamSheetResult,
     source_metadata: Mapping[str, object],
     sheet_id: str,
-) -> None:
+) -> bool:
     cache_path = repo / CACHE_RELATIVE_PATH
     cache_path.parent.mkdir(parents=True, exist_ok=True)
     previous = json.loads(cache_path.read_text(encoding="utf-8")) if cache_path.exists() else {}
-    history = previous.get("history", {})
-    # Keep both ends of a transfer, including the last roster before a season change.
-    for tab, teams in ((previous.get("tab_name"), previous.get("teams")), (result.tab_name, result.teams)):
-        if not teams:
-            continue
-        match = re.search(r"\bS(\d+)\s*$", tab or "", re.I)
-        if not match:
-            raise ValueError(f"Cannot determine roster season from {tab!r}")
-        season = history.setdefault(f"S{int(match[1]):02d}", {})
-        for team, members in teams.items():
-            season[team] = sorted(set(season.get(team, [])) | set(members), key=str.casefold)
+    if previous.get("sheet_id") == sheet_id and previous.get("source_modified"):
+        stamp = source_metadata.get("modifiedTime")
+        prior = datetime.fromisoformat(previous["source_modified"].replace("Z", "+00:00"))
+        if not stamp or datetime.fromisoformat(str(stamp).replace("Z", "+00:00")) < prior:
+            return False
+    match = re.search(r"\bS(\d+)\s*$", result.tab_name, re.I)
+    if not match:
+        raise ValueError(f"Cannot determine roster season from {result.tab_name!r}")
+    # Only a validated live roster may extend the archive. A fallback cache or
+    # an old draft (including the withdrawn Malenko pick) is never re-imported.
+    archive = repo / HISTORY_RELATIVE_PATH
+    if previous and not archive.exists():
+        raise RuntimeError("Team history missing; refusing to replace it with a single roster")
+    history = json.loads(archive.read_text(encoding="utf-8")) if archive.exists() else {}
+    season = history.setdefault(f"S{int(match[1]):02d}", {})
+    for team, members in result.teams.items():
+        season[team] = sorted(set(season.get(team, [])) | set(members), key=str.casefold)
     payload = {
         "sheet_id": sheet_id,
         "sheet_gid": DEFAULT_SHEET_GID,
@@ -261,9 +275,10 @@ def _write_team_cache(
         "source_modified": source_metadata.get("modifiedTime"),
         "colour_to_manager": dict(result.colour_to_manager),
         "teams": dict(result.teams),
-        "history": history,
     }
-    cache_path.write_text(json.dumps(payload, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+    _write_json(archive, history)
+    _write_json(cache_path, payload)
+    return True
 
 
 def _load_team_cache(repo: Path) -> TeamSheetResult:
@@ -342,8 +357,8 @@ def team_history_html(team, active, history, metadata):
 
 def update_team_pages(repo: Path, result: TeamSheetResult) -> int:
     names, wrestler_metadata = _wrestler_catalog(repo)
-    cache = repo / CACHE_RELATIVE_PATH
-    history = json.loads(cache.read_text(encoding="utf-8")).get("history", {}) if cache.exists() else {}
+    archive = repo / HISTORY_RELATIVE_PATH
+    history = json.loads(archive.read_text(encoding="utf-8")) if archive.exists() else {}
     resolved_total = 0
     for team, members in result.teams.items():
         config = TEAM_CONFIG[team]
@@ -837,8 +852,11 @@ def sync_all(repo: Path, credentials: Path, sheet_id: str, *, preserve_orphans: 
         source = "validated cache"
     else:
         teams = extract_team_rosters(workbook, names)
-        _write_team_cache(repo, teams, metadata, sheet_id)
-        source = f"live XLSX {metadata.get('name')} ({metadata.get('modifiedTime')})"
+        if _write_team_cache(repo, teams, metadata, sheet_id):
+            source = f"live XLSX {metadata.get('name')} ({metadata.get('modifiedTime')})"
+        else:
+            teams = _load_team_cache(repo)
+            source = "validated cache (ignored older worksheet)"
     removed = prune_orphan_notes(repo, preserve=preserve_orphans)
     if preserve_orphans:
         print("Preserving orphan notes (explicit --preserve-orphans)")

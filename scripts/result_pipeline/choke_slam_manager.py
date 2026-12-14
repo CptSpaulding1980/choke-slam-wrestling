@@ -38,8 +38,8 @@ GIT_REPO_DIR = os.environ.get("CHOKE_SLAM_REPO", os.path.expanduser("~/repos/cho
 sys.path.insert(0, os.path.join(GIT_REPO_DIR, 'scripts'))
 from csw_poster_preflight import preserved_event_prefix
 NOTES_BASE_DIR = os.path.join(GIT_REPO_DIR, "src/site/notes") 
-# Website First: Bilder in den globalen Image-Ordner
-IMG_BASE_DIR = os.path.join(GIT_REPO_DIR, "docs/img")
+# Eleventy copies src/site/img over docs/img. Generate charts at the source.
+IMG_BASE_DIR = os.path.join(GIT_REPO_DIR, "src/site/img")
 CHART_DIR = os.path.join(IMG_BASE_DIR, "charts")
 
 PATHS = {
@@ -104,11 +104,12 @@ def push_to_github():
         f.write(datetime.now().strftime("%Y-%m-%d %H:%M:%S"))
     subprocess.run(["git", "add", ".last_run"], cwd=GIT_REPO_DIR, check=False)
     try:
-        subprocess.run(["git", "add", "."], cwd=GIT_REPO_DIR, check=True)
-        status = subprocess.run(["git", "status", "--porcelain"], cwd=GIT_REPO_DIR, capture_output=True, text=True)
+        paths = ["src/site/notes", "src/site/img/charts", ".last_run"]
+        subprocess.run(["git", "add", "--", *paths], cwd=GIT_REPO_DIR, check=True)
+        status = subprocess.run(["git", "diff", "--cached", "--name-only", "--", *paths], cwd=GIT_REPO_DIR, capture_output=True, text=True)
         if status.stdout.strip():
             ts = datetime.now().strftime("%Y-%m-%d %H:%M")
-            subprocess.run(["git", "commit", "-m", f"Auto-Update: Wrestling Ergebnisse {ts}"], cwd=GIT_REPO_DIR, check=True)
+            subprocess.run(["git", "commit", "-m", f"Auto-Update: Wrestling Ergebnisse {ts}", "--only", "--", *paths], cwd=GIT_REPO_DIR, check=True)
             subprocess.run(["git", "push"], cwd=GIT_REPO_DIR, check=True)
             print("✅ Erfolgreich gepusht!")
         else:

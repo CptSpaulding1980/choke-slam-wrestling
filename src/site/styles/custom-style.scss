@@ -664,6 +664,20 @@ blockquote { margin: 1.5rem 0; border-left: 3px solid var(--csw-red); padding: .
   transform: skewX(-14deg);
   background: linear-gradient(90deg, var(--csw-red) 24%, transparent 24% 38%, var(--csw-red) 38% 62%, transparent 62% 76%, var(--csw-red) 76%);
 }
+.team-seasons {
+  padding: 12px 16px;
+  background: var(--csw-card);
+  border-left: 3px solid var(--csw-red);
+  summary { cursor: pointer; color: var(--csw-gold-bright); font-weight: 650; }
+  ul { padding: 0; list-style: none; }
+  li { border-top: 1px solid var(--csw-border); padding-top: 12px; margin-top: 12px; }
+}
+.content .team-history {
+  min-width: 0;
+  td { vertical-align: middle; }
+  th { white-space: normal; }
+  td:last-child { color: var(--csw-muted); }
+}
 .league-teams { padding-top: 0; border-top: 0; }
 .league-team {
   background: linear-gradient(105deg, var(--team-ink) 0%, var(--csw-card) 45%);

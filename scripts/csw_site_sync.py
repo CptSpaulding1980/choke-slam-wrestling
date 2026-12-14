@@ -241,6 +241,18 @@ def _write_team_cache(
 ) -> None:
     cache_path = repo / CACHE_RELATIVE_PATH
     cache_path.parent.mkdir(parents=True, exist_ok=True)
+    previous = json.loads(cache_path.read_text(encoding="utf-8")) if cache_path.exists() else {}
+    history = previous.get("history", {})
+    # Keep both ends of a transfer, including the last roster before a season change.
+    for tab, teams in ((previous.get("tab_name"), previous.get("teams")), (result.tab_name, result.teams)):
+        if not teams:
+            continue
+        match = re.search(r"\bS(\d+)\s*$", tab or "", re.I)
+        if not match:
+            raise ValueError(f"Cannot determine roster season from {tab!r}")
+        season = history.setdefault(f"S{int(match[1]):02d}", {})
+        for team, members in teams.items():
+            season[team] = sorted(set(season.get(team, [])) | set(members), key=str.casefold)
     payload = {
         "sheet_id": sheet_id,
         "sheet_gid": DEFAULT_SHEET_GID,
@@ -249,6 +261,7 @@ def _write_team_cache(
         "source_modified": source_metadata.get("modifiedTime"),
         "colour_to_manager": dict(result.colour_to_manager),
         "teams": dict(result.teams),
+        "history": history,
     }
     cache_path.write_text(json.dumps(payload, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
 
@@ -271,8 +284,66 @@ def _slug_from_frontmatter(frontmatter: Mapping[str, object], name: str) -> str:
     return match.group(1)
 
 
+# Keep the ring name used that season, but count a returning wrestler only once.
+HISTORY_IDENTITIES = {
+    "Diesel": "Kevin Nash",
+    "Cesaro": "Claudio Castagnoli",
+    "Johnny TV": "Johnny Mundo",
+    "Mankind": "Mick Foley",
+    "Killshot": "Swerve Strickland",
+    "Consequences Creed": "Xavier Woods",
+    "Vader": "Big Van Vader",
+}
+
+
+def team_history_html(team, active, history, metadata):
+    def identity(name):
+        return HISTORY_IDENTITIES.get(name, name)
+
+    def link(name):
+        label = html.escape(name)
+        profile = metadata.get(name) or metadata.get(identity(name))
+        if not profile:
+            return label
+        slug = _slug_from_frontmatter(profile, name)
+        return f'<a href="/choke-slam-wrestling/wrestler/{html.escape(slug, quote=True)}/">{label}</a>'
+
+    current = {identity(name) for name in active}
+    seasons = {}
+    rosters = []
+    for season in sorted(history, key=lambda key: int(key[1:]), reverse=True):
+        members = history[season].get(team, [])
+        if not members:
+            continue
+        title = f"Season {int(season[1:])}"
+        if season == "S06" and team == "Militanter Mummenschanz":
+            title += " · Path of God"
+        rosters.append(f"<li><strong>{title}</strong><br>{', '.join(map(link, members))}</li>")
+        for name in members:
+            person = identity(name)
+            if person not in current:
+                seasons.setdefault(person, {}).setdefault(name, []).append(season)
+    if not rosters:
+        return ""
+    rows = []
+    for names in sorted(seasons.values(), key=lambda names: next(iter(names)).casefold()):
+        labels = " / ".join(map(link, names))
+        years = sorted({season for entries in names.values() for season in entries}, key=lambda s: int(s[1:]))
+        rows.append(f"<tr><td>{labels}</td><td>{', '.join(years)}</td></tr>")
+    return (
+        '\n<h2 id="history">History</h2>\n'
+        f'<p>{len(rows)} ehemalige Mitglieder im Team von {html.escape(TEAM_CONFIG[team]["manager"])}.</p>\n'
+        '<details class="team-seasons"><summary>Kader nach Season · inklusive aktueller Mitglieder</summary>\n<ul>\n'
+        + "\n".join(rosters) + "\n</ul>\n</details>\n\n"
+        + '<table class="team-history"><thead><tr><th>Ehemalige Mitglieder</th><th>Seasons</th></tr></thead><tbody>\n'
+        + "\n".join(rows) + "\n</tbody></table>\n"
+    )
+
+
 def update_team_pages(repo: Path, result: TeamSheetResult) -> int:
     names, wrestler_metadata = _wrestler_catalog(repo)
+    cache = repo / CACHE_RELATIVE_PATH
+    history = json.loads(cache.read_text(encoding="utf-8")).get("history", {}) if cache.exists() else {}
     resolved_total = 0
     for team, members in result.teams.items():
         config = TEAM_CONFIG[team]
@@ -314,12 +385,14 @@ def update_team_pages(repo: Path, result: TeamSheetResult) -> int:
             + "</div>\n\n"
             + "## Entrance Theme\n"
             + '<audio controls preload="none"><source src="https://github.com/CptSpaulding1980/choke-slam-wrestling/releases/download/audio/{}" type="audio/mpeg"></audio>\n\n'.format(config["audio"])
+            + ('<p><a href="#history">Zur Team-History</a></p>\n\n' if history else "")
             + "## Aktuelles Team\n"
             + TEAM_START + "\n"
             + '<div class="team-roster-grid">\n'
             + "\n".join(cards)
             + "\n</div>\n"
             + TEAM_END + "\n"
+            + team_history_html(team, members, history, wrestler_metadata)
         )
         (repo / "src/site/notes/Teams" / f"{team}.md").write_text(source, encoding="utf-8")
     return resolved_total

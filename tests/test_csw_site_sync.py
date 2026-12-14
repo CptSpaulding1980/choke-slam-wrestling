@@ -157,6 +157,47 @@ class TeamSheetTests(unittest.TestCase):
             payload = json.loads((repo / "data/team-rosters.json").read_text(encoding="utf-8"))
         self.assertEqual(payload["sheet_id"], "custom-sheet-id")
 
+    def test_history_survives_transfers_returns_and_season_changes(self):
+        first, second = list(site_sync.TEAM_CONFIG)[:2]
+        with tempfile.TemporaryDirectory() as directory:
+            repo = Path(directory)
+            path = repo / site_sync.CACHE_RELATIVE_PATH
+
+            def sync(season, left, right):
+                result = site_sync.TeamSheetResult(
+                    f"Choke Slam Wrestling S{season}", {}, {first: [left], second: [right]}
+                )
+                site_sync._write_team_cache(repo, result, {}, "sheet")
+                return json.loads(path.read_text())["history"]
+
+            sync(8, "Alice", "Bob")
+            # First run after upgrading an existing roster-only cache.
+            legacy = json.loads(path.read_text())
+            del legacy["history"]
+            path.write_text(json.dumps(legacy))
+            history = sync(8, "Bob", "Alice")
+            self.assertEqual(history["S08"][first], ["Alice", "Bob"])
+            self.assertEqual(history["S08"][second], ["Alice", "Bob"])
+            history = sync(9, "Alice", "Bob")
+            self.assertEqual(history["S09"][first], ["Alice"])
+            self.assertEqual(history, sync(9, "Alice", "Bob"))
+            page = site_sync.team_history_html(first, ["Alice"], history, {})
+            table = page.split("</details>")[1]
+            self.assertNotIn("Alice", table)
+            self.assertIn("<td>Bob</td><td>S08</td>", table)
+            self.assertIn("Alice", page)
+
+    def test_historical_ring_names_do_not_duplicate_an_active_member(self):
+        team = "Militanter Mummenschanz"
+        history = {"S02": {team: ["Diesel", "Big Van Vader"]}, "S08": {team: ["Kevin Nash"]}}
+        profiles = {"Big Van Vader": {"permalink": "/wrestler/big-van-vader/"}}
+        page = site_sync.team_history_html(team, ["Kevin Nash"], history, profiles)
+        table = page.split("</details>")[1]
+        self.assertIn("Diesel", page)
+        self.assertNotIn("Diesel", table)
+        self.assertNotIn("Kevin Nash", table)
+        self.assertIn('href="/choke-slam-wrestling/wrestler/big-van-vader/"', table)
+
 
 class EventRedirectTests(unittest.TestCase):
     def test_valid_redirect_is_not_counted_as_second_event(self):

@@ -5,12 +5,12 @@ title: Masahiro Chono
 tags:
 - wrestler
 img: https://github.com/CptSpaulding1980/choke-slam-wrestling/releases/download/images/Masahiro_Chono.png
-matches: 17
-wins: 9
-losses: 8
+matches: 19
+wins: 10
+losses: 9
 draws: 0
-win_percent: 52.9
-avg_rating: 88.47
+win_percent: 52.6
+avg_rating: 87.58
 ---
 
 # Masahiro Chono
@@ -27,26 +27,26 @@ avg_rating: 88.47
 ## Karriere-Statistiken
 | Matches | Siege | Niederlagen | Draws | Win % | Ø Rating |
 |---|---|---|---|---|---|
-| 17 | 9 | 8 | 0 | 52.9% | 88.47 |
+| 19 | 10 | 9 | 0 | 52.6% | 87.58 |
 
 ### Advanced Stats
 | Record | Form | Facts |
 |:---:|---|---|
-| <img src="/img/charts/masahiro-chono_stats.png" width="200"> | **✅✅❌✅✅**<br>**Win:** Choke Slam Trios Championship: Militanter Mummenschanz vs. Saint Rebel Radicalz in [[Events/2026-11-23 - S08E04_Royal Rumble\|S08E04_Royal Rumble]] (2026-11-23)<br>**Win:** Masahiro Chono vs. Cesaro  vs. Kazuchika Okada in [[Events/2026-11-23 - S08E04_Royal Rumble\|S08E04_Royal Rumble]] (2026-11-23)<br>**Loss:** Choke Slam International Championship: Steve Austin vs. Masahiro Chono (c) in [[Events/2026-11-23 - S08E04_Royal Rumble\|S08E04_Royal Rumble]] (2026-11-23)<br>**Win:** Militanter Mummenschanz vs. Sweet 'n Sour Elite in [[Events/2026-11-23 - S08E04_Royal Rumble\|S08E04_Royal Rumble]] (2026-11-23)<br>**Win:** Choke Slam International Championship: Will Ospreay vs. Matanza Cueto vs. Masahiro Chono (c) in [[Events/2026-10-26 - S08E03_Tribute to the Bastard\|S08E03_Tribute to the Bastard]] (2026-10-26)<br> | **Nemesis:** [[Wrestler/Cesaro\|Cesaro]]<br>**Partner:** [[Wrestler/Mick Foley\|Mick Foley]]<br>**Best Match:** 108% vs. Masahiro Chono vs. Cesaro  vs. Kazuchika Okada |
+| <img src="/img/charts/masahiro-chono_stats.png" width="200"> | **❌✅✅✅❌**<br>**Loss:** Big Van Vader, The Miz, Chris Benoit & Davey Boy Smith vs. Goldust, Toshiaki Kawada, John Cena & Masahiro Chono in [[Events/2026-12-03 - S08E05_Deadly Dimensions\|S08E05_Deadly Dimensions]] (2026-12-03)<br>**Win:** Goldust, Toshiaki Kawada, John Cena & Masahiro Chono vs. Arn Anderson, Satoshi Kojima, Brock Lesnar & Booker T in [[Events/2026-12-03 - S08E05_Deadly Dimensions\|S08E05_Deadly Dimensions]] (2026-12-03)<br>**Win:** Choke Slam Trios Championship: Militanter Mummenschanz vs. Saint Rebel Radicalz in [[Events/2026-11-23 - S08E04_Royal Rumble\|S08E04_Royal Rumble]] (2026-11-23)<br>**Win:** Masahiro Chono vs. Cesaro  vs. Kazuchika Okada in [[Events/2026-11-23 - S08E04_Royal Rumble\|S08E04_Royal Rumble]] (2026-11-23)<br>**Loss:** Choke Slam International Championship: Steve Austin vs. Masahiro Chono (c) in [[Events/2026-11-23 - S08E04_Royal Rumble\|S08E04_Royal Rumble]] (2026-11-23)<br> | **Nemesis:** [[Wrestler/Cesaro\|Cesaro]]<br>**Partner:** [[Wrestler/Mick Foley\|Mick Foley]]<br>**Best Match:** 108% vs. Masahiro Chono vs. Cesaro  vs. Kazuchika Okada |
 
 ## Häufigste Gegner
 - [[Wrestler/Cesaro\|Cesaro]] (3x)
+- [[Wrestler/Satoshi Kojima\|Satoshi Kojima]] (3x)
 - [[Wrestler/Kazuchika Okada\|Kazuchika Okada]] (3x)
-- [[Wrestler/Matanza Cueto\|Matanza Cueto]] (3x)
-- [[Wrestler/Will Ospreay\|Will Ospreay]] (3x)
-- [[Wrestler/Satoshi Kojima\|Satoshi Kojima]] (2x)
+- [[Wrestler/The Miz\|The Miz]] (3x)
+- [[Wrestler/Chris Benoit\|Chris Benoit]] (3x)
 
 ## Häufigste Partner
 - [[Wrestler/Mick Foley\|Mick Foley]] (2x)
 - [[Wrestler/Kevin Nash\|Kevin Nash]] (2x)
 - [[Wrestler/SANADA\|SANADA]] (2x)
-- [[Wrestler/Randy Orton\|Randy Orton]] (1x)
-- [[Wrestler/Yokozuna\|Yokozuna]] (1x)
+- [[Wrestler/Goldust\|Goldust]] (2x)
+- [[Wrestler/Toshiaki Kawada\|Toshiaki Kawada]] (2x)
 
 ## Top Matches
 - 108%: [[Wrestler/Masahiro Chono\|Masahiro Chono]] vs. [[Wrestler/Cesaro\|Cesaro]]  vs. [[Wrestler/Kazuchika Okada\|Kazuchika Okada]] in [[Events/2026-11-23 - S08E04_Royal Rumble\|S08E04_Royal Rumble]] (2026-11-23)

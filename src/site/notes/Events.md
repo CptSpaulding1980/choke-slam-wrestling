@@ -8,6 +8,7 @@ title: Events
 
 | Date | Event | Matches |
 |---|---|---|
+| 2026-12-03 | [[Events/2026-12-03 - S08E05_Deadly Dimensions\|S08E05_Deadly Dimensions]] | 16 |
 | 2026-11-23 | [[Events/2026-11-23 - S08E04_Royal Rumble\|S08E04_Royal Rumble]] | 12 |
 | 2026-10-26 | [[Events/2026-10-26 - S08E03_Tribute to the Bastard\|S08E03_Tribute to the Bastard]] | 21 |
 | 2026-09-14 | [[Events/2026-09-14 - S08E02_All In\|S08E02_All In]] | 15 |

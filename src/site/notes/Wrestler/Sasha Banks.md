@@ -5,12 +5,12 @@ title: Sasha Banks
 tags:
 - wrestler
 img: https://github.com/CptSpaulding1980/choke-slam-wrestling/releases/download/images/Sasha_Banks.png
-matches: 23
-wins: 14
+matches: 24
+wins: 15
 losses: 7
 draws: 2
-win_percent: 60.9
-avg_rating: 87.57
+win_percent: 62.5
+avg_rating: 87.5
 ---
 
 # Sasha Banks
@@ -27,12 +27,12 @@ avg_rating: 87.57
 ## Karriere-Statistiken
 | Matches | Siege | Niederlagen | Draws | Win % | Ø Rating |
 |---|---|---|---|---|---|
-| 23 | 14 | 7 | 2 | 60.9% | 87.57 |
+| 24 | 15 | 7 | 2 | 62.5% | 87.50 |
 
 ### Advanced Stats
 | Record | Form | Facts |
 |:---:|---|---|
-| <img src="/img/charts/sasha-banks_stats.png" width="200"> | **✅❌❌✅✅**<br>**Win:** Choke Slam Womens Championship: Megumi Kudo vs. Sasha Banks (c) in [[Events/2026-09-14 - S08E02_All In\|S08E02_All In]] (2026-09-14)<br>**Win:** Choke Slam Womens Championship: Awesome Kong vs. Lady Apache vs. Sasha Banks (c) in [[Events/2026-06-23 - S07E12_ChokeSlamMania VII\|S07E12_ChokeSlamMania VII]] (2026-06-23)<br>**Loss:** Champion vs. Champion - Non Title: Sasha Banks vs. Steve Austin in [[Events/2026-06-16 - S07E11_Tanzt!DerKönigHatLaune\|S07E11_Tanzt!DerKönigHatLaune]] (2026-06-16)<br>**Loss:** Sweet 'n Sour Elite vs. Fallon Henley, Finn Bálor, & KUSHIDA in [[Events/2026-06-16 - S07E11_Tanzt!DerKönigHatLaune\|S07E11_Tanzt!DerKönigHatLaune]] (2026-06-16)<br>**Win:** Lady Apache vs. Sasha Banks in [[Events/2026-06-16 - S07E11_Tanzt!DerKönigHatLaune\|S07E11_Tanzt!DerKönigHatLaune]] (2026-06-16)<br> | **Nemesis:** [[Wrestler/Lady Apache\|Lady Apache]]<br>**Partner:** [[Wrestler/Jon Moxley\|Jon Moxley]]<br>**Best Match:** 100% vs. Chris Jericho vs. Daniel Bryan vs. Sasha Banks |
+| <img src="/img/charts/sasha-banks_stats.png" width="200"> | **❌❌✅✅✅**<br>**Win:** Choke Slam Womens Championship: Megumi Kudo vs. Sasha Banks (c) in [[Events/2026-12-03 - S08E05_Deadly Dimensions\|S08E05_Deadly Dimensions]] (2026-12-03)<br>**Win:** Choke Slam Womens Championship: Megumi Kudo vs. Sasha Banks (c) in [[Events/2026-09-14 - S08E02_All In\|S08E02_All In]] (2026-09-14)<br>**Win:** Choke Slam Womens Championship: Awesome Kong vs. Lady Apache vs. Sasha Banks (c) in [[Events/2026-06-23 - S07E12_ChokeSlamMania VII\|S07E12_ChokeSlamMania VII]] (2026-06-23)<br>**Loss:** Champion vs. Champion - Non Title: Sasha Banks vs. Steve Austin in [[Events/2026-06-16 - S07E11_Tanzt!DerKönigHatLaune\|S07E11_Tanzt!DerKönigHatLaune]] (2026-06-16)<br>**Loss:** Sweet 'n Sour Elite vs. Fallon Henley, Finn Bálor, & KUSHIDA in [[Events/2026-06-16 - S07E11_Tanzt!DerKönigHatLaune\|S07E11_Tanzt!DerKönigHatLaune]] (2026-06-16)<br> | **Nemesis:** [[Wrestler/Lady Apache\|Lady Apache]]<br>**Partner:** [[Wrestler/Jon Moxley\|Jon Moxley]]<br>**Best Match:** 100% vs. Chris Jericho vs. Daniel Bryan vs. Sasha Banks |
 
 ## Häufigste Gegner
 - [[Wrestler/Lady Apache\|Lady Apache]] (6x)

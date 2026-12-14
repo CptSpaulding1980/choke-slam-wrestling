@@ -5,12 +5,12 @@ title: Eddie Guerrero
 tags:
 - wrestler
 img: https://github.com/CptSpaulding1980/choke-slam-wrestling/releases/download/images/Eddie_Guerrero.png
-matches: 11
-wins: 4
+matches: 13
+wins: 6
 losses: 5
 draws: 2
-win_percent: 36.4
-avg_rating: 86.73
+win_percent: 46.2
+avg_rating: 85.46
 ---
 
 # Eddie Guerrero
@@ -20,12 +20,12 @@ avg_rating: 86.73
 ## Karriere-Statistiken
 | Matches | Siege | Niederlagen | Draws | Win % | Ø Rating |
 |---|---|---|---|---|---|
-| 11 | 4 | 5 | 2 | 36.4% | 86.73 |
+| 13 | 6 | 5 | 2 | 46.2% | 85.46 |
 
 ### Advanced Stats
 | Record | Form | Facts |
 |:---:|---|---|
-| <img src="/img/charts/eddie-guerrero_stats.png" width="200"> | **❌✅✅✅❌**<br>**Loss:** Saint Rebel Radicalz vs. Batista & Eddie Guerrero in [[Events/2025-05-07 - S06E12_ChokeSlamMania VI\|S06E12_ChokeSlamMania VI]] (2025-05-07)<br>**Win:** Nature Game Masters  vs. The Shield in [[Events/2024-01-29 - S05E12_ChokeSlamMania V\|S05E12_ChokeSlamMania V]] (2024-01-29)<br>**Win:** Nature Game Masters  vs. Militanter Mummenschanz in [[Events/2024-01-29 - S05E12_ChokeSlamMania V\|S05E12_ChokeSlamMania V]] (2024-01-29)<br>**Win:** Nature Game Masters  vs. Militanter Mummenschanz in [[Events/2024-01-29 - S05E12_ChokeSlamMania V\|S05E12_ChokeSlamMania V]] (2024-01-29)<br>**Loss:** What if... Battle Royal in [[Events/2023-07-30 - S05E07_What if... Japan\|S05E07_What if... Japan]] (2023-07-30)<br> | **Nemesis:** [[Wrestler/Hulk Hogan\|Hulk Hogan]]<br>**Partner:** [[Wrestler/Gunther\|Gunther]]<br>**Best Match:** 100% vs. Aerostar & Eddie Guerrero vs. Barry Windham & Gail Kim |
+| <img src="/img/charts/eddie-guerrero_stats.png" width="200"> | **✅✅❌✅✅**<br>**Win:** The Undertaker, Samoa Joe & Yuji Nagata vs. Kazuchika Okada, Eddie Guerrero & Rey Mysterio Jr. in [[Events/2026-12-03 - S08E05_Deadly Dimensions\|S08E05_Deadly Dimensions]] (2026-12-03)<br>**Win:** Kevin Nash, Kenta Kobashi & Sting vs. Kazuchika Okada, Eddie Guerrero & Rey Mysterio Jr. in [[Events/2026-12-03 - S08E05_Deadly Dimensions\|S08E05_Deadly Dimensions]] (2026-12-03)<br>**Loss:** Saint Rebel Radicalz vs. Batista & Eddie Guerrero in [[Events/2025-05-07 - S06E12_ChokeSlamMania VI\|S06E12_ChokeSlamMania VI]] (2025-05-07)<br>**Win:** Nature Game Masters  vs. The Shield in [[Events/2024-01-29 - S05E12_ChokeSlamMania V\|S05E12_ChokeSlamMania V]] (2024-01-29)<br>**Win:** Nature Game Masters  vs. Militanter Mummenschanz in [[Events/2024-01-29 - S05E12_ChokeSlamMania V\|S05E12_ChokeSlamMania V]] (2024-01-29)<br> | **Nemesis:** [[Wrestler/Hulk Hogan\|Hulk Hogan]]<br>**Partner:** [[Wrestler/Gunther\|Gunther]]<br>**Best Match:** 100% vs. Aerostar & Eddie Guerrero vs. Barry Windham & Gail Kim |
 
 ## Häufigste Gegner
 - [[Wrestler/Hulk Hogan\|Hulk Hogan]] (3x)

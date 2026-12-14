@@ -1,14 +1,19 @@
-/* CSW / League magazine. One shared design system, no external fonts. */
+@font-face {
+  font-family: Anton;
+  src: url('./anton.ttf') format('truetype');
+  font-display: swap;
+}
 :root {
+  --display: Anton, Impact, 'Arial Narrow', sans-serif;
   color-scheme: dark;
-  --csw-red: #c41e3a;
+  --csw-red: #d22236;
   --csw-red-bright: #ff8495;
   --csw-gold: #f59e0b;
-  --csw-gold-bright: #ffc45c;
-  --csw-dark: #101113;
-  --csw-card: #191b1f;
-  --csw-text: #f3f1ed;
-  --csw-muted: #afb1b8;
+  --csw-gold-bright: #ffd18b;
+  --csw-dark: #101116;
+  --csw-card: #1b1d24;
+  --csw-text: #fff6e6;
+  --csw-muted: #bfc1ca;
   --csw-border: #34373e;
   --gold: var(--csw-gold);
   --red: var(--csw-red);
@@ -78,19 +83,12 @@ blockquote { margin: 1.5rem 0; border-left: 3px solid var(--csw-red); padding: .
 .section-heading h2 { margin: 0; }
 .section-heading p { margin: 0 0 9px; }
 .section-heading > a { font-size: .77rem; flex-shrink: 0; }
-.league-intro { display: grid; grid-template-columns: 1.8fr 1fr; align-items: center; gap: 64px; padding: 18px 0 48px; }
-.league-intro h1 { font-size: clamp(3rem, 5.5vw, 5rem); line-height: 1.02; letter-spacing: -.055em; margin: 18px 0 22px; }
-.intro-copy { color: #bfc0c5; max-width: 54ch; font-size: 1rem; }
 .action-row { display: flex; gap: 12px; flex-wrap: wrap; margin-top: 26px; }
 .button-primary, .button-secondary { display: inline-flex; align-items: center; justify-content: center; gap: 32px; padding: 11px 20px; min-height: 48px; font-size: .8rem; font-weight: 750; text-decoration: none; }
 .button-primary { background: var(--csw-red); color: #fff; border: 1px solid var(--csw-red); }
 .button-secondary { background: transparent; color: var(--csw-text); border: 1px solid #50535b; }
 .button-primary:hover { background: #a91931; }
 .button-secondary:hover { border-color: var(--csw-gold); }
-.season-panel { position: relative; padding: 24px 30px; border: 1px solid var(--csw-border); border-top: 3px solid var(--csw-red); background: linear-gradient(135deg, #24262b, #161719); }
-.season-panel strong { display: block; font-size: 6rem; font-weight: 900; letter-spacing: -.07em; line-height: 1.1; color: var(--csw-gold); }
-.season-panel p { color: var(--csw-muted); font-size: .83rem; }
-.season-panel a { font-size: .8rem; font-weight: 750; }
 .league-teams, .league-hubs { border-top: 1px solid var(--csw-border); padding: 32px 0; }
 .league-team-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 14px; }
 .league-team { display: flex; align-items: center; gap: 15px; padding: 18px; background: var(--csw-card); border: 1px solid var(--csw-border); text-decoration: none; color: var(--csw-text); }
@@ -174,7 +172,6 @@ blockquote { margin: 1.5rem 0; border-left: 3px solid var(--csw-red); padding: .
   .league-team-grid { grid-template-columns: 1fr; }
   .league-team { padding: 14px 20px; }
   .league-team img { width: 60px; height: 60px; }
-  .league-intro { gap: 32px; }
   .hub-grid { grid-template-columns: repeat(3, minmax(0,1fr)); }
 }
 @media (max-width: 768px) {
@@ -189,11 +186,6 @@ blockquote { margin: 1.5rem 0; border-left: 3px solid var(--csw-red); padding: .
   .nav-enhanced .csw-menu { display: none; padding-bottom: 12px; }
   .nav-enhanced.is-open .csw-menu { display: flex; }
   .nav-enhanced .csw-menu li { flex-basis: 50%; }
-  .league-intro { grid-template-columns: 1fr; gap: 24px; padding-top: 0; }
-  .league-intro h1 { font-size: 3.4rem; }
-  .season-panel { display: grid; grid-template-columns: 1fr auto; padding: 20px; gap: 8px 20px; }
-  .season-panel strong { grid-column: 2; grid-row: 1 / 4; align-self: center; font-size: 4.6rem; }
-  .season-panel p, .season-panel a { margin: 0; }
   .section-heading { gap: 15px; }
   .section-heading .eyebrow { font-size: .6rem; }
   .hub-grid { grid-template-columns: repeat(2, minmax(0,1fr)); }
@@ -219,32 +211,11 @@ blockquote { margin: 1.5rem 0; border-left: 3px solid var(--csw-red); padding: .
   --glow-gold: 0 0 0 1px rgba(245, 158, 11, .35), 0 18px 44px -20px rgba(245, 158, 11, .55);
 }
 @keyframes csw-fade-up { from { opacity: 0; transform: translateY(26px); } to { opacity: 1; transform: none; } }
-@keyframes csw-slide-in { from { opacity: 0; transform: translateX(40px); } to { opacity: 1; transform: none; } }
-@keyframes csw-banner-in { from { transform: scale(1.12); filter: brightness(.35) saturate(.6); } to { transform: scale(1.02); filter: none; } }
-@keyframes csw-banner-breathe { from { transform: scale(1.02); } to { transform: scale(1.07) translateX(-1%); } }
-@keyframes csw-sweep { 0%, 62% { transform: translateX(-120%) skewX(-18deg); } 100% { transform: translateX(260%) skewX(-18deg); } }
-@keyframes csw-logo-slam {
-  0% { opacity: 0; transform: translateY(-70px) scale(1.35) rotate(-8deg); }
-  55% { opacity: 1; transform: translateY(6px) scale(.94) rotate(1deg); }
-  72% { transform: translateY(-4px) scale(1.03); }
-  100% { opacity: 1; transform: none; }
-}
-@keyframes csw-shake { 0%, 100% { transform: none; } 20% { transform: translate(-3px, 2px); } 40% { transform: translate(3px, -2px); } 60% { transform: translate(-2px, 1px); } 80% { transform: translate(1px, -1px); } }
-@keyframes csw-line { from { background-position: 0 0; } to { background-position: 200% 0; } }
-@keyframes csw-shimmer { from { background-position: 200% center; } to { background-position: -200% center; } }
 @keyframes csw-pop { from { opacity: 0; transform: translateY(18px) scale(.97); } to { opacity: 1; transform: none; } }
 
-/* Page entrance */
-.csw-site .content { animation: csw-fade-up .7s var(--ease-out) .15s both; }
-
-/* Banner: cinematic zoom-in, slow breathing, recurring light sweep. */
-.csw-banner { overflow: hidden; animation: csw-shake .35s linear .62s; }
-#csw-banner-img { animation: csw-banner-in 1.4s var(--ease-out) both, csw-banner-breathe 22s ease-in-out 1.4s infinite alternate; will-change: transform; }
-.csw-banner::before { content: ''; position: absolute; top: -10%; bottom: -10%; left: 0; width: 28%; z-index: 1; pointer-events: none; background: linear-gradient(90deg, transparent, rgba(255, 214, 140, .22), transparent); mix-blend-mode: screen; animation: csw-sweep 9s ease-in-out 1.6s infinite; transform: translateX(-120%); }
-.brand-logo { animation: csw-logo-slam .9s var(--ease-out) .2s both; transition: transform .45s var(--ease-snap), filter .45s; }
+.brand-logo { transition: transform .45s var(--ease-snap), filter .45s; }
 .csw-brand:hover .brand-logo, .csw-brand:focus-visible .brand-logo { transform: rotate(-4deg) scale(1.06); filter: drop-shadow(0 10px 28px rgba(196, 30, 58, .7)); }
 .csw-masthead { position: relative; border-bottom: 0; }
-.csw-masthead::after { content: ''; display: block; height: 3px; background: linear-gradient(90deg, var(--csw-red), var(--csw-gold), var(--csw-red), var(--csw-gold)); background-size: 200% 100%; animation: csw-line 6s linear infinite; }
 
 /* Navigation: growing underline, glass when stuck, scroll progress bar. */
 .csw-navigation { transition: background-color .3s, box-shadow .3s; }
@@ -262,19 +233,6 @@ blockquote { margin: 1.5rem 0; border-left: 3px solid var(--csw-red); padding: .
 .menu-toggle span { display: inline-block; transition: transform .3s var(--ease-snap); }
 .menu-toggle[aria-expanded="true"] span { transform: rotate(45deg); }
 
-/* Home hero: staggered entrance, shimmering season number. */
-.league-intro > div > * { animation: csw-fade-up .8s var(--ease-out) both; }
-.league-intro > div > .eyebrow { animation-delay: .35s; }
-.league-intro > div > h1 { animation-delay: .45s; }
-.league-intro > div > .intro-copy { animation-delay: .6s; }
-.league-intro > div > .action-row { animation-delay: .72s; }
-.league-intro .eyebrow::before { content: ''; display: inline-block; width: 26px; height: 2px; margin-right: 10px; vertical-align: middle; background: var(--csw-red); }
-.season-panel { overflow: hidden; animation: csw-slide-in .9s var(--ease-out) .55s both; transition: transform .45s var(--ease-out), box-shadow .45s; }
-.season-panel:hover { transform: translateY(-4px); box-shadow: var(--glow-red); }
-.season-panel::after { content: '08'; position: absolute; right: -18px; bottom: -58px; font-size: 13rem; font-weight: 900; letter-spacing: -.08em; color: rgba(255, 255, 255, .03); pointer-events: none; transition: transform .8s var(--ease-out); }
-.season-panel:hover::after { transform: translate(-12px, -8px) rotate(-4deg); }
-.season-panel strong { background: linear-gradient(100deg, var(--csw-gold) 20%, #fff3d0 40%, var(--csw-gold-bright) 50%, var(--csw-gold) 70%); background-size: 200% auto; -webkit-background-clip: text; background-clip: text; color: transparent; animation: csw-shimmer 5s linear 1.6s infinite; font-variant-numeric: tabular-nums; }
-
 /* Buttons and inline arrows */
 .button-primary, .button-secondary { position: relative; overflow: hidden; isolation: isolate; transition: transform .3s var(--ease-snap), box-shadow .3s, background-color .25s, border-color .25s; }
 .button-primary::after, .button-secondary::after { content: ''; position: absolute; inset: 0; z-index: -1; background: linear-gradient(110deg, transparent 30%, rgba(255, 255, 255, .28) 50%, transparent 70%); transform: translateX(-110%); transition: transform .6s var(--ease-out); }
@@ -282,9 +240,8 @@ blockquote { margin: 1.5rem 0; border-left: 3px solid var(--csw-red); padding: .
 .button-primary:hover { box-shadow: var(--glow-red); }
 .button-primary:hover::after, .button-secondary:hover::after { transform: translateX(110%); }
 .button-primary:active, .button-secondary:active { transform: translateY(0) scale(.97); }
-.button-primary span, .season-panel a span, .section-heading > a, .league-team > span:last-child, .hub-card > span:last-child { display: inline-block; transition: transform .35s var(--ease-snap), color .25s; }
+.button-primary span, .section-heading > a, .league-team > span:last-child, .hub-card > span:last-child { display: inline-block; transition: transform .35s var(--ease-snap), color .25s; }
 .button-primary:hover span, .hub-card:hover > span:last-child, .league-team:hover > span:last-child { transform: translate(4px, -4px); }
-.season-panel a:hover span { transform: translateX(5px); }
 .section-heading > a:hover { transform: translateX(4px); }
 
 /* Cards: lift, glow and image motion */
@@ -327,26 +284,14 @@ blockquote { margin: 1.5rem 0; border-left: 3px solid var(--csw-red); padding: .
 .note-content > h2 { position: relative; border-top-color: transparent; }
 .note-content > h2::before { content: ''; position: absolute; top: -1px; left: 0; width: 100%; height: 1px; background: var(--csw-border); }
 .note-content > h2::after { content: ''; position: absolute; top: -2px; left: 0; width: 64px; height: 3px; background: linear-gradient(90deg, var(--csw-red), var(--csw-gold)); transform-origin: left; transition: transform .8s var(--ease-out) .15s; }
-.note-content > h2[data-reveal]:not(.is-visible)::after { transform: scaleX(0); }
 .content td { transition: background-color .2s; }
 .content tr td:first-child { box-shadow: inset 0 0 0 transparent; transition: background-color .2s, box-shadow .25s var(--ease-out); }
 .content tr:hover td:first-child { box-shadow: inset 3px 0 0 var(--csw-red); }
 .content td a { transition: color .2s; }
 .content td a:hover { color: #fff; }
 
-/* Scroll reveal (only armed by JS, so no-JS visitors see everything) */
-.motion-ready [data-reveal] { opacity: 0; transform: translateY(28px); transition: opacity .7s var(--ease-out), transform .7s var(--ease-out), box-shadow .4s var(--ease-out), border-color .3s, background-color .3s; transition-delay: var(--reveal-delay, 0s), var(--reveal-delay, 0s), 0s, 0s, 0s; }
-.motion-ready [data-reveal].is-visible { opacity: 1; transform: none; }
-.motion-ready [data-reveal].is-visible:hover { transition-delay: 0s; }
-.motion-ready .league-team[data-reveal].is-visible:hover, .motion-ready .hub-card[data-reveal].is-visible:hover, .motion-ready .champ-card[data-reveal].is-visible:hover, .motion-ready .team-member-card[data-reveal].is-visible:hover, .motion-ready .hl-card[data-reveal].is-visible:hover, .motion-ready .faction-card[data-reveal].is-visible:hover, .motion-ready .event-video[data-reveal].is-visible:hover { transform: translateY(-5px); }
-
 @media (hover: none) {
   .league-team:hover, .hub-card:hover, .champ-card:hover, .team-member-card:hover, .hl-card:hover, .event-video:hover { transform: none; }
-}
-@media (prefers-reduced-motion: reduce) {
-  .motion-ready [data-reveal] { opacity: 1 !important; transform: none !important; }
-  .season-panel strong { -webkit-text-fill-color: currentColor; color: var(--csw-gold); background: none; }
-  .csw-banner::before { display: none; }
 }
 
 /* Wrestler profile: portrait + web-sourced facts */
@@ -623,21 +568,161 @@ blockquote { margin: 1.5rem 0; border-left: 3px solid var(--csw-red); padding: .
 .roster-belt[data-tip]::after { content: attr(data-tip); position: absolute; left: 50%; bottom: calc(100% + 8px); z-index: 5; padding: 5px 9px; border-radius: 6px; background: #0c0d0f; border: 1px solid var(--csw-gold); color: var(--csw-gold-bright); font-size: .72rem; font-weight: 700; line-height: 1.2; white-space: nowrap; pointer-events: none; opacity: 0; transform: translate(-50%, 4px); transition: opacity .2s, transform .2s var(--ease-out); }
 .roster-belt:hover::after, .roster-belt:focus-visible::after { opacity: 1; transform: translate(-50%, 0); }
 
-/* Header banners show the whole artwork: the full 3:2 image sits centred
-   (contain), a blurred, darkened copy fills the remaining width, and the CSW
-   logo stays the overlay on the left. */
-.csw-banner { height: clamp(240px, 30vw, 440px); background: #0b0b0d; }
+/* Keep custom note artwork intact; the default panorama fills the masthead. */
+.csw-banner { height: clamp(116px, 11vw, 150px); background: #0b0b0d; overflow: hidden; }
 .banner-backdrop { position: absolute; inset: -40px; z-index: 0; background: center / cover no-repeat; filter: blur(28px) brightness(.42) saturate(1.25); transform: scale(1.1); }
 #csw-banner-img { z-index: 0; object-fit: contain; object-position: center; filter: drop-shadow(0 0 40px #000c); }
 .csw-banner::after { background: linear-gradient(90deg, rgba(0, 0, 0, .55), transparent 38%), linear-gradient(0deg, rgba(0, 0, 0, .35), transparent 30%); }
-@keyframes csw-banner-in { from { transform: scale(1.06); opacity: 0; filter: brightness(.4); } to { transform: none; opacity: 1; filter: drop-shadow(0 0 40px #000c); } }
-@keyframes csw-banner-breathe { from { transform: none; } to { transform: scale(1.025); } }
 @media (max-width: 768px) {
-  .csw-banner { height: auto; aspect-ratio: 3 / 2; }
   .banner-backdrop { display: none; }
-  .banner-inner { align-items: flex-start; padding-top: 12px; }
-  .brand-logo { width: 92px; height: 92px; }
 }
 /* Exact 3:2 box for the artwork so its left/right edges can fade into the backdrop. */
-#csw-banner-img { inset: 0; margin: 0 auto; width: min(100%, clamp(360px, 45vw, 660px)); height: 100%; object-fit: cover; -webkit-mask-image: linear-gradient(90deg, transparent, #000 7%, #000 93%, transparent); mask-image: linear-gradient(90deg, transparent, #000 7%, #000 93%, transparent); }
+#csw-banner-img { inset: 0; margin: 0 auto; width: auto; height: 100%; mask-image: linear-gradient(90deg, transparent, #000 7%, #000 93%, transparent); }
 @media (max-width: 768px) { #csw-banner-img { width: 100%; -webkit-mask-image: none; mask-image: none; } }
+
+/* Ringside: the same three ropes frame the poster and mark section starts. */
+.csw-masthead::after { content: ''; display: block; height: 4px; background: var(--csw-red); }
+.brand-logo { width: clamp(72px, 8vw, 106px); height: auto; }
+.ringside .csw-banner {
+  height: auto;
+  aspect-ratio: auto;
+  background: #0a090c;
+}
+.ringside .csw-banner::after { content: none; }
+.ring-action {
+  position: absolute;
+  top: 0;
+  left: 50%;
+  margin-left: max(-14vw, -190px);
+  height: 100%;
+  width: auto;
+  max-width: none;
+  mask-image: linear-gradient(90deg, transparent, black 27%, black 87%, transparent);
+  animation: ringside-in .65s var(--ease-out);
+}
+.roster-art {
+  position: absolute;
+  left: 50%;
+  transform: translateX(-50%);
+  height: 100%;
+  width: auto;
+  max-width: none;
+  mask-image: linear-gradient(90deg, transparent, black 14% 86%, transparent);
+}
+.banner-section {
+  margin-left: auto;
+  font: 400 clamp(2.2rem, 4vw, 4rem) var(--display);
+  text-transform: uppercase;
+  transform: skew(-8deg);
+  text-shadow: -3px 4px #941829, 0 3px 12px black;
+}
+@keyframes ringside-in { from { transform: scale(1.05); opacity: .6; } }
+.ringside .banner-inner {
+  display: grid;
+  grid-template-columns: auto 1fr;
+  gap: 0 20px;
+  align-items: center;
+  justify-items: start;
+  padding-block: 16px 21px;
+}
+.ringside .brand-logo { width: 52px; }
+.season-link {
+  font: 400 1.1rem var(--display);
+  color: var(--csw-gold-bright);
+  text-decoration: none;
+  border-left: 2px solid var(--csw-red);
+  padding-left: 18px;
+}
+.ringside h1, .ringside p, .ringside .action-row { grid-column: 1 / -1; }
+.ringside h1 {
+  font: 400 clamp(2.8rem, 5vw, 4.3rem)/1.02 var(--display);
+  text-transform: uppercase;
+  letter-spacing: -.012em;
+  margin: 10px 0 0 .11em;
+  transform: skewX(-8deg);
+  text-shadow: -4px 5px #941829, 0 5px 25px #000;
+}
+.ringside p { margin: 10px 0 0; font-weight: 600; text-shadow: 0 1px 5px black; }
+.ringside .action-row { margin-top: 12px; }
+.action-row a { gap: 10px; font-size: .92rem; border-radius: 3px; }
+.action-row .button-secondary { background: #0a090cbb; border-color: #ffffff78; }
+.csw-navigation { background: #191a20; }
+.csw-menu a { font: 400 1.08rem var(--display); letter-spacing: .025em; color: var(--csw-text); }
+.csw-menu a[aria-current] { color: var(--csw-gold-bright); }
+.note-content > h1, .section-heading h2, .note-content > h2 {
+  font-family: var(--display);
+  font-weight: 400;
+  letter-spacing: .01em;
+}
+.note-content > h1, .section-heading h2 { text-transform: uppercase; }
+.section-heading h2::before, .note-content > h1::before {
+  content: '';
+  display: inline-block;
+  width: .44em;
+  height: .85em;
+  margin: 0 .38em 0 .08em;
+  transform: skewX(-14deg);
+  background: linear-gradient(90deg, var(--csw-red) 24%, transparent 24% 38%, var(--csw-red) 38% 62%, transparent 62% 76%, var(--csw-red) 76%);
+}
+.team-seasons {
+  padding: 12px 16px;
+  background: var(--csw-card);
+  border-left: 3px solid var(--csw-red);
+  summary { cursor: pointer; color: var(--csw-gold-bright); font-weight: 650; }
+  ul { padding: 0; list-style: none; }
+  li { border-top: 1px solid var(--csw-border); padding-top: 12px; margin-top: 12px; }
+}
+.content .team-history {
+  min-width: 0;
+  td { vertical-align: middle; }
+  th { white-space: normal; }
+  td:last-child { color: var(--csw-muted); }
+}
+.league-teams { padding-top: 0; border-top: 0; }
+.league-team {
+  background: linear-gradient(105deg, var(--team-ink) 0%, var(--csw-card) 45%);
+  border: 0;
+  border-left: 4px solid var(--team-color);
+  --team-color: #f49b4f;
+  --team-ink: #512e1a;
+}
+.league-team:nth-child(2) { --team-color: #63b6ec; --team-ink: #17364b; }
+.league-team:nth-child(3) { --team-color: #ff699e; --team-ink: #542037; }
+.league-team strong { font: 400 1.24rem/1.26 var(--display); letter-spacing: .015em; }
+.league-team small { font-size: .8rem; color: #d1d1d8; }
+.league-team > span:last-child { color: var(--team-color); }
+.home-panel { padding-top: 0; border: 0; }
+.home-panel:last-child h2::before { background: var(--csw-gold); }
+.table-scroll { scrollbar-color: #96826b var(--csw-card); }
+.content table { font-variant-numeric: tabular-nums; font-size: .9rem; }
+.content th { background: #2b2e38; font-size: .73rem; }
+.content td a { color: var(--csw-gold-bright); text-decoration-color: #ffd18b66; }
+.roster-browser .table-scroll, .roster-chips button, .roster-search input { border-radius: 4px; }
+.roster-search input::placeholder { color: var(--csw-muted); }
+@media (max-width: 768px) {
+  .csw-banner { height: clamp(88px, 25vw, 120px); }
+  .banner-section { display: none; }
+  .roster-art { left: 55%; }
+  .csw-masthead:not(.ringside) .brand-logo { width: clamp(46px, 14vw, 72px); }
+  .ringside .banner-inner { padding-block: 12px 16px; gap: 0 10px; }
+  .ringside .brand-logo { width: 44px; }
+  .season-link { font-size: .9rem; padding: 1px 6px; background: #0a090cdb; }
+  .ring-action {
+    left: auto;
+    right: max(-17%, -72px);
+    margin: 0;
+    width: min(98%, 492px);
+    height: 78%;
+    object-fit: cover;
+    mask-image: linear-gradient(90deg, transparent 9%, black 36%), linear-gradient(black 62%, transparent);
+    mask-composite: intersect;
+  }
+  .ringside h1 { font-size: clamp(1.95rem, 8.6vw, 3.2rem); margin-top: 14px; }
+  .ringside p { font-size: .82rem; margin-top: 12px; }
+  .action-row { gap: 8px; margin-top: 18px; }
+  .action-row a { font-size: .8rem; padding: 10px 12px; min-height: 44px; }
+  .league-team { padding: 14px 12px; gap: 12px; }
+  .league-team strong { font-size: 1.1rem; }
+  .section-heading { align-items: center; }
+  .csw-menu a { font-size: 1rem; }
+}

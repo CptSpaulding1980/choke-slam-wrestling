@@ -5,12 +5,12 @@ title: Brock Lesnar
 tags:
 - wrestler
 img: https://github.com/CptSpaulding1980/choke-slam-wrestling/releases/download/images/Brock_Lesnar.png
-matches: 32
+matches: 34
 wins: 15
-losses: 17
+losses: 19
 draws: 0
-win_percent: 46.9
-avg_rating: 82.72
+win_percent: 44.1
+avg_rating: 82.38
 ---
 
 # Brock Lesnar
@@ -20,19 +20,19 @@ avg_rating: 82.72
 ## Karriere-Statistiken
 | Matches | Siege | Niederlagen | Draws | Win % | Ø Rating |
 |---|---|---|---|---|---|
-| 32 | 15 | 17 | 0 | 46.9% | 82.72 |
+| 34 | 15 | 19 | 0 | 44.1% | 82.38 |
 
 ### Advanced Stats
 | Record | Form | Facts |
 |:---:|---|---|
-| <img src="/img/charts/brock-lesnar_stats.png" width="200"> | **✅❌❌❌✅**<br>**Win:** Brock Lesnar vs. Wardlow vs. Roman Reigns in [[Events/2026-06-23 - S07E12_ChokeSlamMania VII\|S07E12_ChokeSlamMania VII]] (2026-06-23)<br>**Loss:** Brock Lesnar vs. Akira Taue in [[Events/2026-05-01 - S07E09_Chokeslam Classic\|S07E09_Chokeslam Classic]] (2026-05-01)<br>**Loss:** Kazuchika Okada vs. Brock Lesnar in [[Events/2026-05-01 - S07E09_Chokeslam Classic\|S07E09_Chokeslam Classic]] (2026-05-01)<br>**Loss:** Brock Lesnar vs. Daniel Bryan in [[Events/2026-05-01 - S07E09_Chokeslam Classic\|S07E09_Chokeslam Classic]] (2026-05-01)<br>**Win:** Brock Lesnar vs. Chris Jericho in [[Events/2026-05-01 - S07E09_Chokeslam Classic\|S07E09_Chokeslam Classic]] (2026-05-01)<br> | **Nemesis:** [[Wrestler/Wardlow\|Wardlow]]<br>**Partner:** [[Wrestler/Chris Jericho\|Chris Jericho]]<br>**Best Match:** 102% vs. Sting vs. Brock Lesnar |
+| <img src="/img/charts/brock-lesnar_stats.png" width="200"> | **❌❌✅❌❌**<br>**Loss:** Big Van Vader, The Miz, Chris Benoit & Davey Boy Smith vs. Arn Anderson, Satoshi Kojima, Brock Lesnar & Booker T in [[Events/2026-12-03 - S08E05_Deadly Dimensions\|S08E05_Deadly Dimensions]] (2026-12-03)<br>**Loss:** Goldust, Toshiaki Kawada, John Cena & Masahiro Chono vs. Arn Anderson, Satoshi Kojima, Brock Lesnar & Booker T in [[Events/2026-12-03 - S08E05_Deadly Dimensions\|S08E05_Deadly Dimensions]] (2026-12-03)<br>**Win:** Brock Lesnar vs. Wardlow vs. Roman Reigns in [[Events/2026-06-23 - S07E12_ChokeSlamMania VII\|S07E12_ChokeSlamMania VII]] (2026-06-23)<br>**Loss:** Brock Lesnar vs. Akira Taue in [[Events/2026-05-01 - S07E09_Chokeslam Classic\|S07E09_Chokeslam Classic]] (2026-05-01)<br>**Loss:** Kazuchika Okada vs. Brock Lesnar in [[Events/2026-05-01 - S07E09_Chokeslam Classic\|S07E09_Chokeslam Classic]] (2026-05-01)<br> | **Nemesis:** [[Wrestler/Wardlow\|Wardlow]]<br>**Partner:** [[Wrestler/Chris Jericho\|Chris Jericho]]<br>**Best Match:** 102% vs. Sting vs. Brock Lesnar |
 
 ## Häufigste Gegner
 - [[Wrestler/Wardlow\|Wardlow]] (5x)
+- [[Wrestler/Big Van Vader\|Big Van Vader]] (3x)
 - [[Wrestler/Jay White\|Jay White]] (3x)
 - [[Wrestler/Lady Apache\|Lady Apache]] (3x)
 - [[Wrestler/Daniel Bryan\|Daniel Bryan]] (3x)
-- [[Wrestler/Akira Taue\|Akira Taue]] (3x)
 
 ## Häufigste Partner
 - [[Wrestler/Chris Jericho\|Chris Jericho]] (8x)

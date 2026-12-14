@@ -5,12 +5,12 @@ title: Rey Mysterio Jr.
 tags:
 - wrestler
 img: https://github.com/CptSpaulding1980/choke-slam-wrestling/releases/download/images/Rey_Mysterio_Jr..png
-matches: 32
-wins: 14
+matches: 34
+wins: 16
 losses: 14
 draws: 4
-win_percent: 43.8
-avg_rating: 82.78
+win_percent: 47.1
+avg_rating: 82.53
 ---
 
 # Rey Mysterio Jr.
@@ -20,26 +20,26 @@ avg_rating: 82.78
 ## Karriere-Statistiken
 | Matches | Siege | Niederlagen | Draws | Win % | Ø Rating |
 |---|---|---|---|---|---|
-| 32 | 14 | 14 | 4 | 43.8% | 82.78 |
+| 34 | 16 | 14 | 4 | 47.1% | 82.53 |
 
 ### Advanced Stats
 | Record | Form | Facts |
 |:---:|---|---|
-| <img src="/img/charts/rey-mysterio-jr_stats.png" width="200"> | **⚪️⚪️❌✅❌**<br>**Loss:** C: The Undertaker vs. Rey Mysterio Jr. in [[Events/2024-09-09 - S06E06_G1 Climax - Best of the Rest from the Past\|S06E06_G1 Climax - Best of the Rest from the Past]] (2024-09-09)<br>**Win:** C: Rey Mysterio Jr. vs. KUSHIDA in [[Events/2024-09-09 - S06E06_G1 Climax - Best of the Rest from the Past\|S06E06_G1 Climax - Best of the Rest from the Past]] (2024-09-09)<br>**Loss:** C: Kensuke Sasaki vs. Rey Mysterio Jr. in [[Events/2024-09-09 - S06E06_G1 Climax - Best of the Rest from the Past\|S06E06_G1 Climax - Best of the Rest from the Past]] (2024-09-09)<br>**Draw:** C: Rey Mysterio Jr. vs. Laredo Kid in [[Events/2024-09-09 - S06E06_G1 Climax - Best of the Rest from the Past\|S06E06_G1 Climax - Best of the Rest from the Past]] (2024-09-09)<br>**Draw:** Money in the Bank No Ladder Match in [[Events/2024-01-29 - S05E12_ChokeSlamMania V\|S05E12_ChokeSlamMania V]] (2024-01-29)<br> | **Nemesis:** [[Wrestler/Claudio Castagnoli\|Claudio Castagnoli]]<br>**Partner:** [[Wrestler/Christian Cage\|Christian Cage]]<br>**Best Match:** 99% vs. Cesaro  vs. Dalton Castle vs. Diesel vs. Kelly Klein vs. The Undertaker  vs. The Rock vs. John Cena vs. Steve Austin |
+| <img src="/img/charts/rey-mysterio-jr_stats.png" width="200"> | **❌✅❌✅✅**<br>**Win:** The Undertaker, Samoa Joe & Yuji Nagata vs. Kazuchika Okada, Eddie Guerrero & Rey Mysterio Jr. in [[Events/2026-12-03 - S08E05_Deadly Dimensions\|S08E05_Deadly Dimensions]] (2026-12-03)<br>**Win:** Kevin Nash, Kenta Kobashi & Sting vs. Kazuchika Okada, Eddie Guerrero & Rey Mysterio Jr. in [[Events/2026-12-03 - S08E05_Deadly Dimensions\|S08E05_Deadly Dimensions]] (2026-12-03)<br>**Loss:** C: The Undertaker vs. Rey Mysterio Jr. in [[Events/2024-09-09 - S06E06_G1 Climax - Best of the Rest from the Past\|S06E06_G1 Climax - Best of the Rest from the Past]] (2024-09-09)<br>**Win:** C: Rey Mysterio Jr. vs. KUSHIDA in [[Events/2024-09-09 - S06E06_G1 Climax - Best of the Rest from the Past\|S06E06_G1 Climax - Best of the Rest from the Past]] (2024-09-09)<br>**Loss:** C: Kensuke Sasaki vs. Rey Mysterio Jr. in [[Events/2024-09-09 - S06E06_G1 Climax - Best of the Rest from the Past\|S06E06_G1 Climax - Best of the Rest from the Past]] (2024-09-09)<br> | **Nemesis:** [[Wrestler/The Undertaker\|The Undertaker]]<br>**Partner:** [[Wrestler/Christian Cage\|Christian Cage]]<br>**Best Match:** 99% vs. Cesaro  vs. Dalton Castle vs. Diesel vs. Kelly Klein vs. The Undertaker  vs. The Rock vs. John Cena vs. Steve Austin |
 
 ## Häufigste Gegner
+- [[Wrestler/The Undertaker\|The Undertaker]] (3x)
 - [[Wrestler/Claudio Castagnoli\|Claudio Castagnoli]] (3x)
 - [[Wrestler/Ricky Steamboat\|Ricky Steamboat]] (3x)
 - [[Wrestler/Killer Kelly\|Killer Kelly]] (3x)
-- [[Wrestler/The Undertaker\|The Undertaker]] (2x)
 - [[Wrestler/Kazuchika Okada\|Kazuchika Okada]] (2x)
 
 ## Häufigste Partner
 - [[Wrestler/Christian Cage\|Christian Cage]] (5x)
+- [[Wrestler/Kazuchika Okada\|Kazuchika Okada]] (4x)
 - [[Wrestler/Aoife Valkyrie\|Aoife Valkyrie]] (4x)
 - [[Wrestler/Dolph Ziggler\|Dolph Ziggler]] (3x)
 - [[Wrestler/Joey Janela\|Joey Janela]] (3x)
-- [[Wrestler/Randy Savage\|Randy Savage]] (3x)
 
 ## Top Matches
 - 99%: [[Wrestler/Cesaro\|Cesaro]]  vs. [[Wrestler/Dalton Castle\|Dalton Castle]] vs. [[Wrestler/Diesel\|Diesel]] vs. [[Wrestler/Kelly Klein\|Kelly Klein]] vs. [[Wrestler/The Undertaker\|The Undertaker]]  vs. [[Wrestler/The Rock\|The Rock]] vs. [[Wrestler/John Cena\|John Cena]] vs. [[Wrestler/Steve Austin\|Steve Austin]] in [[Events/2020-06-08 - S02E10_Dubai\|S02E10_Dubai]] (2020-06-08)

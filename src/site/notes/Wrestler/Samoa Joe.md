@@ -5,12 +5,12 @@ title: Samoa Joe
 tags:
 - wrestler
 img: https://github.com/CptSpaulding1980/choke-slam-wrestling/releases/download/images/Samoa_Joe.png
-matches: 12
+matches: 14
 wins: 2
-losses: 10
+losses: 12
 draws: 0
-win_percent: 16.7
-avg_rating: 86.17
+win_percent: 14.3
+avg_rating: 82.64
 ---
 
 # Samoa Joe
@@ -20,12 +20,12 @@ avg_rating: 86.17
 ## Karriere-Statistiken
 | Matches | Siege | Niederlagen | Draws | Win % | Ø Rating |
 |---|---|---|---|---|---|
-| 12 | 2 | 10 | 0 | 16.7% | 86.17 |
+| 14 | 2 | 12 | 0 | 14.3% | 82.64 |
 
 ### Advanced Stats
 | Record | Form | Facts |
 |:---:|---|---|
-| <img src="/img/charts/samoa-joe_stats.png" width="200"> | **❌❌✅✅❌**<br>**Loss:** Choke Slam World Championship: Samoa Joe vs. Roman Reigns (c) in [[Events/2025-05-07 - S06E12_ChokeSlamMania VI\|S06E12_ChokeSlamMania VI]] (2025-05-07)<br>**Win:** Royal Rumble in [[Events/2025-01-16 - S06E10_RoyalNonstop\|S06E10_RoyalNonstop]] (2025-01-16)<br>**Win:** Sweet 'n Sour Elite vs. Big Ryck, Chyna, Big Van Vader, & Samoa Joe in [[Events/2025-01-16 - S06E10_RoyalNonstop\|S06E10_RoyalNonstop]] (2025-01-16)<br>**Loss:** EC3 vs. Big Van Vader vs. Brutus Beefcake vs. Tetsuya Naito vs. Ivelisse vs. Tommy End vs. Bob Backlund vs. Sting in [[Events/2023-12-15 - S05E11_Tournament Nonstop Action\|S05E11_Tournament Nonstop Action]] (2023-12-15)<br>**Loss:** The Greatest Royal Rumble in [[Events/2021-10-17 - S04E03_Saudi Arabia\|S04E03_Saudi Arabia]] (2021-10-17)<br> | **Nemesis:** [[Wrestler/AJ Styles\|AJ Styles]]<br>**Partner:** [[Wrestler/Big Ryck\|Big Ryck]]<br>**Best Match:** 95% vs. Choke Slam World Championship: Samoa Joe vs. Ric Flair (c) |
+| <img src="/img/charts/samoa-joe_stats.png" width="200"> | **✅✅❌❌❌**<br>**Loss:** The Undertaker, Samoa Joe & Yuji Nagata vs. Kazuchika Okada, Eddie Guerrero & Rey Mysterio Jr. in [[Events/2026-12-03 - S08E05_Deadly Dimensions\|S08E05_Deadly Dimensions]] (2026-12-03)<br>**Loss:** Kevin Nash, Kenta Kobashi & Sting vs. The Undertaker, Samoa Joe & Yuji Nagata in [[Events/2026-12-03 - S08E05_Deadly Dimensions\|S08E05_Deadly Dimensions]] (2026-12-03)<br>**Loss:** Choke Slam World Championship: Samoa Joe vs. Roman Reigns (c) in [[Events/2025-05-07 - S06E12_ChokeSlamMania VI\|S06E12_ChokeSlamMania VI]] (2025-05-07)<br>**Win:** Royal Rumble in [[Events/2025-01-16 - S06E10_RoyalNonstop\|S06E10_RoyalNonstop]] (2025-01-16)<br>**Win:** Sweet 'n Sour Elite vs. Big Ryck, Chyna, Big Van Vader, & Samoa Joe in [[Events/2025-01-16 - S06E10_RoyalNonstop\|S06E10_RoyalNonstop]] (2025-01-16)<br> | **Nemesis:** [[Wrestler/AJ Styles\|AJ Styles]]<br>**Partner:** [[Wrestler/Big Ryck\|Big Ryck]]<br>**Best Match:** 95% vs. Choke Slam World Championship: Samoa Joe vs. Ric Flair (c) |
 
 ## Häufigste Gegner
 - [[Wrestler/AJ Styles\|AJ Styles]] (3x)

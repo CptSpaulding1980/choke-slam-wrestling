@@ -5,12 +5,12 @@ title: Sting
 tags:
 - wrestler
 img: https://github.com/CptSpaulding1980/choke-slam-wrestling/releases/download/images/Sting.png
-matches: 23
-wins: 9
-losses: 12
+matches: 25
+wins: 10
+losses: 13
 draws: 2
-win_percent: 39.1
-avg_rating: 85.65
+win_percent: 40.0
+avg_rating: 84.4
 ---
 
 # Sting
@@ -20,19 +20,19 @@ avg_rating: 85.65
 ## Karriere-Statistiken
 | Matches | Siege | Niederlagen | Draws | Win % | Ø Rating |
 |---|---|---|---|---|---|
-| 23 | 9 | 12 | 2 | 39.1% | 85.65 |
+| 25 | 10 | 13 | 2 | 40.0% | 84.40 |
 
 ### Advanced Stats
 | Record | Form | Facts |
 |:---:|---|---|
-| <img src="/img/charts/sting_stats.png" width="200"> | **⚪️❌❌✅❌**<br>**Loss:** Royal Rumble in [[Events/2025-01-16 - S06E10_RoyalNonstop\|S06E10_RoyalNonstop]] (2025-01-16)<br>**Win:** Sweet 'n Sour Elite vs. Kurt Angle & Sting in [[Events/2025-01-16 - S06E10_RoyalNonstop\|S06E10_RoyalNonstop]] (2025-01-16)<br>**Loss:** EC3 vs. Big Van Vader vs. Brutus Beefcake vs. Tetsuya Naito vs. Ivelisse vs. Tommy End vs. Bob Backlund vs. Sting in [[Events/2023-12-15 - S05E11_Tournament Nonstop Action\|S05E11_Tournament Nonstop Action]] (2023-12-15)<br>**Loss:** 1/4 Finale: Diesel vs. Sting in [[Events/2023-12-15 - S05E11_Tournament Nonstop Action\|S05E11_Tournament Nonstop Action]] (2023-12-15)<br>**Draw:** Sting vs. Hollywood Hogan in [[Events/2023-12-15 - S05E11_Tournament Nonstop Action\|S05E11_Tournament Nonstop Action]] (2023-12-15)<br> | **Nemesis:** [[Wrestler/Jeff Jarrett\|Jeff Jarrett]]<br>**Partner:** [[Wrestler/Kurt Angle\|Kurt Angle]]<br>**Best Match:** 102% vs. Sting vs. Brock Lesnar |
+| <img src="/img/charts/sting_stats.png" width="200"> | **❌✅❌✅❌**<br>**Loss:** Kevin Nash, Kenta Kobashi & Sting vs. Kazuchika Okada, Eddie Guerrero & Rey Mysterio Jr. in [[Events/2026-12-03 - S08E05_Deadly Dimensions\|S08E05_Deadly Dimensions]] (2026-12-03)<br>**Win:** Kevin Nash, Kenta Kobashi & Sting vs. The Undertaker, Samoa Joe & Yuji Nagata in [[Events/2026-12-03 - S08E05_Deadly Dimensions\|S08E05_Deadly Dimensions]] (2026-12-03)<br>**Loss:** Royal Rumble in [[Events/2025-01-16 - S06E10_RoyalNonstop\|S06E10_RoyalNonstop]] (2025-01-16)<br>**Win:** Sweet 'n Sour Elite vs. Kurt Angle & Sting in [[Events/2025-01-16 - S06E10_RoyalNonstop\|S06E10_RoyalNonstop]] (2025-01-16)<br>**Loss:** EC3 vs. Big Van Vader vs. Brutus Beefcake vs. Tetsuya Naito vs. Ivelisse vs. Tommy End vs. Bob Backlund vs. Sting in [[Events/2023-12-15 - S05E11_Tournament Nonstop Action\|S05E11_Tournament Nonstop Action]] (2023-12-15)<br> | **Nemesis:** [[Wrestler/Jeff Jarrett\|Jeff Jarrett]]<br>**Partner:** [[Wrestler/Kurt Angle\|Kurt Angle]]<br>**Best Match:** 102% vs. Sting vs. Brock Lesnar |
 
 ## Häufigste Gegner
 - [[Wrestler/Jeff Jarrett\|Jeff Jarrett]] (2x)
 - [[Wrestler/Bret Hart\|Bret Hart]] (2x)
 - [[Wrestler/Brock Lesnar\|Brock Lesnar]] (2x)
 - [[Wrestler/Triple H\|Triple H]] (2x)
-- [[Wrestler/Gunther\|Gunther]] (2x)
+- [[Wrestler/The Undertaker\|The Undertaker]] (2x)
 
 ## Häufigste Partner
 - [[Wrestler/Kurt Angle\|Kurt Angle]] (10x)

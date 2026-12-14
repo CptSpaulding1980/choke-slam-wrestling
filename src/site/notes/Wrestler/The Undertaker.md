@@ -5,12 +5,12 @@ title: The Undertaker
 tags:
 - wrestler
 img: https://github.com/CptSpaulding1980/choke-slam-wrestling/releases/download/images/The_Undertaker.png
-matches: 65
+matches: 71
 wins: 34
-losses: 29
+losses: 35
 draws: 2
-win_percent: 52.3
-avg_rating: 84.91
+win_percent: 47.9
+avg_rating: 83.49
 ---
 
 # The Undertaker
@@ -20,12 +20,12 @@ avg_rating: 84.91
 ## Karriere-Statistiken
 | Matches | Siege | Niederlagen | Draws | Win % | Ø Rating |
 |---|---|---|---|---|---|
-| 65 | 34 | 29 | 2 | 52.3% | 84.91 |
+| 71 | 34 | 35 | 2 | 47.9% | 83.49 |
 
 ### Advanced Stats
 | Record | Form | Facts |
 |:---:|---|---|
-| <img src="/img/charts/the-undertaker_stats.png" width="200"> | **✅❌❌❌✅**<br>**Win:** John Cena vs. Randy Orton vs. The Miz vs. The Undertaker in [[Events/2026-11-23 - S08E04_Royal Rumble\|S08E04_Royal Rumble]] (2026-11-23)<br>**Loss:** The Undertaker vs. Big Van Vader in [[Events/2026-11-23 - S08E04_Royal Rumble\|S08E04_Royal Rumble]] (2026-11-23)<br>**Loss:** John Cena vs. The Undertaker in [[Events/2026-11-23 - S08E04_Royal Rumble\|S08E04_Royal Rumble]] (2026-11-23)<br>**Loss:** Choke Slam Tag Team Championship: Saint Rebel Radicalz vs. Gunther & The Undertaker (c) in [[Events/2025-08-12 - S07E02_King & Queen of the Ring\|S07E02_King & Queen of the Ring]] (2025-08-12)<br>**Win:** Choke Slam Tag Team Championship: Militanter Mummenschanz vs. Gunther & The Undertaker (c) in [[Events/2025-08-12 - S07E02_King & Queen of the Ring\|S07E02_King & Queen of the Ring]] (2025-08-12)<br> | **Nemesis:** [[Wrestler/Triple H\|Triple H]]<br>**Partner:** [[Wrestler/Gunther\|Gunther]]<br>**Best Match:** 105% vs. Hiroshi Tanahashi vs. The Undertaker vs. Roman Reigns |
+| <img src="/img/charts/the-undertaker_stats.png" width="200"> | **❌❌❌❌❌**<br>**Loss:** Kazuchika Okada vs. The Undertaker in [[Events/2026-12-03 - S08E05_Deadly Dimensions\|S08E05_Deadly Dimensions]] (2026-12-03)<br>**Loss:** Kevin Nash vs. The Undertaker in [[Events/2026-12-03 - S08E05_Deadly Dimensions\|S08E05_Deadly Dimensions]] (2026-12-03)<br>**Loss:** Kazuchika Okada & Jushin Liger vs. Shawn Michaels & The Undertaker in [[Events/2026-12-03 - S08E05_Deadly Dimensions\|S08E05_Deadly Dimensions]] (2026-12-03)<br>**Loss:** Kevin Nash & Randy Savage vs. Shawn Michaels & The Undertaker in [[Events/2026-12-03 - S08E05_Deadly Dimensions\|S08E05_Deadly Dimensions]] (2026-12-03)<br>**Loss:** The Undertaker, Samoa Joe & Yuji Nagata vs. Kazuchika Okada, Eddie Guerrero & Rey Mysterio Jr. in [[Events/2026-12-03 - S08E05_Deadly Dimensions\|S08E05_Deadly Dimensions]] (2026-12-03)<br> | **Nemesis:** [[Wrestler/Triple H\|Triple H]]<br>**Partner:** [[Wrestler/Gunther\|Gunther]]<br>**Best Match:** 105% vs. Hiroshi Tanahashi vs. The Undertaker vs. Roman Reigns |
 
 ## Häufigste Gegner
 - [[Wrestler/Triple H\|Triple H]] (8x)

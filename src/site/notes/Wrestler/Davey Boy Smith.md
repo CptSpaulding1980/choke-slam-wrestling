@@ -5,12 +5,12 @@ title: Davey Boy Smith
 tags:
 - wrestler
 img: https://github.com/CptSpaulding1980/choke-slam-wrestling/releases/download/images/Davey_Boy_Smith.png
-matches: 11
-wins: 4
+matches: 13
+wins: 6
 losses: 4
 draws: 3
-win_percent: 36.4
-avg_rating: 89.45
+win_percent: 46.2
+avg_rating: 88.15
 ---
 
 # Davey Boy Smith
@@ -20,12 +20,12 @@ avg_rating: 89.45
 ## Karriere-Statistiken
 | Matches | Siege | Niederlagen | Draws | Win % | Ø Rating |
 |---|---|---|---|---|---|
-| 11 | 4 | 4 | 3 | 36.4% | 89.45 |
+| 13 | 6 | 4 | 3 | 46.2% | 88.15 |
 
 ### Advanced Stats
 | Record | Form | Facts |
 |:---:|---|---|
-| <img src="/img/charts/davey-boy-smith_stats.png" width="200"> | **❌✅❌✅⚪️**<br>**Draw:** Davey Boy Smith vs. Gigi Dolin vs. Bull Nakano vs. Ikemen Jiro vs. Brandon vs. Grayson Waller vs. Dover  vs. Icárús  in [[Events/2023-04-03 - S05E03_Europa - Day 3\|S05E03_Europa - Day 3]] (2023-04-03)<br>**Win:** Davey Boy Smith vs. Axel Tischer in [[Events/2023-03-29 - S05E03_Europa - Day 1\|S05E03_Europa - Day 1]] (2023-03-29)<br>**Loss:** Brandon vs. Davey Boy Smith vs. Randy Savage in [[Events/2023-02-22 - S05E02_Royal Rumble\|S05E02_Royal Rumble]] (2023-02-22)<br>**Win:** Gigi Dolin vs. Grayson Waller vs. Davey Boy Smith vs. Hulk Hogan vs. Sami Zayn vs. Hawk vs. Ridge Holland in [[Events/2022-12-16 - S05E01_King of the Ring\|S05E01_King of the Ring]] (2022-12-16)<br>**Loss:** Sami Zayn vs. Davey Boy Smith vs. Brody King vs. Ridge Holland vs. Hawk vs. Hulk Hogan in [[Events/2022-12-16 - S05E01_King of the Ring\|S05E01_King of the Ring]] (2022-12-16)<br> | **Nemesis:** [[Wrestler/Sami Zayn\|Sami Zayn]]<br>**Partner:** [[Wrestler/Dynamite Kid\|Dynamite Kid]]<br>**Best Match:** 102% vs. Brandon vs. Davey Boy Smith vs. Randy Savage |
+| <img src="/img/charts/davey-boy-smith_stats.png" width="200"> | **❌✅⚪️✅✅**<br>**Win:** Big Van Vader, The Miz, Chris Benoit & Davey Boy Smith vs. Goldust, Toshiaki Kawada, John Cena & Masahiro Chono in [[Events/2026-12-03 - S08E05_Deadly Dimensions\|S08E05_Deadly Dimensions]] (2026-12-03)<br>**Win:** Big Van Vader, The Miz, Chris Benoit & Davey Boy Smith vs. Arn Anderson, Satoshi Kojima, Brock Lesnar & Booker T in [[Events/2026-12-03 - S08E05_Deadly Dimensions\|S08E05_Deadly Dimensions]] (2026-12-03)<br>**Draw:** Davey Boy Smith vs. Gigi Dolin vs. Bull Nakano vs. Ikemen Jiro vs. Brandon vs. Grayson Waller vs. Dover  vs. Icárús  in [[Events/2023-04-03 - S05E03_Europa - Day 3\|S05E03_Europa - Day 3]] (2023-04-03)<br>**Win:** Davey Boy Smith vs. Axel Tischer in [[Events/2023-03-29 - S05E03_Europa - Day 1\|S05E03_Europa - Day 1]] (2023-03-29)<br>**Loss:** Brandon vs. Davey Boy Smith vs. Randy Savage in [[Events/2023-02-22 - S05E02_Royal Rumble\|S05E02_Royal Rumble]] (2023-02-22)<br> | **Nemesis:** [[Wrestler/Sami Zayn\|Sami Zayn]]<br>**Partner:** [[Wrestler/Dynamite Kid\|Dynamite Kid]]<br>**Best Match:** 102% vs. Brandon vs. Davey Boy Smith vs. Randy Savage |
 
 ## Häufigste Gegner
 - [[Wrestler/Sami Zayn\|Sami Zayn]] (2x)
@@ -37,9 +37,9 @@ avg_rating: 89.45
 ## Häufigste Partner
 - [[Wrestler/Dynamite Kid\|Dynamite Kid]] (3x)
 - [[Wrestler/Sami Zayn\|Sami Zayn]] (2x)
-- [[Wrestler/Ridge Holland\|Ridge Holland]] (1x)
-- [[Wrestler/Hawk\|Hawk]] (1x)
-- [[Wrestler/Hulk Hogan\|Hulk Hogan]] (1x)
+- [[Wrestler/Big Van Vader\|Big Van Vader]] (2x)
+- [[Wrestler/The Miz\|The Miz]] (2x)
+- [[Wrestler/Chris Benoit\|Chris Benoit]] (2x)
 
 ## Top Matches
 - 102%: [[Wrestler/Brandon\|Brandon]] vs. [[Wrestler/Davey Boy Smith\|Davey Boy Smith]] vs. [[Wrestler/Randy Savage\|Randy Savage]] in [[Events/2023-02-22 - S05E02_Royal Rumble\|S05E02_Royal Rumble]] (2023-02-22)

@@ -5,12 +5,12 @@ title: Satoshi Kojima
 tags:
 - wrestler
 img: https://github.com/CptSpaulding1980/choke-slam-wrestling/releases/download/images/Satoshi_Kojima.png
-matches: 10
+matches: 12
 wins: 2
-losses: 7
+losses: 9
 draws: 1
-win_percent: 20.0
-avg_rating: 89.8
+win_percent: 16.7
+avg_rating: 87.67
 ---
 
 # Satoshi Kojima
@@ -20,26 +20,26 @@ avg_rating: 89.8
 ## Karriere-Statistiken
 | Matches | Siege | Niederlagen | Draws | Win % | Ø Rating |
 |---|---|---|---|---|---|
-| 10 | 2 | 7 | 1 | 20.0% | 89.80 |
+| 12 | 2 | 9 | 1 | 16.7% | 87.67 |
 
 ### Advanced Stats
 | Record | Form | Facts |
 |:---:|---|---|
-| <img src="/img/charts/satoshi-kojima_stats.png" width="200"> | **❌❌✅⚪️❌**<br>**Loss:** Militanter Mummenschanz vs. Sweet 'n Sour Elite in [[Events/2026-11-23 - S08E04_Royal Rumble\|S08E04_Royal Rumble]] (2026-11-23)<br>**Draw:** The Miz vs. Yokozuna vs. Chris Benoit vs. Randy Orton vs. Satoshi Kojima vs. Finn Bálor vs. SANADA vs. Rosemary in [[Events/2026-10-26 - S08E03_Tribute to the Bastard\|S08E03_Tribute to the Bastard]] (2026-10-26)<br>**Win:** Sweet 'n Sour Elite vs. Saint Rebel Radicalz in [[Events/2026-10-26 - S08E03_Tribute to the Bastard\|S08E03_Tribute to the Bastard]] (2026-10-26)<br>**Loss:** Rosemary vs. Satoshi Kojima vs. Mankind vs. Tyson Kidd in [[Events/2026-10-26 - S08E03_Tribute to the Bastard\|S08E03_Tribute to the Bastard]] (2026-10-26)<br>**Loss:** Sweet 'n Sour Elite vs. The Young Bucks in [[Events/2026-10-26 - S08E03_Tribute to the Bastard\|S08E03_Tribute to the Bastard]] (2026-10-26)<br> | **Nemesis:** [[Wrestler/The Miz\|The Miz]]<br>**Partner:** [[Wrestler/Cesaro\|Cesaro]]<br>**Best Match:** 104% vs. The Miz vs. SANADA vs. Satoshi Kojima |
+| <img src="/img/charts/satoshi-kojima_stats.png" width="200"> | **✅⚪️❌❌❌**<br>**Loss:** Big Van Vader, The Miz, Chris Benoit & Davey Boy Smith vs. Arn Anderson, Satoshi Kojima, Brock Lesnar & Booker T in [[Events/2026-12-03 - S08E05_Deadly Dimensions\|S08E05_Deadly Dimensions]] (2026-12-03)<br>**Loss:** Goldust, Toshiaki Kawada, John Cena & Masahiro Chono vs. Arn Anderson, Satoshi Kojima, Brock Lesnar & Booker T in [[Events/2026-12-03 - S08E05_Deadly Dimensions\|S08E05_Deadly Dimensions]] (2026-12-03)<br>**Loss:** Militanter Mummenschanz vs. Sweet 'n Sour Elite in [[Events/2026-11-23 - S08E04_Royal Rumble\|S08E04_Royal Rumble]] (2026-11-23)<br>**Draw:** The Miz vs. Yokozuna vs. Chris Benoit vs. Randy Orton vs. Satoshi Kojima vs. Finn Bálor vs. SANADA vs. Rosemary in [[Events/2026-10-26 - S08E03_Tribute to the Bastard\|S08E03_Tribute to the Bastard]] (2026-10-26)<br>**Win:** Sweet 'n Sour Elite vs. Saint Rebel Radicalz in [[Events/2026-10-26 - S08E03_Tribute to the Bastard\|S08E03_Tribute to the Bastard]] (2026-10-26)<br> | **Nemesis:** [[Wrestler/The Miz\|The Miz]]<br>**Partner:** [[Wrestler/Cesaro\|Cesaro]]<br>**Best Match:** 104% vs. The Miz vs. SANADA vs. Satoshi Kojima |
 
 ## Häufigste Gegner
-- [[Wrestler/The Miz\|The Miz]] (3x)
+- [[Wrestler/The Miz\|The Miz]] (4x)
+- [[Wrestler/Masahiro Chono\|Masahiro Chono]] (3x)
 - [[Wrestler/SANADA\|SANADA]] (3x)
 - [[Wrestler/Randy Orton\|Randy Orton]] (2x)
-- [[Wrestler/Masahiro Chono\|Masahiro Chono]] (2x)
 - [[Wrestler/Mick Foley\|Mick Foley]] (2x)
 
 ## Häufigste Partner
 - [[Wrestler/Cesaro\|Cesaro]] (6x)
 - [[Wrestler/The Miz\|The Miz]] (2x)
 - [[Wrestler/Matanza Cueto\|Matanza Cueto]] (2x)
-- [[Wrestler/Rosemary\|Rosemary]] (1x)
-- [[Wrestler/Tyson Kidd\|Tyson Kidd]] (1x)
+- [[Wrestler/Arn Anderson\|Arn Anderson]] (2x)
+- [[Wrestler/Brock Lesnar\|Brock Lesnar]] (2x)
 
 ## Top Matches
 - 104%: [[Wrestler/The Miz\|The Miz]] vs. [[Wrestler/SANADA\|SANADA]] vs. [[Wrestler/Satoshi Kojima\|Satoshi Kojima]] in [[Events/2026-09-14 - S08E02_All In\|S08E02_All In]] (2026-09-14)

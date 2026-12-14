@@ -14,7 +14,7 @@ tags: [statistik]
 | 2023 | 203 |
 | 2024 | 260 |
 | 2025 | 183 |
-| 2026 | 149 |
+| 2026 | 165 |
 
 ## Matches pro Saison
 | Saison | Matches |
@@ -25,18 +25,18 @@ tags: [statistik]
 | S05 | 243 |
 | S06 | 291 |
 | S07 | 229 |
-| S08 | 59 |
+| S08 | 75 |
 
 ## Top 10 Siege
 | Wrestler | Siege |
 |---|---|
-| [[Wrestler/Kazuchika Okada\|Kazuchika Okada]] | 65 |
+| [[Wrestler/Kazuchika Okada\|Kazuchika Okada]] | 70 |
 | [[Wrestler/Bret Hart\|Bret Hart]] | 48 |
 | [[Wrestler/Roman Reigns\|Roman Reigns]] | 48 |
 | [[Wrestler/Hiroshi Tanahashi\|Hiroshi Tanahashi]] | 47 |
 | [[Wrestler/Bob Backlund\|Bob Backlund]] | 45 |
-| [[Wrestler/Randy Savage\|Randy Savage]] | 42 |
+| [[Wrestler/Randy Savage\|Randy Savage]] | 43 |
+| [[Wrestler/Big Van Vader\|Big Van Vader]] | 39 |
 | [[Wrestler/Triple H\|Triple H]] | 38 |
-| [[Wrestler/Big Van Vader\|Big Van Vader]] | 37 |
 | [[Wrestler/Daniel Bryan\|Daniel Bryan]] | 36 |
 | [[Wrestler/The Undertaker\|The Undertaker]] | 34 |

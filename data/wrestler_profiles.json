@@ -286,7 +286,7 @@
  },
  "arams": {
   "name": "Aramís",
-  "fetched": "2026-11-12",
+  "fetched": "2026-12-14",
   "sources": {},
   "height": "",
   "weight": "",
@@ -1061,7 +1061,7 @@
  },
  "christmas-creature": {
   "name": "Christmas Creature",
-  "fetched": "2026-11-12",
+  "fetched": "2026-12-14",
   "sources": {},
   "height": "",
   "weight": "",
@@ -1174,7 +1174,7 @@
  },
  "cousin-butch": {
   "name": "Cousin Butch",
-  "fetched": "2026-11-12",
+  "fetched": "2026-12-14",
   "sources": {},
   "height": "",
   "weight": "",
@@ -1463,7 +1463,7 @@
  },
  "dr-hh": {
   "name": "Dr. HH",
-  "fetched": "2026-11-12",
+  "fetched": "2026-12-14",
   "sources": {},
   "height": "",
   "weight": "",
@@ -1784,7 +1784,7 @@
  },
  "el-torito": {
   "name": "El Torito",
-  "fetched": "2026-11-12",
+  "fetched": "2026-12-14",
   "sources": {},
   "height": "",
   "weight": "",
@@ -1962,7 +1962,7 @@
  },
  "franz-schuhmann": {
   "name": "Franz Schuhmann",
-  "fetched": "2026-11-12",
+  "fetched": "2026-12-14",
   "sources": {},
   "height": "",
   "weight": "",
@@ -1972,7 +1972,7 @@
  },
  "freddie-mercury": {
   "name": "Freddie Mercury",
-  "fetched": "2026-11-12",
+  "fetched": "2026-12-14",
   "sources": {},
   "height": "",
   "weight": "",
@@ -2229,7 +2229,7 @@
  },
  "hack-myers": {
   "name": "Hack Myers",
-  "fetched": "2026-11-12",
+  "fetched": "2026-12-14",
   "sources": {},
   "height": "",
   "weight": "",
@@ -2289,6 +2289,18 @@
   "nationality": "Vereinigte Staaten",
   "found": true
  },
+ "hayabusa": {
+  "name": "Hayabusa",
+  "fetched": "2026-12-14",
+  "sources": {
+   "Wikidata": "https://www.wikidata.org/wiki/Q2529667"
+  },
+  "height": "1,83 m",
+  "weight": "102 kg",
+  "finisher": "",
+  "nationality": "Japan",
+  "found": true
+ },
  "hector-garza": {
   "name": "Hector Garza",
   "fetched": "2026-11-12",
@@ -2304,7 +2316,7 @@
  },
  "hendrique-delafuente": {
   "name": "Hendrique Delafuente",
-  "fetched": "2026-11-12",
+  "fetched": "2026-12-14",
   "sources": {},
   "height": "",
   "weight": "",
@@ -2444,7 +2456,7 @@
  },
  "icrs": {
   "name": "Icárús",
-  "fetched": "2026-11-12",
+  "fetched": "2026-12-14",
   "sources": {},
   "height": "",
   "weight": "",
@@ -2479,7 +2491,7 @@
  },
  "iron-mike-tyson": {
   "name": "Iron Mike Tyson",
-  "fetched": "2026-11-12",
+  "fetched": "2026-12-14",
   "sources": {},
   "height": "",
   "weight": "",
@@ -2618,7 +2630,7 @@
  },
  "james-hetfield": {
   "name": "James Hetfield",
-  "fetched": "2026-11-12",
+  "fetched": "2026-12-14",
   "sources": {},
   "height": "",
   "weight": "",
@@ -2888,7 +2900,7 @@
  },
  "johnny": {
   "name": "Johnny",
-  "fetched": "2026-11-12",
+  "fetched": "2026-12-14",
   "sources": {},
   "height": "",
   "weight": "",
@@ -2937,7 +2949,7 @@
  },
  "johnny-tv": {
   "name": "Johnny TV",
-  "fetched": "2026-11-12",
+  "fetched": "2026-12-14",
   "sources": {},
   "height": "",
   "weight": "",
@@ -3200,6 +3212,19 @@
   "height": "1,75 m (5 ft 9 in)",
   "weight": "82 kg (180 lbs)",
   "finisher": "Game Over, Busaiku he no Hizageri / Busaiku Knee Kick",
+  "nationality": "Japan",
+  "found": true
+ },
+ "kenta-kobashi": {
+  "name": "Kenta Kobashi",
+  "fetched": "2026-12-14",
+  "sources": {
+   "Pro Wrestling Wiki": "https://prowrestling.fandom.com/wiki/Kenta_Kobashi",
+   "Wikidata": "https://www.wikidata.org/wiki/Q1343583"
+  },
+  "height": "1,85 m",
+  "weight": "116 kg (255 lbs)",
+  "finisher": "Burning Hammer, Burning Lariat",
   "nationality": "Japan",
   "found": true
  },
@@ -3849,7 +3874,7 @@
  },
  "mascarit-sagrada": {
   "name": "Mascarit Sagrada",
-  "fetched": "2026-11-12",
+  "fetched": "2026-12-14",
   "sources": {},
   "height": "",
   "weight": "",
@@ -3936,7 +3961,7 @@
  },
  "maxwell-j-friedman": {
   "name": "Maxwell J. Friedman",
-  "fetched": "2026-11-12",
+  "fetched": "2026-12-14",
   "sources": {},
   "height": "",
   "weight": "",
@@ -4452,7 +4477,7 @@
  },
  "pascal-lepas": {
   "name": "Pascal LePas",
-  "fetched": "2026-11-12",
+  "fetched": "2026-12-14",
   "sources": {},
   "height": "",
   "weight": "",
@@ -4566,7 +4591,7 @@
  },
  "philipp-brunckovic": {
   "name": "Philipp Brunckovic",
-  "fetched": "2026-11-12",
+  "fetched": "2026-12-14",
   "sources": {},
   "height": "",
   "weight": "",
@@ -4922,7 +4947,7 @@
  },
  "rob-halford": {
   "name": "Rob Halford",
-  "fetched": "2026-11-12",
+  "fetched": "2026-12-14",
   "sources": {},
   "height": "",
   "weight": "",
@@ -5809,7 +5834,7 @@
  },
  "the-gobbledy-gooker": {
   "name": "The Gobbledy Gooker",
-  "fetched": "2026-11-12",
+  "fetched": "2026-12-14",
   "sources": {},
   "height": "",
   "weight": "",
@@ -5959,7 +5984,7 @@
  },
  "the-zodiac": {
   "name": "The Zodiac",
-  "fetched": "2026-11-12",
+  "fetched": "2026-12-14",
   "sources": {},
   "height": "",
   "weight": "",
@@ -6021,7 +6046,7 @@
  },
  "tiger-mask": {
   "name": "Tiger Mask",
-  "fetched": "2026-11-12",
+  "fetched": "2026-12-14",
   "sources": {},
   "height": "",
   "weight": "",
@@ -6031,7 +6056,7 @@
  },
  "till-lindemann": {
   "name": "Till Lindemann",
-  "fetched": "2026-11-12",
+  "fetched": "2026-12-14",
   "sources": {},
   "height": "",
   "weight": "",
@@ -6143,6 +6168,19 @@
   "nationality": "Japan",
   "found": true
  },
+ "toshiaki-kawada": {
+  "name": "Toshiaki Kawada",
+  "fetched": "2026-12-14",
+  "sources": {
+   "Pro Wrestling Wiki": "https://prowrestling.fandom.com/wiki/Toshiaki_Kawada",
+   "Wikidata": "https://www.wikidata.org/wiki/Q3025412"
+  },
+  "height": "1,83 m (6 ft 0 in)",
+  "weight": "110 kg (240 lbs)",
+  "finisher": "Dangerous Kick, Folding powerbomb",
+  "nationality": "Japan",
+  "found": true
+ },
  "travis-banks": {
   "name": "Travis Banks",
   "fetched": "2026-11-12",
@@ -6245,6 +6283,19 @@
   "weight": "125 kg (280 lbs)",
   "finisher": "Ultimate Splash",
   "nationality": "Vereinigte Staaten",
+  "found": true
+ },
+ "ultimo-dragon": {
+  "name": "Ultimo Dragon",
+  "fetched": "2026-12-14",
+  "sources": {
+   "Pro Wrestling Wiki": "https://prowrestling.fandom.com/wiki/Yoshihiro_Asai",
+   "Wikidata": "https://www.wikidata.org/wiki/Q725379"
+  },
+  "height": "1,68 m (5 ft 6 in)",
+  "weight": "82 kg (182 lbs)",
+  "finisher": "Asai DDT, Cancún Tornado",
+  "nationality": "Japan",
   "found": true
  },
  "universo-2000": {
@@ -6468,7 +6519,7 @@
  },
  "xanta-claus": {
   "name": "Xanta Claus",
-  "fetched": "2026-11-12",
+  "fetched": "2026-12-14",
   "sources": {},
   "height": "",
   "weight": "",
@@ -6500,6 +6551,19 @@
   "weight": "253 kg (558 lbs)",
   "finisher": "Banzai Drop",
   "nationality": "Vereinigte Staaten",
+  "found": true
+ },
+ "yuji-nagata": {
+  "name": "Yuji Nagata",
+  "fetched": "2026-12-14",
+  "sources": {
+   "Pro Wrestling Wiki": "https://prowrestling.fandom.com/wiki/Yuji_Nagata",
+   "Wikidata": "https://www.wikidata.org/wiki/Q3025614"
+  },
+  "height": "1,83 m (6 ft 0 in)",
+  "weight": "108 kg (238 lbs)",
+  "finisher": "",
+  "nationality": "Japan",
   "found": true
  },
  "yuji-okabayashi": {

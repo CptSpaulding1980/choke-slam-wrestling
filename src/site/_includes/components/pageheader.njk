@@ -1,14 +1,31 @@
 {% set section = page.url | cswSection %}
 {% set banner = page.url | cswHeader({headerImage: headerImage, headerPosition: headerPosition}) %}
 <a class="skip-link" href="#main-content">Zum Inhalt springen</a>
-<header class="csw-masthead">
+<header class="csw-masthead{% if isHome %} ringside{% endif %}">
   <div class="csw-banner" style="--banner-position: {{ banner.position }}">
+    {% if isHome %}
+    <img class="ring-action" src="/choke-slam-wrestling/img/ringside.webp" alt="" width="1536" height="900" loading="eager" fetchpriority="high">
+    {% elif banner.image == section.banner %}
+    <img class="roster-art" src="/choke-slam-wrestling/img/banners/ringside-{{ section.key }}.webp" alt="" width="2400" height="480" loading="eager" fetchpriority="high">
+    {% else %}
     <div class="banner-backdrop" style="background-image: url('{{ banner.image }}')" aria-hidden="true"></div>
     <img id="csw-banner-img" src="{{ banner.image }}" alt="" width="1536" height="1024" fetchpriority="high" loading="eager">
+    {% endif %}
     <div class="banner-inner">
       <a class="csw-brand" href="/choke-slam-wrestling/" aria-label="Choke Slam Wrestling – Startseite">
         <img class="brand-logo" src="/choke-slam-wrestling/img/csw-official-logo.png?v=d6a1cfb45566" alt="Choke Slam Wrestling" width="240" height="240" loading="eager" fetchpriority="high">
       </a>
+      {% if isHome %}
+      <a class="season-link" href="/choke-slam-wrestling/s08/">Season 8</a>
+      <h1>Choke Slam<br>Wrestling</h1>
+      <p>Drei Teams. Eine Fantasy-Liga. Seit 2018.</p>
+      <div class="action-row">
+        <a class="button-primary" href="/choke-slam-wrestling/events/">Zu den Events</a>
+        <a class="button-secondary" href="/choke-slam-wrestling/videos/"><svg aria-hidden="true" width="13" height="14" viewBox="0 0 13 14"><path fill="currentColor" d="M1 0v14l12-7z"/></svg>Videos ansehen</a>
+      </div>
+      {% elif banner.image == section.banner and section.key != 'home' %}
+      <span class="banner-section">{{ section.label }}</span>
+      {% endif %}
     </div>
   </div>
 </header>

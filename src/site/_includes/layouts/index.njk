@@ -9,6 +9,7 @@
   <link href="{{ 'styles/custom-style.css' | cswAsset }}" rel="stylesheet">
 </head>
 <body class="csw-site">
+  {% set isHome = true %}
   {% include "components/pageheader.njk" %}
   <main class="content landing" id="main-content" tabindex="-1">
     {% include "components/landing.njk" %}

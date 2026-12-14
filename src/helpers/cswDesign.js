@@ -219,6 +219,7 @@ function enhanceEventProfile(root, url) {
   const headers = table ? table.querySelectorAll('th').map(th => th.text.trim()) : [];
   const matchColumn = headers.indexOf('Match');
   const mainEvent = rows.length && matchColumn >= 0 ? rows[rows.length - 1].querySelectorAll('td')[matchColumn]?.innerHTML.trim() : '';
+  if (matchColumn >= 0) require('./cswEventBelts').enhanceEventBelts(rows, headers, slug, date);
   const day = date ? new Date(`${date}T12:00:00Z`).toLocaleDateString('de-DE', { weekday: 'long', day: 'numeric', month: 'long', year: 'numeric', timeZone: 'UTC' }) : '';
   const facts = [
     ['Datum', day && escapeHtml(day)],

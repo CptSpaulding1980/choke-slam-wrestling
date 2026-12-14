@@ -9,6 +9,7 @@ function userEleventySetup(eleventyConfig) {
   eleventyConfig.addFilter('cswCrumbs', crumbs);
   eleventyConfig.addFilter('cswHeader', headerFor);
   eleventyConfig.addFilter('cswContent', enhanceContent);
+  eleventyConfig.addFilter('cswEventTitles', require('./cswEventBelts').eventTitleLinks);
   eleventyConfig.addFilter('cswTitle', displayTitle);
   eleventyConfig.addFilter('cswAsset', assetUrl);
   eleventyConfig.addFilter('cswMarkdown', value => markdown.render(value || ''));

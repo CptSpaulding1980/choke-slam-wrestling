@@ -62,6 +62,15 @@ function currentSeason(dir = notesDir) {
 const beltIcon = { 'choke-slam-world-championship': 'world', 'choke-slam-womens-championship': 'womens',
   'choke-slam-international-championship': 'international', 'choke-slam-tag-team-championship': 'tag-team',
   'choke-slam-trios-championship': 'trios' };
+
+function beltFor(slug, name) {
+  return { name, icon: beltIcon[slug], href: `/choke-slam-wrestling/championships/${slug}/` };
+}
+
+function renderBelts(held) {
+  return held.length ? `<span class="roster-belts">${held.filter(t => t.icon).map(t => `<a class="roster-belt" href="${t.href}" title="${escape(t.name)}" aria-label="${escape(t.name)}" data-tip="${escape(t.name)}"><img src="/choke-slam-wrestling/img/belts/${t.icon}.png" alt="" width="34" height="18" loading="lazy"></a>`).join('')}</span>` : '';
+}
+
 function currentChampions(dir = notesDir) {
   const map = new Map();
   for (const title of TITLES) {
@@ -73,7 +82,7 @@ function currentChampions(dir = notesDir) {
     for (const holder of holdersOf(line)) {
       const slug = wrestlerSlug(holder);
       if (!map.has(slug)) map.set(slug, []);
-      map.get(slug).push({ name, icon: beltIcon[title.slug], href: `/choke-slam-wrestling/championships/${title.slug}/` });
+      map.get(slug).push(beltFor(title.slug, name));
     }
   }
   return map;
@@ -141,7 +150,7 @@ function enhanceRosterIndex(root, data = rosterData()) {
 
   const belts = slug => {
     const held = (data.champions && data.champions.get(slug)) || [];
-    return held.length ? `<span class="roster-belts">${held.filter(t => t.icon).map(t => `<a class="roster-belt" href="${t.href}" title="${escape(t.name)}" aria-label="${escape(t.name)}" data-tip="${escape(t.name)}"><img src="/choke-slam-wrestling/img/belts/${t.icon}.png" alt="" width="34" height="18" loading="lazy"></a>`).join('')}</span>` : '';
+    return renderBelts(held);
   };
   const body = rows.map(row => {
     const team = row.team
@@ -172,4 +181,4 @@ function enhanceRosterIndex(root, data = rosterData()) {
     + `<p class="roster-empty" hidden data-roster-empty>Kein Wrestler passt zu Suche und Filter.</p></section>`);
 }
 
-module.exports = { enhanceRosterIndex, rosterData, currentSeason, currentChampions };
+module.exports = { enhanceRosterIndex, rosterData, currentSeason, currentChampions, beltFor, renderBelts };

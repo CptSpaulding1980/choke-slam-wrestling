@@ -18,14 +18,22 @@ function holdersOf(cell) {
   return [...cell.matchAll(/\[\[Wrestler\/([^\]|\\]+?)(?:\\?\|[^\]]*)?\]\]/g)].map(match => match[1].trim());
 }
 
-function titleHistory(markdown) {
+function reigns(markdown) {
   const section = markdown.split(/^## Title History\s*$/m)[1];
   if (!section) return [];
   const body = section.split(/<\/tbody>/)[0];
   return [...body.matchAll(/<tr>(.*?)<\/tr>/gs)].map(row => {
     const cells = [...row[1].matchAll(/<td>(.*?)<\/td>/gs)].map(cell => cell[1]);
-    return { holders: holdersOf(cells[0] || ''), start: (cells[1] || '').trim() };
-  }).filter(reign => reign.holders.length);
+    return {
+      holders: holdersOf(cells[0] || ''), start: (cells[1] || '').trim(),
+      event: (cells[2] || '').match(/\[\[Events\/([^\]|\\]+)/)?.[1] || '',
+      end: (cells[3] || '').trim(), vacant: /^Vacant$/i.test(cells[0]?.trim()),
+    };
+  });
+}
+
+function titleHistory(markdown) {
+  return reigns(markdown).filter(reign => reign.holders.length).map(({ holders, start }) => ({ holders, start }));
 }
 
 function holdings(notesDir) {
@@ -61,4 +69,4 @@ function collect(notesDir) {
   return { groups, total: multi.length, champions: rows.length, titles: TITLES.length };
 }
 
-module.exports = { collect, holdings, titleHistory, holdersOf, TITLES };
+module.exports = { collect, holdings, titleHistory, reigns, holdersOf, TITLES };

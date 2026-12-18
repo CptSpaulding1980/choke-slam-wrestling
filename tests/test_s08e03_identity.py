@@ -36,7 +36,15 @@ class S08E03IdentityTests(unittest.TestCase):
         self.assertEqual(len(lines), 1)
         self.assertTrue(lines[0].startswith('| 2026-10-26 |'))
         self.assertTrue(lines[0].endswith('| 21 |'))
-        self.assertIn('| S08 | 59 |', (notes/'Statistiken/Globale Statistiken.md').read_text())
+        # Compare the season aggregate to the current per-event match counts.
+        s08_counts = re.findall(
+            r'^\| \d{4}-\d{2}-\d{2} \| \[\[Events/[^\n]+?\\\|S08E\d+_[^\n]+?\]\] \| (\d+) \|$',
+            index, re.MULTILINE,
+        )
+        self.assertTrue(s08_counts, 'Missing S08 event rows in Events.md')
+        stats = (notes/'Statistiken/Globale Statistiken.md').read_text()
+        self.assertEqual(re.findall(r'^\| S08 \| (\d+) \|$', stats, re.MULTILINE),
+                         [str(sum(map(int, s08_counts)))])
         redirect = (ROOT/'src/site/redirects/s08e03-september.njk').read_text()
         self.assertIn('eleventyExcludeFromCollections: true', redirect)
         self.assertIn('content="0; url=/choke-slam-wrestling/events/2026-10-26-s08e03-tribute-to-the-bastard/"', redirect)

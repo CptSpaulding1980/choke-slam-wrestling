@@ -46,7 +46,13 @@ test('Highlights page becomes a channel page without duplicating any video sourc
   assert.ok(root.querySelector('.yt-channel'));
   assert.equal(root.querySelector('.hl-hero'), null);
   const feature = root.querySelector('.yt-feature');
-  assert.match(feature.querySelector('.yt-feature-title').text, /S08E04 — Royal Rumble/);
+  // Reconciliation can add a newer published event than the input fixture.
+  const cards = root.querySelectorAll('.hl-card[data-date]');
+  const newestDate = cards.map(card => card.getAttribute('data-date')).sort().at(-1);
+  const newest = cards.find(card => card.getAttribute('data-date') === newestDate);
+  const newestVideo = newest.querySelector('video');
+  assert.equal(feature.querySelector('.yt-feature-title').text, newest.querySelector('.title').text);
+  assert.equal(feature.querySelector('.yt-feature-thumb').getAttribute('href'), newestVideo.getAttribute('src') || newestVideo.querySelector('source').getAttribute('src'));
   assert.equal(feature.querySelector('video'), null, 'spotlight must not add a second player for the same source');
   const sources = root.querySelectorAll('video source').map(node => node.getAttribute('src'));
   assert.equal(new Set(sources).size, sources.length);

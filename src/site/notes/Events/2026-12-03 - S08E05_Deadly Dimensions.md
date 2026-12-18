@@ -16,6 +16,7 @@ image: "https://github.com/CptSpaulding1980/choke-slam-wrestling/releases/downlo
 **Date:** 2026-12-03
 **Venue:** Tucson Convention Center - Tucson, Arizona, USA
 
+<div class="csw-event-video"><p>🎬 FULL EVENT VIDEO — 2026-12-03</p><video controls preload="none"><source src="https://github.com/CptSpaulding1980/choke-slam-wrestling/releases/download/video/S08E05_f27a8feff9215b0f73b5_455a7e56425d736e_full_event.mp4" type="video/mp4"></video><p>S08E05_Deadly Dimensions</p></div>
 ## Matches
 
 | Nr. | Type | Match | Finish | Time | Rating | Score |
